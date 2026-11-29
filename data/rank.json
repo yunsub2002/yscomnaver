@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T01:59:00+09:00",
- "prev_updated": "2026-11-29T17:37:00+09:00",
+ "updated": "2026-11-30T02:40:00+09:00",
+ "prev_updated": "2026-11-30T01:59:00+09:00",
  "items": [
   {
    "rank": 1,
@@ -9,13 +9,13 @@
    "label": "약 1만 회 이상",
    "cat": "스포츠",
    "emo": "⚾",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
      "title": "이강인, 73일 만에 시즌 3호골…아틀레티코, 엘체에 3-2 승리",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8725309",
-     "source": "KBS 뉴스"
+     "url": "https://www.yna.co.kr/view/AKR20261129007100007",
+     "source": "연합뉴스"
     },
     {
      "title": "레알 마드리드 밀어낸 이강인, 이제 바르셀로나 잡으러 간다...득점 확률 3% 뚫어낸 환상골에도 \"아직 적응하는 중\" - 머니투데이",
@@ -23,18 +23,18 @@
      "source": "머니투데이"
     },
     {
-     "title": "‘시메오네의 색깔이 담긴 골’…이강인의 시즌 3호골은 왜 찬사를 받았나",
-     "url": "https://sports.khan.co.kr/article/202611291125003",
-     "source": "스포츠경향"
+     "title": "손흥민·이강인의 ‘7-7-7’ 마법...축구가 선물한 '행복' [박순규의 창]",
+     "url": "https://news.tf.co.kr/read/soccer/2394685.htm",
+     "source": "더팩트"
     }
    ],
    "safe": true
   },
   {
    "rank": 2,
-   "keyword": "프리미어리그 순위",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
+   "keyword": "아스날 맨시티",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
    "cat": "스포츠",
    "emo": "⚾",
    "move": "new",
@@ -60,69 +60,41 @@
   },
   {
    "rank": 3,
-   "keyword": "100일의 거짓말 결말",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
-   "cat": "연예·방송",
-   "emo": "🎬",
-   "move": "new",
-   "delta": 0,
+   "keyword": "피에르에므리크 오바메양",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "up",
+   "delta": 1,
    "news": [
     {
-     "title": "‘100일의 거짓말’ 오늘 종영…김유정·박진영, 경성역서 마지막 작전",
-     "url": "https://www.mk.co.kr/news/broadcasting-service/12220915",
-     "source": "매일경제"
+     "title": "Pierre-Emerick Aubameyang slots in the goal for Deportivo La Coruña",
+     "url": "https://www.espn.com/video/clip/_/id/50633266/pierre-emerick-aubameyang-slots-goal-deportivo-la-coruna",
+     "source": "ESPN"
     },
     {
-     "title": "'100일의 거짓말' 최종회 앞두고..시청률 한 자릿수로 '뚝' [종합] - 머니투데이",
-     "url": "https://www.mt.co.kr/entertainment/2026/11/29/2026112909207266215",
-     "source": "머니투데이"
+     "title": "Former Barcelona star opts to celebrate after scoring against the Blaugrana",
+     "url": "https://getfootballnewsspain.com/former-barcelona-star-opts-to-celebrate-after-scoring-against-the-blaugrana/",
+     "source": "Get Spanish Football News"
     },
     {
-     "title": "송지효, 본업 배우 맞네…특별출연 그 이상의 존재감 (100일의 거짓말)",
-     "url": "https://sports.donga.com/ent/article/all/20261129/135110947/1",
-     "source": "스포츠동아"
+     "title": "Lamine Yamal and Aubameyang light up Riazor in frantic opening",
+     "url": "https://www.besoccer.com/new/lamine-yamal-and-aubameyang-light-up-riazor-in-frantic-opening-1444394",
+     "source": "BeSoccer Livescore"
     }
    ],
    "safe": true
   },
   {
    "rank": 4,
-   "keyword": "피에르에므리크 오바메양",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "Aubameyang escapes injury in car crash ahead of Barcelona clash",
-     "url": "https://www.vanguardngr.com/2026/11/aubameyang-escapes-injury-in-car-crash-ahead-of-barcelona-clash/",
-     "source": "Vanguard News"
-    },
-    {
-     "title": "Aubameyang Escapes Injury in Ferrari Crash in Spain",
-     "url": "https://cwibc.co.id/en/aubameyang-ferrari-crash-spain",
-     "source": "cwibc.co.id"
-    },
-    {
-     "title": "Former Arsenal & Barcelona striker Pierre-Emerick Aubameyang involved in motorway car crash as Ferrari collides with vehicle on way to training",
-     "url": "https://www.goal.com/en/news/pierre-emerick-aubameyang-arsenal-barcelona-car-crash/blt20b73dde45723059",
-     "source": "Goal.com"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 5,
    "keyword": "프리미어리그 경기",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "스포츠",
    "emo": "⚾",
-   "move": "new",
-   "delta": 0,
+   "move": "up",
+   "delta": 1,
    "news": [
     {
      "title": "호앙 안 지아 라이, 맨체스터 유나이티드, 레알 마드리드 경기를 어디서 생중계로 볼 수 있나요?",
@@ -143,8 +115,36 @@
    "safe": true
   },
   {
-   "rank": 6,
+   "rank": 5,
    "keyword": "크리스탈 팰리스",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "스포츠",
+   "emo": "⚾",
+   "move": "up",
+   "delta": 1,
+   "news": [
+    {
+     "title": "감독도 바꿨는데…맨유, 안방서 브렌트퍼드에 89년 만의 패배",
+     "url": "https://www.yna.co.kr/view/AKR20261129017900007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "12경기 1승 27실점 골득실 -13, 이대로라면 최종 승점 고작 25점→95년 전 강등 악몽 재현 위기...맨유 강등, 더 이상 농담 아니다 - 머니투데이",
+     "url": "https://www.mt.co.kr/sports/2026/11/29/202611290436770679O",
+     "source": "머니투데이"
+    },
+    {
+     "title": "\"맨유라는 이름이 강등 막아주지 않아\" 포체티노의 충격 발언...리그 19위 추락에 선수단 겨냥 \"생각부터 바꿔라\" 일갈",
+     "url": "https://www.chosun.com/sports/world-football/2026/11/29/GZSTKMJQGEYDSNDDMVRTQYLGME/",
+     "source": "조선일보"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 6,
+   "keyword": "김재윤",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "스포츠",
@@ -153,19 +153,19 @@
    "delta": 0,
    "news": [
     {
-     "title": "프랑크 감독 부임 첫 승…크리스털 팰리스, 소시에다드 2-1 제압",
-     "url": "https://www.etoday.co.kr/news/view/2653851",
-     "source": "이투데이"
+     "title": "‘세이브왕’ 삼성 김재윤 “내년엔 KS 우승 마운드 직접 지키고파”",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725370",
+     "source": "KBS 뉴스"
     },
     {
-     "title": "프리미어 리그 코벤트리 시티 대 크리스탈 팰리스 축구 예측",
-     "url": "https://ko.laodong.vn/bong-da-quoc-te/nhan-dinh-bong-da-coventry-city-vs-crystal-palace-tai-premier-league-1803963.ldo",
-     "source": "Laodong.vn"
+     "title": "'KBO 통산 SV 4위' 초특급 마무리, 36세에 '끝내' 첫 구원왕 타이틀 따내다 \"정말 받고 싶었던 상\" 감격 [잠실 현장] - 머니투데이",
+     "url": "https://www.mt.co.kr/sports/2026/11/26/2026112613151369658",
+     "source": "머니투데이"
     },
     {
-     "title": "‘토트넘 최악의 감독’ 프랑크, 현직 복귀 후 첫승 신고! 퇴장 당한 소시에다드에 2-1 역전승",
-     "url": "https://www.footballist.co.kr/news/articleView.html?idxno=217319",
-     "source": "풋볼리스트"
+     "title": "평생을 기다린 세이브왕, 딸 축하로 최고 행복했던 '아빠 김재윤' [잠실 현장]",
+     "url": "https://www.chosun.com/sports/baseball/2026/11/26/GBRDCOJSGNSTIMRYGY4DGZBWMY/",
+     "source": "조선일보"
     }
    ],
    "safe": true
