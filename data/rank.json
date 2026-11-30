@@ -1,122 +1,84 @@
 {
- "updated": "2026-11-30T12:34:00+09:00",
- "prev_updated": "2026-11-30T08:57:00+09:00",
+ "updated": "2026-11-30T16:54:00+09:00",
+ "prev_updated": "2026-11-30T12:34:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "혼인",
-   "traffic": "10000+",
-   "label": "약 1만 회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "출생신고서 '혼인 외 출생' 표현 없앤다…호적법 시행후 67년만",
-     "url": "https://www.yna.co.kr/view/AKR20261130059300530",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "출생신고서에서 ‘혼인 외 출생자’ 표현 67년 만에 사라진다",
-     "url": "https://www.khan.co.kr/article/202611301200011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-     "source": "경향신문"
-    },
-    {
-     "title": "67년 만에 출생신고서에 '혼외자' 사라진다…내일부터 시행",
-     "url": "https://www.newsis.com/view/NISX20261130_0003888529",
-     "source": "뉴시스"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 2,
-   "keyword": "노시환",
-   "traffic": "10000+",
-   "label": "약 1만 회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "MLB 포스팅 마감 이틀 앞둔 노시환…고요 속 막판 타결 주목",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8725698",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "'한화 307억 포기' 노시환 행선지 결정 임박했나? \"한국의 올스타, STL 영입 유력 후보…2200만 달러 예상\"",
-     "url": "https://www.chosun.com/sports/baseball/2026/11/30/GVSTONTCMRRDAMZVMZRTCYZVMY/",
-     "source": "조선일보"
-    },
-    {
-     "title": "“노시환 예상 계약 규모 294억 원”…美 매체, 세인트루이스행 주목",
-     "url": "https://www.donga.com/news/Sports/article/all/20261130/135113120/1",
-     "source": "동아일보"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 3,
-   "keyword": "우크라이나",
-   "traffic": "5000+",
-   "label": "약 5,000회 이상",
+   "keyword": "김남길",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
    "cat": "연예·방송",
    "emo": "🎬",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "'장모님이 아내가 됐다'…막장 드라마인 줄 알았더니",
-     "url": "https://www.hankyung.com/article/2026112973497",
-     "source": "한국경제"
+     "title": "“나도 사실 힘들었어”…‘8시간 팬미팅’ 지적에 김남길, 결국 사과",
+     "url": "https://www.mk.co.kr/news/hot-issues/12221611",
+     "source": "매일경제"
     },
     {
-     "title": "40대 아내와 이혼하고 60대 장모와 결혼…우크라서 빈번한 이유",
-     "url": "https://www.munhwa.com/article/11634970",
-     "source": "문화일보"
+     "title": "김남길, 8시간 공연 마친 뒤 팬들에게 사과…“시간 계산 못한 내 불찰”",
+     "url": "https://www.ytn.co.kr/_ln/0117_202611301358057521",
+     "source": "YTN"
     },
     {
-     "title": "“장모와도 결혼”…우크라 남성들, 징집 피하려 ‘위장혼인’ 의혹",
-     "url": "https://www.kyeonggi.com/article/20261129580432",
-     "source": "경기일보"
+     "title": "’8시간 공연 논란’ 김남길, 결국 사과…“사실 나도 힘들었다“",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261130145148VsX",
+     "source": "연합뉴스TV"
     }
    ],
    "safe": false
   },
   {
-   "rank": 4,
-   "keyword": "주일석",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
+   "rank": 2,
+   "keyword": "증시안정펀드 납입에 따른 코스피 5,000선 돌파와 향후 전망 알려줘",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "경제·재테크",
+   "emo": "💰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "[속보] 장성인사 발표…합참의장에 김규하 현 육군총장, 주일석 해병대사령관 대장 진급해 합참 차장 내정",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8725916",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "[속보] 해병대사령관, 55년 만에 대장 진급…합참차장 임명",
-     "url": "https://www.chosun.com/politics/diplomacy-defense/2026/11/30/MVJG5XIKXBATXG6YHZRCCS4PGQ/",
-     "source": "조선일보"
-    },
-    {
-     "title": "[속보] 정부, 합참의장·육군참모총장 등 대장급 6명 인선",
-     "url": "https://www.ytn.co.kr/_cs/_ln_0101_202611301110505179_005.html",
-     "source": "YTN"
+     "title": "Jensen Huang’s return reveals the cost of irreplaceability",
+     "url": "https://www.koreajoongangdaily.com/bilingual-news/jensen-huangs-return-and-the-price-of-being-irreplaceable-kor/12989606",
+     "source": "Korea JoongAng Daily"
     }
    ],
    "safe": true
   },
   {
-   "rank": 5,
-   "keyword": "세종 중학교",
+   "rank": 3,
+   "keyword": "삼성중공업",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "경제·재테크",
+   "emo": "💰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "삼성중공업, 9703억원 규모 자사주 전량 소각 결정",
+     "url": "https://www.investchosun.com/site/data/html_dir/2026/11/30/2026113080094.html",
+     "source": "인베스트조선"
+    },
+    {
+     "title": "삼성중공업, 9,703억원 규모 자사주 없앤다…배당 재개도 추진",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=848963",
+     "source": "제민일보"
+    },
+    {
+     "title": "삼성重, 1조원 규모 보유 자사주 전량 소각…\"주주가치 제고\"",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447249",
+     "source": "연합인포맥스"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 4,
+   "keyword": "공중화장실",
    "traffic": "1000+",
    "label": "약 1,000회 이상",
    "cat": "기타",
@@ -125,54 +87,110 @@
    "delta": 0,
    "news": [
     {
-     "title": "세종시 소담동 중학교서 흉기 난동 신고...3명 중상",
-     "url": "https://www.ytn.co.kr/_ln/0115_202611301129104572",
-     "source": "YTN"
+     "title": "화장실서 ‘퍽’ 소리에 깔깔…달려가보니 여학생들 ‘휴지 테러’",
+     "url": "https://www.donga.com/news/Society/article/all/20261130/135113837/2",
+     "source": "동아일보"
     },
     {
-     "title": "세종 중학교 칼부림…여성 교사 1명 심정지 등 3명 중상",
-     "url": "https://news.jtbc.co.kr/article/NB12330451",
-     "source": "JTBC"
+     "title": "\"고약한 유행\"… 휴지 뭉치로 '탕탕' 초토화된 놀이터 화장실 [어떻게 생각하세요]",
+     "url": "https://www.fnnews.com/news/202611270842566921",
+     "source": "파이낸셜뉴스"
     },
     {
-     "title": "[속보] 세종 중학교 외부인 침입해 교직원 2명에 흉기…1명 심정지",
-     "url": "https://www.hani.co.kr/arti/area/chungcheong/1289707.html",
-     "source": "한겨레"
+     "title": "\"화장실서 '텅텅' 소리\"…젖은 휴지로 난장판 만들었다",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869284",
+     "source": "SBS 뉴스"
     }
    ],
    "safe": true
   },
   {
-   "rank": 6,
-   "keyword": "수소 자동차",
+   "rank": 5,
+   "keyword": "뇌물",
    "traffic": "500+",
    "label": "약 500회 이상",
-   "cat": "IT·테크",
-   "emo": "💻",
+   "cat": "사회·정치",
+   "emo": "📰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "수소차 10만대 보급 앞둔 중국… 현대차 28년 기술력으로 도전장",
-     "url": "https://www.chosun.com/economy/industry-company/2026/11/30/OCNNT7NBY5CT3PIAZVG663U3UA/",
-     "source": "조선일보"
-    },
-    {
-     "title": "중국, AI 전력 공급에도 수소 활용 추진…수소산업 육성 가속",
-     "url": "https://www.yna.co.kr/view/AKR20261129032500003",
+     "title": "정성주 김제시장 '뇌물수수 혐의'…경찰, 시청 압수수색 종료(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261130057951055",
      "source": "연합뉴스"
     },
     {
-     "title": "[르포] 로봇이 셀 한 장씩 ‘척척’…中 자동차 격전지에 수소 심은 현대차 [수소 新경쟁①]",
-     "url": "https://biz.heraldcorp.com/article/10953226",
-     "source": "헤럴드경제"
+     "title": "'미용비 대납 수수 의혹' 정성주 김제시장 압수수색",
+     "url": "https://www.newsis.com/view/NISX20261130_0003888431",
+     "source": "뉴시스"
+    },
+    {
+     "title": "전북경찰청, 정성주 김제시장 미용 시술비 대납 의혹 수사…오전 김제시청 압수수색",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3767250",
+     "source": "국제뉴스"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 6,
+   "keyword": "엔화",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "경제·재테크",
+   "emo": "💰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "역대급 엔저에도 서민살이 팍팍한 日…'반도체 쏠림' 韓에 주는 시사점은",
+     "url": "https://www.newsis.com/view/NISX20261125_0003883107",
+     "source": "뉴시스"
+    },
+    {
+     "title": "엔저에 ‘스시자로’ 열풍까지…여행수지 적자폭 커지나",
+     "url": "https://www.sedaily.com/article/20120009",
+     "source": "서울경제"
+    },
+    {
+     "title": "원-엔화 환율, 소폭 하락하면서 837원 중반대 기록…달러-엔화 환율은 미국 증시 강세에 159엔 중반대로 하락",
+     "url": "https://kidd.co.kr/news/248314",
+     "source": "산업일보"
     }
    ],
    "safe": true
   },
   {
    "rank": 7,
-   "keyword": "증안펀드",
+   "keyword": "포스코",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "관악구 화재 현장서 16명 대피 도운 시민, 포스코히어로즈 선정",
+     "url": "https://www.yna.co.kr/view/AKR20261130121600003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "포스코청암재단, 관악구 화재 의인 박진용 씨 ‘포스코히어로즈’로 선정",
+     "url": "https://biz.heraldcorp.com/article/10954114",
+     "source": "헤럴드경제"
+    },
+    {
+     "title": "연기 뚫고 외국인 대피…화재 의인 박진용씨 '포스코히어로즈' 선정",
+     "url": "https://www.koreadaily.com/article/20261129225335080",
+     "source": "미주중앙일보"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 8,
+   "keyword": "견본 주택",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "기타",
@@ -181,103 +199,75 @@
    "delta": 0,
    "news": [
     {
-     "title": "[속보] 금융위 \"증안펀드 납입 신속 개시...규모 추가 확대\"",
-     "url": "https://www.ytn.co.kr/_cs/_ln_0102_202611301105114225_005.html",
-     "source": "YTN"
-    },
-    {
-     "title": "증안펀드 10.7조원 오늘부터 납입‥펀드 규모도 키운다",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/6869646_36932.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "증안펀드 2배 증액 본격화, 금융당국-업계 논의…\"RWA 완화 건의\" - 머니투데이",
-     "url": "https://www.mt.co.kr/stock/2026/11/30/2026113010440334043",
-     "source": "머니투데이"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 8,
-   "keyword": "안드레아 바바소리",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "이탈리아, 스페인 꺾고 데이비스컵 4연패",
-     "url": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261130_0002305532&pID=1&cID=&sID=1&type=photoMain&idx=5",
+     "title": "'경북도청 푸르지오 퍼스티온' 견본주택에 사흘간 1만여명 방문",
+     "url": "https://www.newsis.com/view/NISX20261130_0003889275",
      "source": "뉴시스"
     },
     {
-     "title": "'무세티 2승' 이탈리아, 데이비스컵 4연패…알카라스의 스페인은 준우승",
-     "url": "https://www.newsis.com/view/NISX20261130_0003888172",
-     "source": "뉴시스"
+     "title": "'경북도청 푸르지오 퍼스티온' 견본주택에 1만여 명 방문",
+     "url": "https://www.news1.kr/realestate/general/6370593",
+     "source": "뉴스1"
     },
     {
-     "title": "알카라스의 스페인 꺾고… 伊, 데이비스컵 4연패",
-     "url": "https://www.munhwa.com/article/11635047",
-     "source": "문화일보"
+     "title": "10년 분양 공백에 신축 관심..'경북도청 푸르지오 퍼스티온' 1만명 방문",
+     "url": "https://kpenews.com/View.aspx?No=4336053",
+     "source": "한국정경신문"
     }
    ],
    "safe": true
   },
   {
    "rank": 9,
-   "keyword": "정재승",
-   "traffic": "100+",
-   "label": "약 100회 이상",
+   "keyword": "수학자",
+   "traffic": "200+",
+   "label": "약 200회 이상",
    "cat": "IT·테크",
    "emo": "💻",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "정재승, 세 딸 이렇게 가르친다…AI 이기는 ‘도파민 공부법’",
-     "url": "https://www.joongang.co.kr/article/25482836",
-     "source": "중앙일보"
+     "title": "20년전 던진 수학난제 해결…\"풀만한 문제 던지는 능력 중요\"",
+     "url": "https://www.dongascience.com/ko/news/81053",
+     "source": "DongA Science"
     },
     {
-     "title": "[디지털 리터러시] 생각의 근육 키우자",
-     "url": "https://mobile.busan.com/view/busan/view.php?code=2026112517535535866",
-     "source": "부산일보"
+     "title": "\"양자컴 상용화 전에 AI가 암호 푼다\"…암호체계 위협론 확산",
+     "url": "https://zdnet.co.kr/view/?no=20261129081851",
+     "source": "지디넷코리아"
     },
     {
-     "title": "정재승, 세 딸 이렇게 가르친다…AI 이기는 ‘도파민 공부법’",
-     "url": "https://www.koreadaily.com/article/20261129120049688",
-     "source": "미주중앙일보"
+     "title": "리만 가설 등 수학 난제 넘보는 AI, 은행 암호까지 풀 수 있을까",
+     "url": "https://www.newsis.com/view/NISX20261130_0003888994",
+     "source": "뉴시스"
     }
    ],
    "safe": true
   },
   {
    "rank": 10,
-   "keyword": "폐기물",
-   "traffic": "100+",
-   "label": "약 100회 이상",
+   "keyword": "스카이라이프",
+   "traffic": "200+",
+   "label": "약 200회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "금천구, 생활폐기물 감량 노력 빛났다…서울시 자치구 대상 성과평가 '장려' 선정",
-     "url": "https://www.yna.co.kr/view/RPR20261130000800353",
-     "source": "연합뉴스"
+     "title": "KT스카이라이프, 고객 개인정보 유출... 유출 규모 파악 중",
+     "url": "https://www.boannews.com/news/articleView.html?idxno=147628",
+     "source": "보안뉴스"
     },
     {
-     "title": "금천구, 서울시 생활폐기물 감량 종합평가 4위…‘장려’ 선정",
-     "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1317047",
-     "source": "전국매일신문"
+     "title": "KT스카이라이프 가입자 개인정보 7만여 건 유출, 외부 비인가 접속 확인",
+     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453281",
+     "source": "비즈니스포스트"
     },
     {
-     "title": "금천구, 서울시 생활폐기물 감량 평가서 장려 자치구 선정",
-     "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2396450",
-     "source": "웹이코노미"
+     "title": "KT스카이라이프, 해킹에 개인정보 7만여 건 유출 … “유출 경위 조사 중”",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050190.html",
+     "source": "뉴데일리 경제"
     }
    ],
    "safe": true
