@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T19:40:00+09:00",
- "prev_updated": "2026-12-01T06:30:00+09:00",
+ "updated": "2026-12-01T20:00:00+09:00",
+ "prev_updated": "2026-12-01T19:40:00+09:00",
  "items": [
   {
    "rank": 1,
@@ -9,18 +9,18 @@
    "label": "약 5,000회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
-    {
-     "title": "'코미디에 빠지다' 활약 개그맨 MC캉캉, 45세로 별세",
-     "url": "https://www.yna.co.kr/view/AKR20261201108000005",
-     "source": "연합뉴스"
-    },
     {
      "title": "45세 김보규 갑작스런 비보…김학래가 전한 안타까운 소식",
      "url": "https://www.mt.co.kr/entertainment/2026/12/01/2026120115255234600",
      "source": "머니투데이"
+    },
+    {
+     "title": "'코미디에 빠지다' 활약 개그맨 MC캉캉, 45세로 별세",
+     "url": "https://www.yna.co.kr/view/AKR20261201108000005",
+     "source": "연합뉴스"
     },
     {
      "title": "개그맨 김보규, 지병으로 별세…향년 45세",
@@ -37,7 +37,7 @@
    "label": "약 2,000회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -65,7 +65,7 @@
    "label": "약 1,000회 이상",
    "cat": "IT·테크",
    "emo": "💻",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -74,14 +74,14 @@
      "source": "글로벌E"
     },
     {
-     "title": "[이슈] 넥슨게임즈 \"디나미스 원의 블루 아카이브 사보타주 증거 확보했다\"",
-     "url": "https://www.inven.co.kr/webzine/news/?news=324023",
-     "source": "인벤"
+     "title": "넥슨게임즈, ‘MX 블레이드’ 개발자료 유출 의혹 관련 회의록 공개",
+     "url": "https://www.ftoday.co.kr/news/articleView.html?idxno=371050",
+     "source": "파이낸셜투데이"
     },
     {
-     "title": "넥슨게임즈 ‘프로젝트 KV’ 수사 경과 공지… 포렌식 증거 일부 공개",
-     "url": "https://www.ipnn.co.kr/news/articleView.html?idxno=418482",
-     "source": "PNN"
+     "title": "넥슨게임즈, 디나미스원 관련 회의록 공개…블루 아카이브 2부 연기 논의",
+     "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719791",
+     "source": "디지털투데이"
     }
    ],
    "safe": false
@@ -93,23 +93,23 @@
    "label": "약 1,000회 이상",
    "cat": "사회·정치",
    "emo": "📰",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
-     "title": "이용철 “공소취소, 법·원칙 따라 검사들이 순리대로 처리할 것”",
-     "url": "https://www.donga.com/news/Society/article/all/20261130/135113207/1",
-     "source": "동아일보"
+     "title": "'첫 출근' 이용철 \"공소취소, 법·원칙 따라 검사들이 처리\"",
+     "url": "https://www.ytn.co.kr/_ln/0103_202611302327574155",
+     "source": "YTN"
+    },
+    {
+     "title": "이용철 법무, 국무회의 첫 참석…\"새 형사사법체계 안착에 집중\"",
+     "url": "https://www.yna.co.kr/view/AKR20261201090200004",
+     "source": "연합뉴스"
     },
     {
      "title": "이용철 새 법무장관 “검찰권 오남용에 따른 불신 해소해야”",
      "url": "https://www.hani.co.kr/arti/society/society_general/1289709.html",
      "source": "한겨레"
-    },
-    {
-     "title": "'2026 서강경제대상'에 박정수·정웅태",
-     "url": "https://www.hankyung.com/article/2026120127751",
-     "source": "한국경제"
     }
    ],
    "safe": false
@@ -121,13 +121,13 @@
    "label": "약 500회 이상",
    "cat": "IT·테크",
    "emo": "💻",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
-     "title": "'피의 게임5'부터 '무한상사'까지…웨이브 내년 라인업",
-     "url": "https://www.yna.co.kr/view/AKR20261201048700005",
-     "source": "연합뉴스"
+     "title": "박명수·정준하, 10년 만에 출근했는데 해고 위기?…'무한상사'의 귀환",
+     "url": "https://www.ytn.co.kr/_sn/0117_202611301052051989",
+     "source": "YTN"
     },
     {
      "title": "웨이브, ‘피의 게임5’ 띄운다...새 서바이벌엔 AI가 참가자로",
@@ -135,9 +135,9 @@
      "source": "지디넷코리아"
     },
     {
-     "title": "박명수·정준하, 10년 만에 출근했는데 해고 위기?…'무한상사'의 귀환",
-     "url": "https://www.ytn.co.kr/_ln/0117_202611301052051989",
-     "source": "YTN"
+     "title": "‘하와수’ 건드리면 저주 시작? 시트콤 ‘무한상사’, 12월 31일 웨이브 첫 공개",
+     "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436104",
+     "source": "데일리스포츠한국"
     }
    ],
    "safe": true
@@ -149,13 +149,13 @@
    "label": "약 500회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
-     "title": "Families divided as Estonia shuts border with Russia",
-     "url": "https://www.reuters.com/world/europe/families-divided-estonia-shuts-border-with-russia-2026-11-30/",
-     "source": "Reuters"
+     "title": "Estonia closes land border with Russia; explosions reported in Kyiv – Europe live",
+     "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+     "source": "The Guardian"
     },
     {
      "title": "Why is Estonia closing all border crossings with Russia?",
@@ -163,9 +163,9 @@
      "source": "Al Jazeera"
     },
     {
-     "title": "Estonia closes land border with Russia; explosions reported in Kyiv – Europe live",
-     "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-     "source": "The Guardian"
+     "title": "US and NATO need to 'push' Putin, Estonian foreign minister tells ABC News",
+     "url": "https://abcnews.com/International/us-nato-push-putin-estonian-foreign-minister-tells/story?id=138514057",
+     "source": "ABC News - Breaking News, Latest News and Videos"
     }
    ],
    "safe": true
@@ -177,23 +177,23 @@
    "label": "약 200회 이상",
    "cat": "사회·정치",
    "emo": "📰",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
-     "title": "'불법 선거운동 의혹' 신용한 충북지사 불구속 기소",
-     "url": "https://www.yna.co.kr/view/AKR20261201173400064",
+     "title": "'출범 임박' 조작기소 특검...이임성 \"진상규명까지가 역할\"",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612011843500447",
+     "source": "YTN"
+    },
+    {
+     "title": "“조작기소 특검 위헌 논란 알고 있다”",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261202.22003000266",
+     "source": "국제신문"
+    },
+    {
+     "title": "법무장관·특검…李대통령 공소취소 향한 '두개의 문' 열리나",
+     "url": "https://www.yna.co.kr/view/AKR20261201102100004",
      "source": "연합뉴스"
-    },
-    {
-     "title": "‘금품 수수’ 김영환 충북지사 재판행…공소, 청탁금지법 위반 혐의 적용",
-     "url": "https://www.khan.co.kr/article/202612011627011",
-     "source": "경향신문"
-    },
-    {
-     "title": "신용한 충북지사 기소…차명 휴대전화로 부정경선운동 혐의",
-     "url": "https://www.hani.co.kr/arti/area/chungcheong/1290041.html",
-     "source": "한겨레"
     }
    ],
    "safe": false
@@ -203,14 +203,14 @@
    "keyword": "중국 무비자",
    "traffic": "100+",
    "label": "약 100회 이상",
-   "cat": "날씨·생활",
-   "emo": "🌤",
-   "move": "new",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "same",
    "delta": 0,
    "news": [
     {
-     "title": "中, 한국 등 49개국 무비자 정책 2028년 말까지 연장",
-     "url": "https://www.yna.co.kr/view/AKR20261201162200083",
+     "title": "中, 韓日 등 49개국 무비자 정책 2년 더 연장…정부 \"환영\"(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261201162252083",
      "source": "연합뉴스"
     },
     {
