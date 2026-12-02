@@ -22,11 +22,15 @@ def _pixabay(q, key):
 
 def _openverse(q):
     u = "https://api.openverse.org/v1/images/?" + urllib.parse.urlencode({
-        "q": q, "license": "cc0,pdm", "page_size": 20, "mature": "false", "aspect_ratio": "wide"})
+        "q": q, "license": "cc0,pdm", "category": "photograph", "page_size": 20, "mature": "false", "aspect_ratio": "wide"})
     res = json.loads(_get(u)).get("results", [])
     out = []
+    words = [w.lower() for w in q.split() if len(w) > 2]
     for r in res:
         if (r.get("width") or 0) < 1000:
+            continue
+        hay = (str(r.get("title", "")) + " " + " ".join(t.get("name", "") for t in (r.get("tags") or []))).lower()
+        if words and not any(w in hay for w in words):      # 검색어와 상관없는 사진 거르기 (2026.12)
             continue
         lic = "퍼블릭 도메인" if r.get("license") == "pdm" else "CC0"
         out.append({"id": f"ov{r['id']}", "url": r["url"], "credit": f"{lic} · {r.get('creator') or '작자 미상'}",

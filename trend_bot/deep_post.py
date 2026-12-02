@@ -46,89 +46,73 @@ def pick(now, base):
     json.dump(used, open(up, "w", encoding="utf-8"))
     return a
 
+TOPIC_HINT = {"money": "재테크·경제·생활금융 (예: 세금, 연말정산, 청약, 보험, 대출, 소비 습관, 신용점수, 새 제도)",
+              "it": "IT·디지털 (예: 스마트폰 기능, AI 도구 활용, 보안·사기 예방, 앱, 가전, 개인정보)",
+              "parenting": "육아·교육 (예: 연령별 발달, 학습 습관, 학교생활, 놀이, 훈육, 교육 제도)",
+              "health": "건강·생활 (예: 계절 질환, 수면, 운동, 식습관, 증상별 생활 관리, 검진)",
+              "food": "음식·요리 (예: 제철 식재료, 보관법, 간단 레시피, 식품 안전, 외식 상식)",
+              "travel": "여행 (예: 계절 여행지 유형, 준비물, 교통·숙소 요령, 해외여행 제도, 안전)",
+              "culture": "문화·상식 (예: 영화·책·음악 이야기, 역사 상식, 과학 상식, 신조어·트렌드 해설)"}
+
+def fresh_llm(now, base):
+    """Gemini 로 지금까지 안 쓴 새 주제의 심층 원고 쓰기 (실패하면 None)"""
+    import llm
+    if not llm.enabled():
+        return None
+    tp = os.path.join(base, "deep_titles.json")
+    titles = json.load(open(tp, encoding="utf-8")) if os.path.exists(tp) else []
+    for x in load_bank().values():
+        titles += [a["title"] for a in x]
+    cat = WEEK[now.weekday()]
+    month = now.month
+    prompt = f"""너는 네이버 블로그 상위 노출 '정보 공유' 글 작가야. 오늘은 {now.year}년 {month}월 {now.day}일이고 분야는 {TOPIC_HINT[cat]}야.
+이 시기({month}월)에 사람들이 실제로 많이 검색할 만한, 아래 목록과 겹치지 않는 '완전히 새로운 주제' 하나를 골라 심층 정보 글을 써 줘.
+
+[이미 쓴 글 제목 — 비슷한 주제도 피할 것]
+{chr(10).join('- ' + t for t in titles[-150:])}
+
+[규칙]
+- 정확한 일반 상식만. 바뀔 수 있는 금액·기준·날짜는 단정하지 말고 '해당 기관에서 최신 기준 확인'을 덧붙여.
+- 특정 상품·업체 광고 금지. 의료·투자는 일반 정보로만.
+- 친근한 해요체, 본문 2,300~2,900자. 표 1개(항목 3~5행) 포함. 첫 문단은 공감 가는 후킹.
+- 제목은 검색 키워드가 앞에 오는 30~40자.
+
+[JSON 형식으로만]
+{{"title": "...", "subtitle": "...", "emoji": "이모지 1개", "summary": ["핵심1","핵심2","핵심3"], "intro": ["...","..."],
+"sections": [{{"h": "...", "paras": ["...","..."]}}, {{"h": "...", "paras": ["..."], "points": ["...","...","..."]}},
+ {{"h": "...", "paras": ["..."], "table": {{"title": "...", "head": ["구분","...","..."], "rows": [["...","...","..."]]}}}}, {{"h": "...", "paras": ["...","..."]}}],
+"checklist": {{"title": "...", "items": ["...","...","...","..."]}}, "faq": [{{"q": "...", "a": "..."}},{{"q": "...", "a": "..."}}],
+"outro": ["..."], "tip": "40자 이내 한 줄 팁", "tags": ["띄어쓰기 없는 태그 10개"],
+"image_queries": ["이 주제에 어울리는 무료 스톡사진 영어 검색어 4개 (사물·장소·분위기)"]}}"""
+    a = llm.gen_json(prompt, temperature=.9)
+    if not a or not a.get("title") or len(a.get("summary", [])) < 3 or not a.get("sections"):
+        return None
+    if any(a["title"].strip() == t.strip() for t in titles):
+        return None
+    a["cat"] = cat; a["id"] = "ai-" + now.strftime("%Y%m%d%H%M")
+    titles.append(a["title"])
+    json.dump(titles[-1000:], open(tp, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    return a
+
+DEFQ = {"money": ["money saving", "calculator finance", "coins"], "it": ["smartphone desk", "laptop technology", "digital security"],
+        "parenting": ["child playing", "family home", "kids learning"], "health": ["healthy lifestyle", "morning walk", "healthy food"],
+        "food": ["cooking kitchen", "fresh vegetables", "home meal"], "travel": ["travel suitcase", "airport", "scenic road trip"],
+        "culture": ["library books", "cinema", "music headphones"]}
+
 def build(now, base, out):
-    a = pick(now, base)
+    import compose
+    a = fresh_llm(now, base)
+    if a:
+        print(f"  새 주제 (Gemini): {a['title']}")
+    else:
+        a = pick(now, base)
     pid = now.strftime("%Y%m%d") + "-deep"
     n = 2
-    while os.path.exists(os.path.join(base, "posts", pid + ".json")):   # 같은 날 여러 편이면 -deep2, -deep3 …
+    while os.path.exists(os.path.join(base, "posts", pid + ".json")):
         pid = now.strftime("%Y%m%d") + f"-deep{n}"; n += 1
     cat = a["cat"]
     catname = CAT.get(cat, "생활")
-    date = f"{now.year}. {now.month}. {now.day}."
-
-    # ---------- 이미지 계획 ----------
-    jobs, marks = [], {}
-    def job(kind, data, where, label):
-        n = len(jobs) + 1
-        jobs.append((kind, data, cat, f"data/img/{pid}-{n}.jpg"))
-        marks.setdefault(where, []).append((n, label))
-    job("cover", {"title": a["title"], "subtitle": a.get("subtitle", ""), "badge": catname, "emoji": a.get("emoji"), "foot": date}, "top", "대표 이미지")
-    job("summary", {"title": a.get("summary_title", "이 글의 핵심 3가지"), "items": a["summary"]}, "summary", "핵심 요약")
-    pt_done = tb_done = False
-    for i, s in enumerate(a["sections"]):
-        if s.get("table") and not tb_done:
-            t = s["table"]; job("table", {"title": t.get("title", s["h"]), "head": t["head"], "rows": t["rows"]}, f"s{i}", "비교표"); tb_done = True
-        elif s.get("points") and not pt_done:
-            job("points", {"title": s["h"], "items": s["points"][:5], "no": f"{i + 1:02d}", "kicker": f"POINT {i + 1}"}, f"s{i}", s["h"]); pt_done = True
-    if a.get("checklist"):
-        job("checklist", {"title": a["checklist"]["title"], "items": a["checklist"]["items"][:6]}, "check", "체크리스트")
-    if a.get("tip"):
-        job("tip", {"text": a["tip"], "kicker": "기억해 두면 좋은 한 가지"}, "end", "팁 카드")
-
-    # ---------- 본문 ----------
-    H, T = [], []
-    def mark(where):
-        for n, label in marks.get(where, []):
-            H.append(f'<p class="ph-mark">📷 사진 {n} · {esc(label)}</p>'); T.append(f"[📷 사진 {n} · {label}]")
-    def p(t):
-        H.append(f"<p>{esc(t)}</p>"); T.append(t)
-    def blank():
-        H.append("<p></p>"); T.append("")
-
-    mark("top"); blank()
-    for x in a["intro"]:
-        p(x); blank()
-    H.append("<h3>📌 이 글의 핵심</h3>"); T.append("━━━━━━━━━━━━\n📌 이 글의 핵심")
-    for i, x in enumerate(a["summary"], 1):
-        p(f"{i}. {x}")
-    mark("summary"); blank()
-    for i, s in enumerate(a["sections"]):
-        H.append(f"<h3>{i + 1}. {esc(s['h'])}</h3>"); T.append(f"━━━━━━━━━━━━\n■ {i + 1}. {s['h']}")
-        for x in s.get("paras", []):
-            p(x); blank()
-        if s.get("points"):
-            H.append("<ul>" + "".join(f"<li>{esc(x)}</li>" for x in s["points"]) + "</ul>")
-            T.extend(f"▶ {x}" for x in s["points"]); blank()
-        if s.get("table"):
-            t = s["table"]
-            H.append("<table border='1' cellpadding='6' style='border-collapse:collapse'><tr>" + "".join(f"<th>{esc(h)}</th>" for h in t["head"]) + "</tr>"
-                     + "".join("<tr>" + "".join(f"<td>{esc(c)}</td>" for c in r) + "</tr>" for r in t["rows"]) + "</table>")
-            T.append(" | ".join(t["head"]))
-            T.extend("· " + " | ".join(r) for r in t["rows"]); blank()
-        if s.get("tip"):
-            p(f"✔ 포인트: {s['tip']}"); blank()
-        mark(f"s{i}")
-        if marks.get(f"s{i}"):
-            blank()
-    if a.get("checklist"):
-        H.append(f"<h3>✅ {esc(a['checklist']['title'])}</h3>"); T.append(f"━━━━━━━━━━━━\n✅ {a['checklist']['title']}")
-        for x in a["checklist"]["items"]:
-            p(f"☑ {x}")
-        mark("check"); blank()
-    if a.get("faq"):
-        H.append("<h3>❓ 자주 묻는 질문</h3>"); T.append("━━━━━━━━━━━━\n❓ 자주 묻는 질문")
-        for q in a["faq"]:
-            p(f"Q. {q['q']}"); p(f"A. {q['a']}"); blank()
-    H.append("<h3>✍️ 마무리</h3>"); T.append("━━━━━━━━━━━━\n✍️ 마무리")
-    for x in (a["outro"] if isinstance(a["outro"], list) else [a["outro"]]):
-        p(x)
-    mark("end"); blank()
-    if NOTE.get(cat):
-        H.append(f"<p><i>{esc(NOTE[cat])}</i></p>"); T.append(NOTE[cat]); blank()
-    tags = a["tags"][:10]
-    p(" ".join("#" + t for t in tags))
-
-    imgs = render.render_all(jobs, out)
-    return {"id": pid, "kind": "deep", "label": f"심층 · {catname}", "theme": catname, "title": a["title"],
-            "html": "\n".join(H), "text": "\n".join(T), "tags": tags, "keywords": [catname], "edition": "deep",
-            "created": now.isoformat(), "images": imgs, "entry": a["id"], "chars": len("".join(T)), "_article": a}
+    post = compose.build(a, now=now, base=base, out=out, pid=pid, kind="deep", label=f"심층 · {catname}", pal=cat, badge=catname,
+                         note=NOTE.get(cat), photo_queries=a.get("image_queries") or DEFQ.get(cat), nphotos=3)
+    post.update({"theme": catname, "keywords": [catname], "edition": "deep", "entry": a["id"], "_article": a})
+    return post

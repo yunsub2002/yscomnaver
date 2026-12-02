@@ -55,6 +55,21 @@ def from_deep(post, a):
                "images": post["images"][:1], "posts": posts, "tags": tags[:5]}
     return insta, threads
 
+HOOK_ISSUE = ["지금 다들 이 얘기 중이에요 👀", "오늘 가장 많이 보도된 이슈, 3줄로 정리했어요 📰", "무슨 일인지 헷갈리는 분들 위해 정리 🔎",
+              "확인된 것과 아직 모르는 것, 나눠서 볼게요 🧐"]
+
+def from_issue(post, a):
+    """사건·이슈 글 → 인스타·스레드 (심층 글 형식을 쓰되 후킹·마무리만 이슈용)"""
+    ig, th = from_deep(post, a)
+    rnd = random.Random(post["id"] + "i")
+    hook = rnd.choice(HOOK_ISSUE)
+    ig["src"] = th["src"] = "issue"
+    ig["caption"] = re.sub(r"^.*?\n", hook + "\n", ig["caption"], count=1).replace("👇 핵심만 3줄 요약", "👇 3줄 요약")
+    ig["caption"] = ig["caption"].replace("📌 저장해 두고 필요할 때 꺼내 보세요", "💬 여러분 생각은 어떠세요? 댓글로 알려 주세요")
+    th["posts"][0] = clip(f"{hook}\n\n{a['title']}\n\n지금까지 확인된 내용만 정리해 볼게요 🧵")
+    th["posts"][-1] = clip(f"{a.get('tip', '')}\n\n※ 수사·조사 중인 내용은 바뀔 수 있어요. 기사 원문도 꼭 확인하세요.\n여러분은 어떻게 보세요? 👇")
+    return ig, th
+
 def from_hot(post):
     h = post["hot"]
     rnd = random.Random(post["id"])

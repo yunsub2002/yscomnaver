@@ -225,6 +225,89 @@ def t_kids_list(d, p):
 T = {"kids_cover": t_kids_cover, "kids_list": t_kids_list, "hot_cover": t_hot_cover, "headlines": t_headlines, "cover": t_cover, "summary": t_summary, "table": t_table, "checklist": t_checklist, "points": t_points,
      "tip": t_tip, "trend_cover": t_trend_cover, "trend_dist": t_trend_dist}
 
+
+# ---------------------------------------------------------------- 2026.12 사진 배경 · 뉴스 스타일 (매번 다른 레이아웃)
+def t_photo_cover(d, p):
+    """실제 사진을 꽉 채운 잡지 표지 스타일 (layout 0~2)"""
+    img, lay = d["img"], d.get("layout", 0) % 3
+    title, sub, badge = e(d["title"]), e(d.get("subtitle", "")), e(d.get("badge", ""))
+    fs = 78 if len(d["title"]) <= 22 else 66 if len(d["title"]) <= 32 else 56
+    if lay == 0:   # 아래쪽 어두운 그라데이션 + 큰 제목
+        return f"""<div class="card" style="height:1080px;background:#000 url('{img}') center/cover;color:#fff">
+ <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 0,rgba(0,0,0,.25) 40%,rgba(0,0,0,.88) 100%)"></div>
+ <div style="position:absolute;left:66px;top:66px"><span class="pill" style="background:{p['a']};color:#fff">{badge}</span></div>
+ <div style="position:absolute;left:66px;right:66px;bottom:120px">
+  <div style="font-size:{fs}px;font-weight:900;line-height:1.2;letter-spacing:-2px;text-shadow:0 4px 24px rgba(0,0,0,.6)">{title}</div>
+  <div style="font-size:34px;font-weight:600;line-height:1.45;margin-top:26px;color:#e9ecef">{sub}</div></div>
+ <div style="position:absolute;left:66px;bottom:52px;font-size:24px;font-weight:700;color:#ced4da">{e(d.get('foot',''))}</div>
+ <div class="brand" style="color:#fff;font-size:20px">{e(d.get('credit',''))}</div></div>"""
+    if lay == 1:   # 위 사진 + 아래 흰 박스 (뉴스 기사 썸네일 느낌)
+        return f"""<div class="card" style="height:1080px;background:#fff">
+ <div style="height:610px;background:#222 url('{img}') center/cover"></div>
+ <div style="position:absolute;left:60px;top:560px;background:{p['a']};color:#fff;font-size:30px;font-weight:900;padding:14px 28px;border-radius:12px">{badge}</div>
+ <div style="padding:70px 64px 0">
+  <div style="font-size:{fs - 6}px;font-weight:900;line-height:1.22;letter-spacing:-1.8px;color:#111">{title}</div>
+  <div style="font-size:32px;font-weight:600;line-height:1.45;margin-top:22px;color:#555">{sub}</div></div>
+ <div style="position:absolute;left:64px;bottom:44px;font-size:24px;font-weight:700;color:#999">{e(d.get('foot',''))}</div>
+ <div class="brand" style="color:#999;font-size:20px">{e(d.get('credit',''))}</div></div>"""
+    # lay 2: 왼쪽 컬러 패널 + 오른쪽 사진
+    return f"""<div class="card" style="height:1080px;background:{p['b']};color:#fff">
+ <div style="position:absolute;right:0;top:0;width:560px;height:1080px;background:#222 url('{img}') center/cover"></div>
+ <div style="position:absolute;right:0;top:0;width:560px;height:1080px;background:linear-gradient(90deg,{p['b']} 0,rgba(0,0,0,0) 40%)"></div>
+ <div style="position:absolute;left:64px;top:80px;width:560px">
+  <span class="pill" style="background:{p['acc']};color:{p['b']}">{badge}</span>
+  <div style="font-size:{fs - 8}px;font-weight:900;line-height:1.22;letter-spacing:-1.8px;margin-top:60px">{title}</div>
+  <div style="width:110px;height:10px;background:{p['acc']};border-radius:5px;margin:40px 0"></div>
+  <div style="font-size:32px;font-weight:600;line-height:1.5;color:#dee2e6">{sub}</div></div>
+ <div style="position:absolute;left:64px;bottom:52px;font-size:24px;font-weight:700;color:#adb5bd">{e(d.get('foot',''))}</div>
+ <div class="brand" style="color:#fff;font-size:20px">{e(d.get('credit',''))}</div></div>"""
+
+def t_photo_quote(d, p):
+    """사진 위에 핵심 한 문장"""
+    return f"""<div class="card" style="height:1080px;background:#000 url('{d['img']}') center/cover;color:#fff">
+ <div style="position:absolute;inset:0;background:rgba(0,0,0,.55)"></div>
+ <div style="position:absolute;left:90px;right:90px;top:50%;transform:translateY(-50%)">
+  <div style="font-size:150px;font-weight:900;line-height:.6;color:{p['acc']}">“</div>
+  <div style="font-size:58px;font-weight:900;line-height:1.42;letter-spacing:-1.2px;margin-top:30px">{e(d['text'])}</div>
+  <div style="font-size:30px;font-weight:700;margin-top:40px;color:{p['acc']}">{e(d.get('kicker',''))}</div></div>
+ <div class="brand" style="color:#fff;font-size:20px">{e(d.get('credit',''))}</div></div>"""
+
+def t_timeline(d, p):
+    rows = "".join(f"""<div style="display:flex;gap:30px;position:relative;padding-bottom:40px">
+  <div style="flex:none;width:34px;display:flex;flex-direction:column;align-items:center">
+   <div style="width:34px;height:34px;border-radius:50%;background:{p['a']};border:8px solid {p['c']};box-sizing:border-box"></div>
+   {'' if i == len(d['items']) - 1 else f'<div style="flex:1;width:6px;background:{p["c"]};margin-top:6px"></div>'}</div>
+  <div style="flex:1"><div style="font-size:28px;font-weight:900;color:{p['a']}">{e(x.get('t',''))}</div>
+   <div style="font-size:36px;font-weight:700;line-height:1.45;color:#1d2330;margin-top:6px;letter-spacing:-.5px">{e(x.get('d',''))}</div></div></div>"""
+                   for i, x in enumerate(d["items"][:6]))
+    return f"""<div class="card" style="background:#fff;padding:80px 64px 90px">
+ <div style="font-size:30px;font-weight:800;color:{p['a']};margin-bottom:14px">{e(d.get('kicker','TIMELINE'))}</div>
+ <div style="font-size:58px;font-weight:900;color:#141a26;letter-spacing:-1.5px;line-height:1.25;margin-bottom:56px">{e(d['title'])}</div>
+ {rows}
+ <div style="font-size:24px;color:#868e96;margin-top:10px">{e(d.get('foot',''))}</div></div>"""
+
+def t_news_cover(d, p):
+    """사진이 없을 때: 신문 1면 스타일 표지"""
+    fs = 80 if len(d["title"]) <= 22 else 68 if len(d["title"]) <= 32 else 58
+    return f"""<div class="card" style="height:1080px;background:#f3efe6;color:#111;padding:70px 66px">
+ <div style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:8px solid #111;padding-bottom:18px">
+  <div style="font-size:64px;font-weight:900;letter-spacing:-2px">오늘의 이슈</div>
+  <div style="font-size:26px;font-weight:700;color:#555">{e(d.get('foot',''))}</div></div>
+ <div style="height:4px;background:#111;margin-top:8px"></div>
+ <div style="margin-top:60px"><span style="background:{p['a']};color:#fff;font-size:30px;font-weight:900;padding:12px 26px">{e(d.get('badge',''))}</span></div>
+ <div style="font-size:{fs}px;font-weight:900;line-height:1.2;letter-spacing:-2px;margin-top:44px">{e(d['title'])}</div>
+ <div style="font-size:34px;font-weight:600;line-height:1.5;margin-top:34px;color:#444;border-left:8px solid {p['a']};padding-left:26px">{e(d.get('subtitle',''))}</div>
+ <div class="emo" style="position:absolute;right:66px;bottom:70px;font-size:140px;opacity:.9">{e(d.get('emoji') or '📰')}</div></div>"""
+
+T.update({"photo_cover": t_photo_cover, "photo_quote": t_photo_quote, "timeline": t_timeline, "news_cover": t_news_cover})
+
+PALETTES.update({
+    "issue":  {"a": "#d6336c", "b": "#1a0b14", "c": "#ffe0ec", "acc": "#ff8fab", "emo": ["📰", "⚠️", "🔎", "📌"]},
+    "issue2": {"a": "#1864ab", "b": "#0b1a2e", "c": "#dbeafe", "acc": "#74c0fc", "emo": ["📰", "🚨", "🔎", "📍"]},
+    "issue3": {"a": "#e67700", "b": "#2b1700", "c": "#fff3bf", "acc": "#ffd43b", "emo": ["📰", "⚡", "🔎", "📌"]},
+    "issue4": {"a": "#2b8a3e", "b": "#0b2412", "c": "#d3f9d8", "acc": "#8ce99a", "emo": ["📰", "🧭", "🔎", "📍"]},
+})
+
 # ---------------------------------------------------------------- 찍기
 def render_all(jobs, out_dir_root):
     """jobs: [(kind, data, palette_key, rel_path)] → 성공한 rel_path 목록"""

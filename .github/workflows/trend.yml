@@ -7,13 +7,15 @@ on:
     - cron: '43 23 * * *'   # 매일 08:43 (한국 시간) 👧 키즈 나들이 글 (축제·행사·키즈카페·맛집) + 인스타·스레드
     - cron: '23 3 * * *'    # 매일 12:23 (한국 시간) 점심 심층 분석 글 + 인스타 카드뉴스·스레드
     - cron: '23 8 * * *'    # 매일 17:23 (한국 시간) 오후 트렌드 글
+    - cron: '23 1 * * *'    # 매일 10:23 (한국 시간) 📰 사건·사고·이슈 정리 글 (매번 새 주제)
+    - cron: '23 11 * * *'   # 매일 20:23 (한국 시간) 📰 사건·사고·이슈 정리 글 (매번 새 주제)
   workflow_dispatch:
     inputs:
       mode:
-        description: 'hot = 화제 글(+인스타·스레드·키즈 소식) / deep = 심층 글(+인스타·스레드) / post = 트렌드 글 / kids = 키즈 나들이 글 / kidshot = 키즈 화제 글 / rank = 순위만'
+        description: 'issue = 사건·사고·이슈 정리 글 / hot = 화제 글(+인스타·스레드·키즈 소식) / deep = 심층 글(+인스타·스레드) / post = 트렌드 글 / kids = 키즈 나들이 글 / kidshot = 키즈 화제 글 / rank = 순위만'
         type: choice
         default: hot
-        options: [hot, deep, post, kids, kidshot, rank]
+        options: [issue, hot, deep, post, kids, kidshot, rank]
 
 permissions:
   contents: write
@@ -44,9 +46,10 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: 순위 · 글 · SNS 콘텐츠 만들기
         env:
-          MODE: ${{ github.event.inputs.mode || (github.event.schedule == '7 * * * *' && 'hot') || (github.event.schedule == '23 3 * * *' && 'deep') || (github.event.schedule == '43 23 * * *' && 'kids') || 'post' }}
+          MODE: ${{ github.event.inputs.mode || (github.event.schedule == '7 * * * *' && 'hot') || (github.event.schedule == '23 3 * * *' && 'deep') || (github.event.schedule == '43 23 * * *' && 'kids') || (github.event.schedule == '23 1 * * *' && 'issue') || (github.event.schedule == '23 11 * * *' && 'issue') || 'post' }}
           TOUR_API_KEY: ${{ secrets.TOUR_API_KEY }}
           PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
         run: python trend_bot/make_post.py --out .

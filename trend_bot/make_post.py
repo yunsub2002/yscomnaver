@@ -366,7 +366,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--rss", help="테스트용 RSS 파일")
     ap.add_argument("--out", default=".", help="저장소 폴더")
-    ap.add_argument("--mode", default=os.environ.get("MODE", "rank"), choices=["rank", "hot", "post", "theme", "deep", "kids", "kidshot"],
+    ap.add_argument("--mode", default=os.environ.get("MODE", "rank"), choices=["rank", "hot", "post", "theme", "deep", "kids", "kidshot", "issue"],
                     help="rank = 순위만 · hot = 순위 + 화제 글·인스타·스레드 + 키즈 소식(매시간) · post = 트렌드 글 · deep = 심층 글 + 인스타·스레드 · kids = 키즈 나들이 글 · kidshot = 키즈 화제 글")
     ap.add_argument("--edition", default=os.environ.get("EDITION", "auto"), choices=["auto", "am", "pm"])
     a = ap.parse_args()
@@ -416,6 +416,16 @@ def main():
         ig, th = social.from_deep(post, art)
         social.save(base, "insta", ig); social.save(base, "threads", th)
         print("인스타·스레드 콘텐츠도 만들었습니다.")
+        return
+
+    if a.mode == "issue":                                       # 📰 사건·사고·이슈 정리 글 (2026.12)
+        import issue_post, social
+        post, art = issue_post.build(now, base, a.out)
+        if post:
+            save_post(post, base)
+            ig, th = social.from_issue(post, art)
+            social.save(base, "insta", ig); social.save(base, "threads", th)
+            print("인스타·스레드 콘텐츠도 만들었습니다.")
         return
 
     if a.mode == "theme":
