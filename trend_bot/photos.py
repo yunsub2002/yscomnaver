@@ -37,6 +37,27 @@ def _openverse(q):
                     "page": r.get("foreign_landing_url", "")})
     return out
 
+def _commons(q):
+    """위키미디어 공용 '우수 사진(Quality images)'만 — 키 없음 · CC0/퍼블릭 도메인/CC BY/CC BY-SA (출처 표기) · 2026.12"""
+    import re as _re
+    params = {"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 30,
+              "gsrsearch": f"{q} incategory:Quality_images filetype:bitmap", "prop": "imageinfo",
+              "iiprop": "url|extmetadata|size", "iiurlwidth": 1280}
+    d = json.loads(_get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(params)))
+    out = []
+    for pg in (d.get("query", {}).get("pages", {}) or {}).values():
+        ii = (pg.get("imageinfo") or [{}])[0]
+        m = ii.get("extmetadata", {})
+        lic = _re.sub(r"<[^>]+>", "", m.get("LicenseShortName", {}).get("value", "")).strip()
+        if not any(lic.lower().startswith(x) for x in ("cc0", "public domain", "cc by", "pdm")) or "nc" in lic.lower() or "nd" in lic.lower().split():
+            continue
+        if (ii.get("width") or 0) < (ii.get("height") or 1) or (ii.get("width") or 0) < 1200:   # 가로 사진만
+            continue
+        artist = _re.sub(r"<[^>]+>", "", m.get("Artist", {}).get("value", "")).strip()[:40] or "작자 미상"
+        out.append({"id": f"wc{pg.get('pageid')}", "url": ii.get("thumburl") or ii.get("url"),
+                    "credit": f"{artist} · {lic} · Wikimedia Commons", "page": ii.get("descriptionurl", "")})
+    return out
+
 def find(queries, n, used, seed):
     """queries 순서대로 검색해서 아직 안 쓴 사진 n장 고르기"""
     key = os.environ.get("PIXABAY_KEY", "").strip()
@@ -46,9 +67,9 @@ def find(queries, n, used, seed):
         if len(picked) >= n:
             break
         cands = []
-        for src in (["pixabay"] if key else []) + ["openverse"]:
+        for src in (["pixabay"] if key else []) + ["commons", "openverse"]:
             try:
-                cands = _pixabay(q, key) if src == "pixabay" else _openverse(q)
+                cands = _pixabay(q, key) if src == "pixabay" else _commons(q) if src == "commons" else _openverse(q)
             except Exception as e:
                 print(f"  사진 검색 실패 ({src}, {q}): {e}")
                 cands = []
