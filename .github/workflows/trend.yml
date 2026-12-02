@@ -7,8 +7,7 @@ on:
     - cron: '43 23 * * *'   # 매일 08:43 (한국 시간) 👧 키즈 나들이 글 (축제·행사·키즈카페·맛집) + 인스타·스레드
     - cron: '23 3 * * *'    # 매일 12:23 (한국 시간) 점심 심층 분석 글 + 인스타 카드뉴스·스레드
     - cron: '23 8 * * *'    # 매일 17:23 (한국 시간) 오후 트렌드 글
-    - cron: '23 1 * * *'    # 매일 10:23 (한국 시간) 📰 사건·사고·이슈 정리 글 (매번 새 주제)
-    - cron: '23 11 * * *'   # 매일 20:23 (한국 시간) 📰 사건·사고·이슈 정리 글 (매번 새 주제)
+    - cron: '23 11 * * *'   # 매일 20:23 (한국 시간) 정보 글 2편째 (경제·영화·세금·지식·앨범·정치·문화 순환)
   workflow_dispatch:
     inputs:
       mode:
@@ -46,7 +45,7 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: 순위 · 글 · SNS 콘텐츠 만들기
         env:
-          MODE: ${{ github.event.inputs.mode || (github.event.schedule == '7 * * * *' && 'hot') || (github.event.schedule == '23 3 * * *' && 'deep') || (github.event.schedule == '43 23 * * *' && 'kids') || (github.event.schedule == '23 1 * * *' && 'issue') || (github.event.schedule == '23 11 * * *' && 'issue') || 'post' }}
+          MODE: ${{ github.event.inputs.mode || (github.event.schedule == '7 * * * *' && 'hot') || (github.event.schedule == '23 3 * * *' && 'deep') || (github.event.schedule == '43 23 * * *' && 'kids') || (github.event.schedule == '23 11 * * *' && 'deep') || 'post' }}
           TOUR_API_KEY: ${{ secrets.TOUR_API_KEY }}
           PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

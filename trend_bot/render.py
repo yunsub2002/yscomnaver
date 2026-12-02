@@ -302,6 +302,12 @@ def t_news_cover(d, p):
 T.update({"photo_cover": t_photo_cover, "photo_quote": t_photo_quote, "timeline": t_timeline, "news_cover": t_news_cover})
 
 PALETTES.update({
+    "economy":  {"a": "#0c8599", "b": "#082a30", "c": "#d0f4f8", "acc": "#3bc9db", "emo": ["📊", "💱", "🏛️", "📈"]},
+    "tax":      {"a": "#5f3dc4", "b": "#1c1240", "c": "#e5dbff", "acc": "#9775fa", "emo": ["🧾", "🧮", "📑", "🏢"]},
+    "politics": {"a": "#364fc7", "b": "#101a40", "c": "#dbe4ff", "acc": "#748ffc", "emo": ["🏛️", "🗳️", "⚖️", "📜"]},
+    "knowledge":{"a": "#e8590c", "b": "#2e1405", "c": "#ffe8cc", "acc": "#ff922b", "emo": ["🔭", "🧠", "📖", "🧪"]},
+    "movie":    {"a": "#c92a2a", "b": "#2a0a0a", "c": "#ffe3e3", "acc": "#ff6b6b", "emo": ["🎬", "🎞️", "🍿", "🎥"]},
+    "album":    {"a": "#a61e4d", "b": "#2b0a18", "c": "#ffdeeb", "acc": "#f06595", "emo": ["💿", "🎧", "🎵", "🎹"]},
     "issue":  {"a": "#d6336c", "b": "#1a0b14", "c": "#ffe0ec", "acc": "#ff8fab", "emo": ["📰", "⚠️", "🔎", "📌"]},
     "issue2": {"a": "#1864ab", "b": "#0b1a2e", "c": "#dbeafe", "acc": "#74c0fc", "emo": ["📰", "🚨", "🔎", "📍"]},
     "issue3": {"a": "#e67700", "b": "#2b1700", "c": "#fff3bf", "acc": "#ffd43b", "emo": ["📰", "⚡", "🔎", "📌"]},
