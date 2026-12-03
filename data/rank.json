@@ -1,66 +1,94 @@
 {
- "updated": "2026-12-03T20:17:00+09:00",
- "prev_updated": "2026-12-03T19:20:00+09:00",
+ "updated": "2026-12-04T06:38:00+09:00",
+ "prev_updated": "2026-12-03T20:17:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "비트코인",
+   "keyword": "검사",
    "traffic": "2000+",
    "label": "약 2,000회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "‘대장동 항소 포기’ 비판한 정유미 검사…‘부당 인사’ 소송 2심도 승소",
+     "url": "https://www.hani.co.kr/arti/society/society_general/1290406.html",
+     "source": "한겨레"
+    },
+    {
+     "title": "[속보] 정유미 검사장 '강등' 2심서도 인사취소 판결",
+     "url": "https://www.yna.co.kr/view/AKR20261203122000004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "정유미 검사 ‘좌천성 인사’ 소송 항소심도 “인사 취소해야”",
+     "url": "https://www.khan.co.kr/article/202612031632001",
+     "source": "경향신문"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 2,
+   "keyword": "삼성전기",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
    "cat": "경제·재테크",
    "emo": "💰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "양자내성암호 개발자, 비트코인 매도",
-     "url": "https://www.digitalasset.works/news/articleView.html?idxno=44771",
-     "source": "디지털애셋"
+     "title": "가전·스마트폰 안 팔려도 부품값 뛴다…AI로 바뀐 MLCC 시장",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=03585046645674584",
+     "source": "마켓인"
     },
     {
-     "title": "비트코인 7% 급락, 5만5천달러대로…보안 불안에 최고가 대비 `반토막`",
-     "url": "https://www.imaeil.com/page/view/2026120319400084689",
-     "source": "매일신문"
+     "title": "삼성전기 다시 100만원 '황제주'…SK하닉도 130만원 돌파[핫종목]",
+     "url": "https://www.news1.kr/finance/general-stock/6374492",
+     "source": "뉴스1"
     },
     {
-     "title": "양자 컴퓨팅 위협, 암호화폐 시장도 날로 ‘위기감’",
-     "url": "http://www.apple-economy.com/news/articleView.html?idxno=80713",
-     "source": "애플경제"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 2,
-   "keyword": "고양 소노 대 서울 sk",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "[AI프리뷰] 3일 KBL 고양 소노-서울 SK전, 소노의 외곽포 vs SK의 골밑 장악력",
-     "url": "https://www.newspim.com/news/view/20261202001368",
-     "source": "뉴스핌"
-    },
-    {
-     "title": "[D리그] 우성희의 스크린은 ‘가능성’, 우성희의 수비와 속도는 ‘과제’",
-     "url": "https://www.basketkorea.com/news/newsview.php?ncode=1065588192395335",
-     "source": "바스켓코리아"
-    },
-    {
-     "title": "‘프로 첫 두자릿수 득점’ 장지민 “의지할 수 있는 선수가 되고 싶다“",
-     "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065590569432333",
-     "source": "점프볼"
+     "title": "“실적은 늘지만 주가 평가 낮아져”…SK증권, 삼성전기 목표가 135만원으로 하향",
+     "url": "https://stock.mk.co.kr/news/view/1209621",
+     "source": "매일경제 마켓"
     }
    ],
    "safe": true
   },
   {
    "rank": 3,
-   "keyword": "창원 lg 대 안양 정관장",
+   "keyword": "양민혁",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "스포츠",
+   "emo": "⚾",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "[오피셜] ‘韓축구 희소식’ 공식발표, “군 면제만 보고 뛰었다” 망언으로 공분 산 양민혁 입지 되찾을 기회…‘5경기 무승’ 베스테를로, 사령탑 전격 경질",
+     "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF--%E9%9F%93%E1%84%8E%E1%85%AE%E1%86%A8%E1%84%80%E1%85%AE-%E1%84%92%E1%85%B4%E1%84%89%E1%85%A9%E1%84%89%E1%85%B5%E1%86%A8-%E1%84%80%E1%85%A9%E1%86%BC%E1%84%89%E1%85%B5%E1%86%A8%E1%84%87%E1%85%A1%E1%86%AF%E1%84%91%E1%85%AD--%E1%84%80%E1%85%AE%E1%86%AB-%E1%84%86%E1%85%A7%E1%86%AB%E1%84%8C%E1%85%A6%E1%84%86%E1%85%A1%E1%86%AB-%E1%84%87%E1%85%A9%E1%84%80%E1%85%A9-%E1%84%84%E1%85%B1%E1%84%8B%E1%85%A5%E1%86%BB%E1%84%83%E1%85%A1-%E1%84%86%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%A5%E1%86%AB%E1%84%8B%E1%85%B3%E1%84%85%E1%85%A9-%E1%84%80%E1%85%A9%E1%86%BC%E1%84%87%E1%85%AE%E1%86%AB-%E1%84%89%E1%85%A1%E1%86%AB-%E1%84%8B%E1%85%A3%E1%86%BC%E1%84%86%E1%85%B5%E1%86%AB%E1%84%92%E1%85%A7%E1%86%A8-%E1%84%8B%E1%85%B5%E1%86%B8%E1%84%8C%E1%85%B5-%E1%84%83%E1%85%AC%E1%84%8E%E1%85%A1%E1%86%BD%E1%84%8B%E1%85%B3%E1%86%AF-%E1%84%80%E1%85%B5%E1%84%92%E1%85%AC--5%E1%84%80%E1%85%A7%E1%86%BC%E1%84%80%E1%85%B5-%E1%84%86%E1%85%AE%E1%84%89%E1%85%B3%E1%86%BC-%E1%84%87%E1%85%A6%E1%84%89%E1%85%B3%E1%84%90%E1%85%A6%E1%84%85%E1%85%B3%E1%86%AF%E1%84%85%E1%85%A9-%E1%84%89%E1%85%A1%E1%84%85%E1%85%A7%E1%86%BC%E1%84%90%E1%85%A1%E1%86%B8-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%80%E1%85%A7%E1%86%A8-%E1%84%80%E1%85%A7%E1%86%BC%E1%84%8C%E1%85%B5%E1%86%AF/bltbfe4ed75e2b30745",
+     "source": "Goal.com"
+    },
+    {
+     "title": "[오피셜]'병역 특례' 받고 사라진 양민혁에 찾아온 마지막 기회...\"강렬한 모습 안보여\" 혹평하던 샤라이 감독 전격 경질",
+     "url": "https://www.chosun.com/sports/world-football/2026/12/01/MUZDAN3EMI4WGNZWMIYWMNLEGM/",
+     "source": "조선일보"
+    },
+    {
+     "title": "'군 면제 발언 논란' 양민혁 공개 질타 \"경기 강도 부족\" 쓴소리 감독 떠났다…벨기에 임대팀 감독 교체 → 생존 위기서 새 국면",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022756",
+     "source": "SPOTV NEWS"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 4,
+   "keyword": "포포투",
    "traffic": "500+",
    "label": "약 500회 이상",
    "cat": "스포츠",
@@ -69,110 +97,82 @@
    "delta": 0,
    "news": [
     {
-     "title": "[사진] 리드, 가공할 높이",
-     "url": "https://www.chosun.com/sports/sports_photo/2026/12/03/HEYWCZLBMU2TOOJZGQ2DQZLBGE/",
-     "source": "조선일보"
+     "title": "MVP는 김진수? 이동경?‥'지지 호소 편지'까지 등장",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6870801_37004.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "[사진] 토마스, 골 향한 눈빛",
-     "url": "https://www.chosun.com/sports/sports_photo/2026/12/03/GBSTOZJQHAYTAOBZHE4WCYLBMU/",
-     "source": "조선일보"
+     "title": "‘사상 첫 3년 연속 수상 도전’ 이동경, ‘강원 공격 선봉’ 김대원, ‘서울 우승 주역’ 정승원…1997년생들의 각축전, 동료들이 선택한 K리그1 최고의 별은 누구?",
+     "url": "https://sports.donga.com/sports/article/all/20261202/135131568/1",
+     "source": "스포츠동아"
     },
     {
-     "title": "'부상 병동' 한숨 내쉰 조상현 LG 감독 \"휴식기에도 회복 실패... 8명서 훈련했다\" [창원 현장]",
-     "url": "https://www.mt.co.kr/sports/2026/12/03/2026120317340999613",
-     "source": "머니투데이"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 4,
-   "keyword": "업비트",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "[게시판] 업비트, 유튜브서 슈카·박정호 교수의 '박슈랩업' 첫 공개",
-     "url": "https://www.yna.co.kr/view/AKR20261203060500002",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "업비트에 '슈카' 뜬다…코인 넘어 경제·금융 콘텐츠로 외연 확장",
-     "url": "https://www.newsis.com/view/NISX20261203_0003893720",
-     "source": "뉴시스"
-    },
-    {
-     "title": "업비트, 슈카·박정호 교수와 경제 토크쇼 선보여",
-     "url": "https://www.lawissue.co.kr/view.php?ud=202612031420248697204ead0791_12",
-     "source": "로이슈"
+     "title": "\"인천 축구 얼마나 좋았는지 알리고 싶어\"...'승격팀의 엔진' 서재민, 영플레이어상 의지도 '팀'을 향했다[현장인터뷰]",
+     "url": "https://www.sportschosun.com/football/2026-12-02/202612020100018000001019",
+     "source": "스포츠조선"
     }
    ],
    "safe": true
   },
   {
    "rank": 5,
-   "keyword": "코인니스",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
+   "keyword": "유벤투스 대 사수올로",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "기타",
+   "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "매일 콜라 5캔, 단 음식에 소금 팍팍 뿌린 버핏…96세까지 산 비결은",
-     "url": "https://www.mt.co.kr/world/2026/12/03/2026120308044428670",
-     "source": "머니투데이"
+     "title": "Juventus vs Sassuolo: Coppa Italia stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/c94gn50rn53mt",
+     "source": "BBC"
     },
     {
-     "title": "“공짜인데 복리처럼 불어나”…버핏이 전한 마지막 투자 철학? [지금뉴스]",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8728851",
-     "source": "KBS 뉴스"
+     "title": "Where to watch Juventus vs Sassuolo in the Italian Cup",
+     "url": "https://www.juventus.com/en/news/articles/where-to-watch-juventus-vs-sassuolo-in-the-italian-cup-03-12-26",
+     "source": "Juventus.com"
     },
     {
-     "title": "1.8조원 부자 NBA스타 르브론... \"버핏 덕분에 자산 포트폴리오 구축\"",
-     "url": "https://www.chosun.com/sports/sports_general/2026/12/03/FOB4GIUGR5GYXFYSPUJIAQEPCI/",
-     "source": "조선일보"
+     "title": "Spalletti: \"We need to rebuild the right spirit for the next match\"",
+     "url": "https://sports.yahoo.com/soccer/articles/spalletti-rebuild-spirit-next-match-161200706.html",
+     "source": "Yahoo Sports"
     }
    ],
    "safe": true
   },
   {
    "rank": 6,
-   "keyword": "서인영",
+   "keyword": "스팸",
    "traffic": "200+",
    "label": "약 200회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
+   "cat": "기타",
+   "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "서인영, 2000만원 드레스 입다가 터져...\"사고야, 사고\" 비명",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/03/2026120306240928524",
-     "source": "머니투데이"
+     "title": "CJ제일제당, 무신사와 협업…'스팸' 티셔츠 선보인다",
+     "url": "https://www.yna.co.kr/view/AKR20261203041300030",
+     "source": "연합뉴스"
     },
     {
-     "title": "서인영 몸 본 필라테스 원장 \"완전 콜라병…비율 끝장\"",
-     "url": "https://www.newsis.com/view/NISX20261202_0003893294",
-     "source": "뉴시스"
+     "title": "“'스팸' 티셔츠 입어볼래”…CJ제일제당, 무신사와 식품 브랜드 IP 협업",
+     "url": "https://www.etnews.com/20261203000316",
+     "source": "전자신문"
     },
     {
-     "title": "서인영, 장원영에 유튜브 섭외 \"회사에 물어본댔는데···너무 간절\"('개과천선')",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/02/GBSGMMLEGFQTCM3CGMZDIOBUGI/",
-     "source": "조선일보"
+     "title": "“밥도둑에서 시선도둑으로”… CJ제일제당, 무신사와 ‘스팸’을 시작으로 국민 식품 브랜드 IP 릴레이 협업 나선다",
+     "url": "https://cjnews.cj.net/%EB%B0%A5%EB%8F%84%EB%91%91%EC%97%90%EC%84%9C-%EC%8B%9C%EC%84%A0%EB%8F%84%EB%91%91%EC%9C%BC%EB%A1%9C-cj%EC%A0%9C%EC%9D%BC%EC%A0%9C%EB%8B%B9-%EB%AC%B4%EC%8B%A0%EC%82%AC/",
+     "source": "CJ 뉴스룸"
     }
    ],
    "safe": true
   },
   {
    "rank": 7,
-   "keyword": "황정민",
+   "keyword": "계엄",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "기타",
@@ -181,59 +181,103 @@
    "delta": 0,
    "news": [
     {
-     "title": "황정민·염정아부터 윤경호·임성재…'크로스 2' 개성 만점 캐릭터 총출동",
-     "url": "https://www.newspim.com/news/view/20261203001063",
-     "source": "뉴스핌"
+     "title": "장동혁 어묵 사 먹으려하자 사장님 “그냥 가세요”…충남 시장서 ‘면박’",
+     "url": "https://www.hani.co.kr/arti/politics/politics_general/1290425.html",
+     "source": "한겨레"
     },
     {
-     "title": "황정민 염정아, ‘크로스2’ 캐릭터 스틸 보니",
-     "url": "https://www.mk.co.kr/news/hot-issues/12224867",
-     "source": "매일경제"
+     "title": "계엄 2년, 상처 치유도 통합도 못한 정치",
+     "url": "https://www.donga.com/news/Politics/article/all/20261204/135140892/2",
+     "source": "동아일보"
     },
     {
-     "title": "황정민, '크로스 2' 공개 계기로 언론에 모습 드러낼까?",
-     "url": "https://www.mediapen.com/news/view/1142108",
-     "source": "미디어펜"
+     "title": "오세훈 “반성의 완성은 화합”…한동훈 “尹 진솔하게 사과해야”",
+     "url": "https://www.joongang.co.kr/article/25484338",
+     "source": "중앙일보"
     }
    ],
    "safe": true
   },
   {
    "rank": 8,
-   "keyword": "코인판",
+   "keyword": "토트넘 홋스퍼 fc",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "경제·재테크",
+   "emo": "💰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "‘충격-독점 보도’ 손흥민 토트넘 이적→‘뒷거래 비밀 상업 계약’ 맺었다···스퍼스 “계약 존재는 인정, 다만 ...",
+     "url": "https://sports.khan.co.kr/article/202612021111003",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "英 단독 보도! 손흥민도 몰랐던 '충격 비하인드' 있나, 토트넘 이적 '비밀 계약' 주장 등장...\"별도 수익 챙겼나\" 주장까지",
+     "url": "https://www.sportschosun.com/football/2026-12-03/202612030100023730001468",
+     "source": "스포츠조선"
+    },
+    {
+     "title": "손흥민 이적 때 비밀계약 파문! 토트넘, 前 에이전트 때문에 징계 받나→\"한국 매출 일부 받는다\" 11년 만에 들통 났다…英 당국 조사 착수",
+     "url": "https://www.xportsnews.com/article/2225004",
+     "source": "엑스포츠뉴스"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 9,
+   "keyword": "토트넘",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
-   "news": [],
+   "news": [
+    {
+     "title": "EPL 역대 최초 한국인 동상? 심지어 손흥민 토트넘 최초?… 스퍼스웹 \"SON, 케인보다 적합한 이유 있다\"",
+     "url": "https://www.sportschosun.com/football/2026-12-03/202612030100026510001680",
+     "source": "스포츠조선"
+    },
+    {
+     "title": "손흥민, 토트넘 역사상 최초 동상의 주인공 되나…2027년 1월 본격 논의→\"케인과 달리 전성기 전체를 토트넘에서 보냈다\"",
+     "url": "https://m.news.nate.com/view/20261203n39807",
+     "source": "네이트"
+    },
+    {
+     "title": "“해리 케인보다 손흥민 동상이 먼저다” 10년 헌신 인정 받을까…토트넘 동상 건립 절차 본격화",
+     "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=101732",
+     "source": "포포투"
+    }
+   ],
    "safe": true
   },
   {
-   "rank": 9,
-   "keyword": "빗썸",
+   "rank": 10,
+   "keyword": "근육",
    "traffic": "100+",
    "label": "약 100회 이상",
-   "cat": "IT·테크",
-   "emo": "💻",
+   "cat": "기타",
+   "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "빗썸, 전사 AI 내재화 속도…‘AI-Native 기업’ 도약 본격화",
-     "url": "https://www.electimes.com/news/articleView.html?idxno=375669",
-     "source": "전기신문"
+     "title": "나이 들수록 근육에 지방 쌓인다…근력 약해지는 또 다른 이유",
+     "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550602",
+     "source": "약사공론"
     },
     {
-     "title": "빗썸, 내년 '1인 1 AI 에이전트' 시대 연다…일하는 방식부터 거래 환경까지 혁신",
-     "url": "https://www.newsis.com/view/NISX20261203_0003893565",
-     "source": "뉴시스"
+     "title": "나이 들어도 다리 힘 유지하려면?⋯근육 크기만 봐선 안 되는 이유",
+     "url": "https://kormedi.com/2918117/",
+     "source": "코메디닷컴"
     },
     {
-     "title": "빗썸, AI 전면 도입 추진…고객 서비스부터 이상거래 탐지까지",
-     "url": "https://www.yna.co.kr/view/AKR20261203067500002",
-     "source": "연합뉴스"
+     "title": "“허벅지 근육 지켜준다”… 고기만 챙기던 사람, 주목할 반찬 ‘두 가지’",
+     "url": "https://health.chosun.com/site/data/html_dir/2026/12/02/2026120201940.html",
+     "source": "헬스조선"
     }
    ],
    "safe": true
