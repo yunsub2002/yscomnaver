@@ -38,6 +38,10 @@ def pick(now, base):
     bank = load_bank()
     up = os.path.join(base, "deep_used.json")
     used = json.load(open(up, encoding="utf-8")) if os.path.exists(up) else []
+    pri = [a for v in bank.values() for a in v if a.get("priority") and a["id"] not in used]   # 2026.12.04: 검색·고단가 우선 글 먼저 (id 순)
+    if pri:
+        a = sorted(pri, key=lambda x: x["id"])[0]; used.append(a["id"])
+        json.dump(used, open(up, "w", encoding="utf-8")); return a
     rp = os.path.join(base, "deep_rot.json")
     ri = json.load(open(rp, encoding="utf-8")).get("i", 0) if os.path.exists(rp) else 0
     rot = ROT[ri % len(ROT):] + ROT[:ri % len(ROT)]            # 분야를 순서대로 돌아가며 (2026.12)

@@ -15,6 +15,9 @@ on:
         type: choice
         default: hot
         options: [issue, hot, deep, post, kids, kidshot, rank]
+      count:
+        description: '한 번에 만들 글 수 (deep 모드에서 여러 편 연속, 기본 1)'
+        default: '1'
 
 permissions:
   contents: write
@@ -26,7 +29,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -51,7 +54,12 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
-        run: python trend_bot/make_post.py --out .
+          COUNT: ${{ github.event.inputs.count || '1' }}
+        run: |
+          for i in $(seq 1 ${COUNT:-1}); do
+            echo "===== $i / ${COUNT:-1} ====="
+            python trend_bot/make_post.py --out . || exit 1
+          done
       - name: 저장소에 올리기 (대시보드 자동 반영 · 모든 기록 축적)
         run: |
           git config user.name "trend-bot"
