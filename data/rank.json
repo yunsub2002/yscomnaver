@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T01:53:00+09:00",
- "prev_updated": "2026-12-04T20:07:00+09:00",
+ "updated": "2026-12-05T02:06:00+09:00",
+ "prev_updated": "2026-12-05T01:53:00+09:00",
  "items": [
   {
    "rank": 1,
@@ -9,7 +9,7 @@
    "label": "약 2,000회 이상",
    "cat": "연예·방송",
    "emo": "🎬",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -37,7 +37,7 @@
    "label": "약 1,000회 이상",
    "cat": "연예·방송",
    "emo": "🎬",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -65,7 +65,7 @@
    "label": "약 500회 이상",
    "cat": "경제·재테크",
    "emo": "💰",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -74,9 +74,9 @@
      "source": "경향신문"
     },
     {
-     "title": "\"비트코인 암호 풀리나?\" 5만달러 주르륵…관전포인트는",
-     "url": "https://www.mt.co.kr/stock/2026/12/04/2026120415514567929",
-     "source": "머니투데이"
+     "title": "비트코인 하루 새 14% 폭락…AI가 불러온 새로운 공포",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60452",
+     "source": "주간조선"
     },
     {
      "title": "블록체인 무용지물 공포에 …가상자산시장 ‘와르르’",
@@ -88,69 +88,13 @@
   },
   {
    "rank": 4,
-   "keyword": "전공의",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "빅5 전공의 모집 성적표…가톨릭 지원율 1위, 삼성서울 미달과 최소",
-     "url": "https://www.medigatenews.com/news/866731859",
-     "source": "MEDI:GATE NEWS"
-    },
-    {
-     "title": "빅5 레지던트 지원율 136%…내과·소청과 미달",
-     "url": "https://dailymedi.com/news/news_view.php?wr_id=943375",
-     "source": "데일리메디"
-    },
-    {
-     "title": "대구 2027년 상반기 전공의 지원율 68.0%…필수의료과 여전히 미달",
-     "url": "https://www.imaeil.com/page/view/2026120418481075460",
-     "source": "매일신문"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 5,
-   "keyword": "경상북도",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "경북도의회 예결특위, 2027년도 도교육청 예산안 심사 실시",
-     "url": "https://go.seoul.co.kr/news/newsView.php?id=20261203500275",
-     "source": "서울Pn"
-    },
-    {
-     "title": "경북체육회장 중징계 요구·소송 패소…도의회 \"보조금 감액 검토\"",
-     "url": "https://www.news1.kr/local/daegu-gyeongbuk/6373465",
-     "source": "뉴스1"
-    },
-    {
-     "title": "경북도의회 예결특위, 2027년도 예산안 종합심사 마무리",
-     "url": "https://www.newspim.com/news/view/20261204001085",
-     "source": "뉴스핌"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 6,
    "keyword": "박관천",
-   "traffic": "100+",
-   "label": "약 100회 이상",
+   "traffic": "200+",
+   "label": "약 200회 이상",
    "cat": "사회·정치",
    "emo": "📰",
-   "move": "new",
-   "delta": 0,
+   "move": "up",
+   "delta": 2,
    "news": [
     {
      "title": "[단독] 국감 뒤 항의…‘처신 논란’ 박관천 靑경호처 정책관 사표",
@@ -171,13 +115,69 @@
    "safe": false
   },
   {
+   "rank": 5,
+   "keyword": "전공의",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "down",
+   "delta": -1,
+   "news": [
+    {
+     "title": "빅5 전공의 모집 성적표…가톨릭 지원율 1위, 삼성서울 미달과 최소",
+     "url": "https://www.medigatenews.com/news/866731859",
+     "source": "MEDI:GATE NEWS"
+    },
+    {
+     "title": "빅5 레지던트 지원율 136%…내과·소청과 미달",
+     "url": "https://dailymedi.com/news/news_view.php?wr_id=943375",
+     "source": "데일리메디"
+    },
+    {
+     "title": "대구 2027년 상반기 전공의 지원율 68.0%…필수의료과 여전히 미달",
+     "url": "https://www.imaeil.com/page/view/2026120418481075460",
+     "source": "매일신문"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 6,
+   "keyword": "경상북도",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "down",
+   "delta": -1,
+   "news": [
+    {
+     "title": "경북도의회 예결특위, 2027년도 도교육청 예산안 심사 실시",
+     "url": "https://go.seoul.co.kr/news/newsView.php?id=20261203500275",
+     "source": "서울Pn"
+    },
+    {
+     "title": "경북체육회장 중징계 요구·소송 패소…도의회 \"보조금 감액 검토\"",
+     "url": "https://www.news1.kr/local/daegu-gyeongbuk/6373465",
+     "source": "뉴스1"
+    },
+    {
+     "title": "경북도의회 예결특위, 2027년도 예산안 종합심사 마무리",
+     "url": "https://www.newspim.com/news/view/20261204001085",
+     "source": "뉴스핌"
+    }
+   ],
+   "safe": true
+  },
+  {
    "rank": 7,
    "keyword": "이선민",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -205,7 +205,7 @@
    "label": "약 100회 이상",
    "cat": "날씨·생활",
    "emo": "🌤",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -233,7 +233,7 @@
    "label": "약 100회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
