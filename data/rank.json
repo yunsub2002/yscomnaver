@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T02:02:00+09:00",
- "prev_updated": "2026-12-05T16:27:00+09:00",
+ "updated": "2026-12-06T02:16:00+09:00",
+ "prev_updated": "2026-12-06T02:02:00+09:00",
  "items": [
   {
    "rank": 1,
@@ -9,7 +9,7 @@
    "label": "약 5,000회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -23,78 +23,22 @@
      "source": "조선일보"
     },
     {
-     "title": "세종 도심에 KTX·태안에 첫 철도…국가철도망 계획안 반영",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8730523",
-     "source": "KBS 뉴스"
+     "title": "[기획·분석] 수도권 서남부 철도 지도를 다시 그리다…‘신분당선 연장선’ 국가철도망 추가검토 반영의 의미와 과제",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338645",
+     "source": "인천일보"
     }
    ],
    "safe": true
   },
   {
    "rank": 2,
-   "keyword": "맨유",
-   "traffic": "5000+",
-   "label": "약 5,000회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "[속보] “1명 도착했다” 맨유, 버스 시위에 발 묶인 사이 부상으로 이탈했던 발레바, 경기장 입성",
-     "url": "https://sports.khan.co.kr/article/202612060020003",
-     "source": "스포츠경향"
-    },
-    {
-     "title": "'맨유 감독' 포체티노, '주장' B.페르난데스 향해 따끔한 한 마디...\"예의 갖추고 침착해야\"",
-     "url": "https://www.chosun.com/sports/world-football/2026/12/05/ME2TKMZUMUYGEZTFMEZDENJWG4/",
-     "source": "조선일보"
-    },
-    {
-     "title": "[속보] 맨유, 경기도 못 뛸 위기! 복면 쓴 팬들 '충격 버막'...\"어디에도 가지 못하게 해라\" 시위→포체티노 직접 내렸다",
-     "url": "https://www.mt.co.kr/sports/2026/12/05/202612052237778691O",
-     "source": "머니투데이"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 3,
-   "keyword": "울브스 대 사우샘프턴",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "Championship: Wolves 4-1 up against Southampton and heading top; Stoke and West Brom also winning",
-     "url": "https://www.bbc.com/sport/football/live/ckvg29n25p30t",
-     "source": "BBC"
-    },
-    {
-     "title": "Wolves vs Southampton LIVE, Latest Score and Updates in EFL Championship (4-1)",
-     "url": "https://www.vavel.com/en/football/2026/12/05/1282161-wolves-vs-southampton-live-latest-score-goals-and-efl-championship-updates.html",
-     "source": "VAVEL.com"
-    },
-    {
-     "title": "Wolverhampton Wanderers v Southampton: Championship stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/c804wgywqpqvt",
-     "source": "BBC"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 4,
    "keyword": "스포츠중계",
    "traffic": "500+",
    "label": "약 500회 이상",
    "cat": "스포츠",
    "emo": "⚾",
-   "move": "new",
-   "delta": 0,
+   "move": "up",
+   "delta": 2,
    "news": [
     {
      "title": "하일성과 야구 중계 콤비…유수호 전 KBS 캐스터 별세",
@@ -115,14 +59,14 @@
    "safe": true
   },
   {
-   "rank": 5,
+   "rank": 3,
    "keyword": "이호재",
    "traffic": "500+",
    "label": "약 500회 이상",
    "cat": "연예·방송",
    "emo": "🎬",
-   "move": "new",
-   "delta": 0,
+   "move": "up",
+   "delta": 2,
    "news": [
     {
      "title": "60여년 연기 외길 걸은 거목 이호재 별세…전날까지 무대 투혼(종합2보)",
@@ -143,42 +87,70 @@
    "safe": true
   },
   {
-   "rank": 6,
+   "rank": 4,
    "keyword": "챔피언십",
    "traffic": "100+",
    "label": "약 100회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
-   "move": "new",
-   "delta": 0,
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "up",
+   "delta": 2,
    "news": [
-    {
-     "title": "인디애나-UCLA 빅텐 챔피언십 격돌…후버·디펜바흐 화력 맞대결 : NCAA풋볼",
-     "url": "https://news.jkn.co.kr/post/1146873",
-     "source": "재경일보"
-    },
-    {
-     "title": "텍사스 롱혼스 대 조지아 불독스, SEC 챔피언십…주요 선수 기록과 관전 포인트 : NCAA풋볼",
-     "url": "https://news.jkn.co.kr/post/1146869",
-     "source": "재경일보"
-    },
     {
      "title": "스마일게이트, ‘CFS 2026 그랜드 파이널’ 챔피언십 스테이지 돌입",
      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317001",
      "source": "스트레이트뉴스"
+    },
+    {
+     "title": "올게이머스, 1:2 클러치로 10:8 승리 이끌며 브래킷행",
+     "url": "https://www.thisisgame.com/articles/433565",
+     "source": "디스이즈게임"
+    },
+    {
+     "title": "‘CFS 2026 그랜드 파이널’ 챔피언십 스테이지 돌입… 4강 대진 확정",
+     "url": "https://www.osen.co.kr/article/G1112919501",
+     "source": "OSEN"
     }
    ],
    "safe": true
   },
   {
-   "rank": 7,
-   "keyword": "코모",
+   "rank": 5,
+   "keyword": "무료중계",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
+   "news": [
+    {
+     "title": "UAE서 추방돼 인천 온 순간 '철컥'‥집에서 9억 나온 이들의 정체",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6870414_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "불법도박 범죄, 조직의 규모보다 중요한 개인의 책임",
+     "url": "https://www.tsisalaw.com/mobile/article.html?no=31199",
+     "source": "더시사법률"
+    },
+    {
+     "title": "’웹툰’ 미끼로 도박판 유인…청소년까지 모집책으로",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261202230138eL3",
+     "source": "연합뉴스TV"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 6,
+   "keyword": "코모",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "up",
+   "delta": 1,
    "news": [
     {
      "title": "\"대충격\" '19위' 강등 위기 맨유 진짜 안 풀린다…레알 마드리드, 2004년생 니코 파스 '8000만 유로' 바이백 옵션 보유",
@@ -199,14 +171,14 @@
    "safe": false
   },
   {
-   "rank": 8,
+   "rank": 7,
    "keyword": "레드불 t1",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "스포츠",
    "emo": "⚾",
-   "move": "new",
-   "delta": 0,
+   "move": "up",
+   "delta": 1,
    "news": [
     {
      "title": "SOOP, '레드불 리그 오브 잇츠 오운 2026' 한국어 생중계",
@@ -219,9 +191,9 @@
      "source": "게임메카"
     },
     {
-     "title": "[LCK] 페이커 옆에 다시 선 레클레스…T1, 유럽 3대 강호와 격돌",
-     "url": "https://www.asportstv.kr/news/articleView.html?idxno=2375",
-     "source": "https://www.asportstv.kr/"
+     "title": "T1과 레클레스가 다시 만난다…SOOP, 유럽 강호와 맞대결 생중계",
+     "url": "https://www.ppss.kr/news/articleView.html?idxno=324807",
+     "source": "www.ppss.kr"
     }
    ],
    "safe": true
