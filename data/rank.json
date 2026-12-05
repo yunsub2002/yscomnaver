@@ -1,122 +1,206 @@
 {
- "updated": "2026-12-06T02:16:00+09:00",
- "prev_updated": "2026-12-06T02:02:00+09:00",
+ "updated": "2026-12-06T08:02:00+09:00",
+ "prev_updated": "2026-12-06T02:16:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "사업",
-   "traffic": "5000+",
-   "label": "약 5,000회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "same",
+   "keyword": "이적",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
+   "cat": "스포츠",
+   "emo": "⚾",
+   "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "제5차 국가철도망 계획안 공개…GTX-D·E·F 구축 등 103조 6000억 규모",
-     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977224",
-     "source": "대한민국 정책브리핑"
+     "title": "'308억' 구자욱의 유탄? '셀프 방출→고향 컴백' 김재환에게 향하나…20인 보호명단 풀릴까",
+     "url": "https://www.mt.co.kr/sports/2026/12/06/202612051738772777O",
+     "source": "머니투데이"
     },
     {
-     "title": "인천공항서 KTX 바로 탄다… 부산까지 2시간 30분",
-     "url": "https://www.chosun.com/national/transport-environment/2026/12/05/UUKM25MLZNBAZMKQQA3TWPZBBE/",
-     "source": "조선일보"
+     "title": "[한마당] 팬에게는 FA가 없다",
+     "url": "https://www.kmib.co.kr/article/20261204500652",
+     "source": "국민일보"
     },
     {
-     "title": "[기획·분석] 수도권 서남부 철도 지도를 다시 그리다…‘신분당선 연장선’ 국가철도망 추가검토 반영의 의미와 과제",
-     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338645",
-     "source": "인천일보"
+     "title": "삼성 옛 코치 이마에 \"구자욱 이적 충격…프랜차이즈 스타 중 스타였는데\"",
+     "url": "https://www.newsis.com/view/NISX20261205_0003897035",
+     "source": "뉴시스"
     }
    ],
    "safe": true
   },
   {
    "rank": 2,
-   "keyword": "스포츠중계",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
-   "move": "up",
-   "delta": 2,
-   "news": [
-    {
-     "title": "하일성과 야구 중계 콤비…유수호 전 KBS 캐스터 별세",
-     "url": "https://www.khan.co.kr/article/202612041346001",
-     "source": "경향신문"
-    },
-    {
-     "title": "“세컨 오바, 래프트 오바” 유수호 전 KBS 캐스터 ‘하늘에서도 마이크를’",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8730430",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "하일성과 야구, 오관영과 배구…유수호 前 KBS 스포츠캐스터 별세",
-     "url": "https://www.yna.co.kr/view/AKR20261204023800505",
-     "source": "연합뉴스"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 3,
-   "keyword": "이호재",
+   "keyword": "옥주현",
    "traffic": "500+",
    "label": "약 500회 이상",
    "cat": "연예·방송",
    "emo": "🎬",
-   "move": "up",
-   "delta": 2,
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "60여년 연기 외길 걸은 거목 이호재 별세…전날까지 무대 투혼(종합2보)",
-     "url": "https://www.yna.co.kr/view/AKR20261205054452005",
-     "source": "연합뉴스"
+     "title": "송승환·유준상, '제자 성폭행' 남경주 탄원 철회서 제출",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120417151332484",
+     "source": "머니투데이"
     },
     {
-     "title": "연극 거목 이호재, '미스터 션샤인'으로 MZ도 알아본 '조선의 어른'",
-     "url": "https://www.newsis.com/view/NISX20261206_0003897218",
-     "source": "뉴시스"
+     "title": "'탄원서' 쓰는 한국 vs '도덕성 조항' 꺼내는 영미… 공연계 위기 대응의 온도차 [박지현의 아트월드]",
+     "url": "https://www.fnnews.com/news/202612050214269159",
+     "source": "파이낸셜뉴스"
     },
     {
-     "title": "원로배우 이호재 별세…60년 연기 외길 걸은 ‘연극계 큰 별’ 지다",
-     "url": "https://sports.khan.co.kr/article/202612060053003",
-     "source": "스포츠경향"
+     "title": "“옥주현 비난 성명 배우들 남경주엔 가만 있나”…뮤지컬계에 ‘남경주 인맥’ 불똥 튀었다",
+     "url": "https://biz.heraldcorp.com/article/10959684",
+     "source": "헤럴드경제"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 3,
+   "keyword": "적금",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "청년미래적금 2차 모집 41만 명 가입‥내년 1분기 3차 모집",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/6870744_36932.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "청년미래적금 2차, 41.4만명 계좌 개설…\"내년 1분기에 3차 실시\"",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=03949126645674912",
+     "source": "마켓인"
+    },
+    {
+     "title": "청년미래적금 신청자 40% 미가입…내년 소득 문턱 없앤다",
+     "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905541",
+     "source": "뉴스웍스"
     }
    ],
    "safe": true
   },
   {
    "rank": 4,
-   "keyword": "챔피언십",
-   "traffic": "100+",
-   "label": "약 100회 이상",
+   "keyword": "예방 접종",
+   "traffic": "500+",
+   "label": "약 500회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "up",
-   "delta": 2,
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "스마일게이트, ‘CFS 2026 그랜드 파이널’ 챔피언십 스테이지 돌입",
-     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317001",
-     "source": "스트레이트뉴스"
+     "title": "어르신에겐 고면역 백신…내년 국가예방접종 뭐가 달라지나",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8731027",
+     "source": "KBS 뉴스"
     },
     {
-     "title": "올게이머스, 1:2 클러치로 10:8 승리 이끌며 브래킷행",
-     "url": "https://www.thisisgame.com/articles/433565",
-     "source": "디스이즈게임"
+     "title": "내년 12∼26세 여성 HPV 무료접종…질병청 예산 1조5천억원",
+     "url": "https://www.yna.co.kr/view/AKR20261203147500530",
+     "source": "연합뉴스"
     },
     {
-     "title": "‘CFS 2026 그랜드 파이널’ 챔피언십 스테이지 돌입… 4강 대진 확정",
-     "url": "https://www.osen.co.kr/article/G1112919501",
-     "source": "OSEN"
+     "title": "내년 가을에는 75세 이상 독감 백신 바뀐다…'고면역원성' 주목",
+     "url": "https://www.news1.kr/bio/welfare-medical/6376739",
+     "source": "뉴스1"
     }
    ],
    "safe": true
   },
   {
    "rank": 5,
-   "keyword": "무료중계",
+   "keyword": "맨시티",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "스포츠",
+   "emo": "⚾",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "맨시티, 브렌트퍼드 원정서 홀란 페널티킥으로 1-0 승리",
+     "url": "https://www.sisamagazine.co.kr/hot/cf823fa9-454e-42b5-a21e-0aacecbc7592",
+     "source": "시사매거진"
+    },
+    {
+     "title": "흔들리는 EPL ‘빅6’ 구도…이제는 ‘빅3’ 시대?",
+     "url": "https://sports.khan.co.kr/article/202612031422003",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "‘리그 3연속 무승부→PL 2연패 대위기’ 아스널, 라커룸서 선수단 격렬 언쟁...아르테타 “토트넘 꺾고 분위기 반전할 것”",
+     "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=699974",
+     "source": "인터풋볼"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 6,
+   "keyword": "부산날씨",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "날씨·생활",
+   "emo": "🌤",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "경남에 최고 96㎜ 비…나무 쓰러지고 낙뢰로 507가구 한때 정전",
+     "url": "https://www.yna.co.kr/view/AKR20261206006900052",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "부산, 흐리고 비…예상강수량 5~40㎜",
+     "url": "https://www.newsis.com/view/NISX20261206_0003897238",
+     "source": "뉴시스"
+    },
+    {
+     "title": "부산서부 등 3곳 강풍경보",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8731104",
+     "source": "KBS 뉴스"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 7,
+   "keyword": "대구날씨",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "날씨·생활",
+   "emo": "🌤",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "캠핑카 3대 고립돼 시민 3명 구조…대구·경북 곳곳에 폭우",
+     "url": "https://www.yna.co.kr/view/AKR20261206003400053",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "기상청 \"울릉읍 인근 시간당 100mm 폭우‥안전 확보해야\"",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6871239_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "경북 울릉도·독도에 호우경보",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8731065",
+     "source": "KBS 뉴스"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 8,
+   "keyword": "조진웅",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "기타",
@@ -125,75 +209,47 @@
    "delta": 0,
    "news": [
     {
-     "title": "UAE서 추방돼 인천 온 순간 '철컥'‥집에서 9억 나온 이들의 정체",
-     "url": "https://imnews.imbc.com/news/2026/society/article/6870414_36918.html",
-     "source": "MBC 뉴스"
+     "title": "'두번째 시그널', 캐릭터 티저·포스터 공개…조진웅 흔적 싹 지웠다",
+     "url": "https://www.ytn.co.kr/_sn/0117_202612030948172773",
+     "source": "YTN"
     },
     {
-     "title": "불법도박 범죄, 조직의 규모보다 중요한 개인의 책임",
-     "url": "https://www.tsisalaw.com/mobile/article.html?no=31199",
-     "source": "더시사법률"
-    },
-    {
-     "title": "’웹툰’ 미끼로 도박판 유인…청소년까지 모집책으로",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261202230138eL3",
-     "source": "연합뉴스TV"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 6,
-   "keyword": "코모",
-   "traffic": "100+",
-   "label": "약 100회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "up",
-   "delta": 1,
-   "news": [
-    {
-     "title": "\"대충격\" '19위' 강등 위기 맨유 진짜 안 풀린다…레알 마드리드, 2004년생 니코 파스 '8000만 유로' 바이백 옵션 보유",
-     "url": "https://www.chosun.com/sports/world-football/2026/12/05/GY3GCNZUGU2WCMDCHA3TEMJVMU/",
+     "title": "김혜수, '소년범 은퇴' 조진웅 탓 6개월 꾹 참았다..이틀간 쏟아낸 '시그널2'·19장 [Oh!쎈 이슈]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/05/G43DOY3BGI3WIYZVG4ZGKMJQMM/",
      "source": "조선일보"
     },
     {
-     "title": "아스널, MU와 Nico Paz 영입 경쟁 합류…Arteta 요청으로 뛰어들었다",
-     "url": "https://m.dongqiudi.com/ko/news/315159",
-     "source": "懂球帝"
-    },
-    {
-     "title": "초대박! '강등 위기' 맨체스터 유나이티드 구할 구세주 등장? 포체티노 체제 '1호 영입' 후보로 파스 급부상→\"1372억 지불할 여력 충분해\"",
-     "url": "https://mhnse.com/news/articleView.html?idxno=1722484",
-     "source": "MHN스포츠"
+     "title": "한국선 조진웅 흔적 지웠는데...'시그널' 일본 보도자료엔 이름 등장",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/05/2026120520260615119",
+     "source": "머니투데이"
     }
    ],
-   "safe": false
+   "safe": true
   },
   {
-   "rank": 7,
-   "keyword": "레드불 t1",
+   "rank": 9,
+   "keyword": "지도",
    "traffic": "100+",
    "label": "약 100회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
-   "move": "up",
-   "delta": 1,
+   "cat": "경제·재테크",
+   "emo": "💰",
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "SOOP, '레드불 리그 오브 잇츠 오운 2026' 한국어 생중계",
-     "url": "https://zdnet.co.kr/view/?no=20261203181835",
-     "source": "지디넷코리아"
+     "title": "정병용 하남시의장 \"신도시 교통 불편 반복 안 돼…교통 대책 먼저\"",
+     "url": "https://www.news1.kr/local/gyeonggi/6376335",
+     "source": "뉴스1"
     },
     {
-     "title": "레클레스와 T1 재회, SOOP LoL 레드불 이벤트전 생중계",
-     "url": "https://www.gamemeca.com/view.php?gid=1784767",
-     "source": "게임메카"
+     "title": "이현재 발품 행정, 하남 철도 지도 바꿔",
+     "url": "http://www.hanamilbo.net/news/articleView.html?idxno=12861",
+     "source": "하남일보"
     },
     {
-     "title": "T1과 레클레스가 다시 만난다…SOOP, 유럽 강호와 맞대결 생중계",
-     "url": "https://www.ppss.kr/news/articleView.html?idxno=324807",
-     "source": "www.ppss.kr"
+     "title": "하남시, K-컬처 사업 판 키운다…AI 전문가 영입해 투자유치 강화",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011085",
+     "source": "아시아투데이"
     }
    ],
    "safe": true
