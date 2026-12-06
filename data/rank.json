@@ -1,255 +1,183 @@
 {
- "updated": "2026-12-06T12:51:00+09:00",
- "prev_updated": "2026-12-06T12:21:00+09:00",
+ "updated": "2026-12-06T22:13:00+09:00",
+ "prev_updated": "2026-12-06T12:51:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "육아휴직",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "same",
+   "keyword": "내일 날씨",
+   "traffic": "500000+",
+   "label": "약 50만 회 이상",
+   "cat": "날씨·생활",
+   "emo": "🌤",
+   "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "\"4개월 일찍 왔어요\" 육아휴직자 복귀에…발칵 뒤집힌 사연 [곽용희의 인사노무노트]",
-     "url": "https://www.hankyung.com/article/202612025217i",
-     "source": "한국경제"
+     "title": "[내일 날씨] 전국 겨울비…남부·제주 시간당 10~20㎜ 강한 비",
+     "url": "https://www.mt.co.kr/society/2026/12/06/2026120617273193859",
+     "source": "머니투데이"
     },
     {
-     "title": "‘유령 취업’…출산휴가·육아휴직 급여 챙겨",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8731049",
-     "source": "KBS 뉴스"
+     "title": "[날씨] 주말∼휴일 '겨울 호우'...오후부터 남부 강한 비",
+     "url": "https://www.ytn.co.kr/_ln/0108_202612061101136965",
+     "source": "YTN"
     },
     {
-     "title": "출근 한 번 안 하고 2천만원 꿀꺽…육아급여 타낸 수법은?",
-     "url": "https://news.jtbc.co.kr/article/NB12331388",
-     "source": "JTBC"
+     "title": "[날씨] 내일 절기 ’대설’ 전국 비…동해안 최대 80㎜",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261206184831zCj",
+     "source": "연합뉴스TV"
     }
    ],
    "safe": true
   },
   {
    "rank": 2,
-   "keyword": "성과급",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
-   "cat": "IT·테크",
-   "emo": "💻",
-   "move": "same",
+   "keyword": "국가유공자",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "삼성전자 전삼노 노조, 반도체 성과급 지급 제동…DX 위주 전환",
-     "url": "https://www.yna.co.kr/view/AKR20261205039100003",
-     "source": "연합뉴스"
+     "title": "“국가유공자 요건은 인정, 등급은 미달”… 325호정 중 혼자 탈락한 제1연평해전 통신병",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60423",
+     "source": "주간조선"
     },
     {
-     "title": "수억 성과급 삼성전자는 ‘귀족노조’?…“정당한 세수로 진짜 연대 설계했어야”",
-     "url": "https://www.hani.co.kr/arti/society/labor/1290676.html",
-     "source": "한겨레"
-    },
-    {
-     "title": "여전한 노노갈등 속 새 임단협…삼성전자, 더 커진 보상 딜레마",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04204966645675240",
-     "source": "마켓인"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 3,
-   "keyword": "kf-21 보라매",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
-   "cat": "IT·테크",
-   "emo": "💻",
-   "move": "same",
-   "delta": 0,
-   "news": [
-    {
-     "title": "스텔스기·로봇 병사 앞세운 중국, 여객기 엔진 국산화는 2028년 이후로 밀렸다",
-     "url": "https://www.g-enews.com/article/Economy/2026/12/202612060606434801fda4f5ab74_1",
-     "source": "글로벌이코노믹"
-    },
-    {
-     "title": "중국, 이번엔 ’유·무인 겸용’ 스텔스 전투기…내주 축소 모형 공개",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR202612041138522P5",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "中, 에어쇼 앞두고 미공개 스텔스 무인기 2종 공개",
-     "url": "https://www.newsis.com/view/NISX20261203_0003894153",
+     "title": "[단독]제1연평해전 참전 장병 1명, 국가유공자 최종 탈락…심사 4명 중 3명만 인정",
+     "url": "https://www.newsis.com/view/NISX20261127_0003886529",
      "source": "뉴시스"
+    },
+    {
+     "title": "개금종합사회복지관, 국가유공자에 ‘겨울愛 온기’ 전해",
+     "url": "https://www.hyunbulnews.com/news/articleView.html?idxno=506769",
+     "source": "현대불교"
     }
    ],
    "safe": true
   },
   {
-   "rank": 4,
-   "keyword": "남대문시장",
+   "rank": 3,
+   "keyword": "sk하이닉스 자회사 솔리다임의 미국 반도체 공장 건설 철회 이유와 최신 소식 알려줘",
    "traffic": "500+",
    "label": "약 500회 이상",
+   "cat": "IT·테크",
+   "emo": "💻",
+   "move": "new",
+   "delta": 0,
+   "news": [],
+   "safe": true
+  },
+  {
+   "rank": 4,
+   "keyword": "엄지원",
+   "traffic": "200+",
+   "label": "약 200회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "same",
+   "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "스카프리오 인파·외국인 발길 남대문시장…젠트리피케이션 오나",
-     "url": "https://www.yna.co.kr/view/AKR20261205044700004",
-     "source": "연합뉴스"
+     "title": "'보검 매직컬2' 박보검, 만만찮은 손님들에 진땀",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/06/2026120611007216964",
+     "source": "머니투데이"
     },
     {
-     "title": "[백세시대 금요칼럼] 남대문 시장 스카프 아저씨 / 신은경",
-     "url": "https://www.100ssd.co.kr/news/articleView.html?idxno=215083",
-     "source": "백세시대"
+     "title": "엄지원, '보검 매직컬2' 알바생 출격…통영 사투리 통역까지 올라운더 활약 ('보검 매직컬2')",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/06/ME2GKYRQG44TSZLEGIZTCMDFHA/",
+     "source": "Chosunbiz"
     },
     {
-     "title": "남대문 스카프리오, 이번엔 ’라방’ 출격…“카메라 울렁증, 잘 할라나“",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261205133049JLr",
-     "source": "연합뉴스TV"
+     "title": "고경표 빠진 '보검 매직컬2', 박보검 촬영지 분위기 살릴 수 있을까?",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773681",
+     "source": "국제뉴스"
     }
    ],
    "safe": true
   },
   {
    "rank": 5,
-   "keyword": "은마아파트",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
-   "move": "same",
+   "keyword": "천하장사 씨름대회",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "대치 은마, 상가에 또 재건축 발목…\"1.5조 더 낼 수도\" 무슨 일?",
-     "url": "https://realty.chosun.com/site/data/html_dir/2026/12/02/2026120202352.html",
-     "source": "땅집고"
+     "title": "이만기 이후 42년 만에… 한라급 김무호, 천하장사 등극",
+     "url": "https://www.chosun.com/national/people/2026/12/06/MCHMV2TPHNECRIARNR2NPQKGXA/",
+     "source": "조선일보"
     },
     {
-     "title": "은마아파트 재건축, 상가 현금청산 갈등에 사업성 악화 우려",
-     "url": "https://www.newspim.com/news/view/20261202001152",
-     "source": "뉴스핌"
+     "title": "최정만, 영암천하장사씨름대회서 통산 27번째 금강장사",
+     "url": "https://www.newsis.com/view/NISX20261205_0003897172",
+     "source": "뉴시스"
     },
     {
-     "title": "재초환 부담금 현실화에 삼성물산 GS건설 등 건설사들 셈법 복잡해진다 : 수주·착공 지연 우려에 사업전략도 고심",
-     "url": "https://www.huffingtonpost.kr/article/262689",
-     "source": "허프포스트코리아"
+     "title": "울주군청 김무호, 이만기 이후 42년 만에 한라급 출신 천하장사",
+     "url": "https://www.yna.co.kr/view/AKR20261206049300007",
+     "source": "연합뉴스"
     }
    ],
    "safe": true
   },
   {
    "rank": 6,
-   "keyword": "디트로이트 대 보스턴",
-   "traffic": "500+",
-   "label": "약 500회 이상",
+   "keyword": "번리 대 프레스턴 노스 엔드",
+   "traffic": "100+",
+   "label": "약 100회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "same",
+   "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "보스턴, 디트로이트 꺾고 NBA컵 4강 진출 : NBA",
-     "url": "https://news.jkn.co.kr/post/1147399",
-     "source": "재경일보"
+     "title": "Burnley v Preston LIVE: Text commentary & radio analysis from the Championship",
+     "url": "https://www.bbc.com/sport/football/live/cmy0xpwwn9klt",
+     "source": "BBC"
     },
     {
-     "title": "보스턴 대 디트로이트…테이텀 26점과 로빈슨 16.2점 격돌 : NBA",
-     "url": "https://news.jkn.co.kr/post/1146866",
-     "source": "재경일보"
+     "title": "Burnley vs Preston North End LIVE! Championship match updates, score, stream and free highlights",
+     "url": "https://www.skysports.com/football/live-blog/13620697/burnley-vs-preston-north-end-live-championship-match-updates-score-stream-and-free-highlights",
+     "source": "Sky Sports"
     },
     {
-     "title": "보스턴, 디트로이트 117-103 격파…테이텀 27점 폭발 : NBA",
-     "url": "https://news.jkn.co.kr/post/1147386",
-     "source": "재경일보"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 7,
-   "keyword": "뉴잉글랜드 대 콜럼버스 크루",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "same",
-   "delta": 0,
-   "news": [
-    {
-     "title": "뉴잉글랜드 레볼루션 vs 콜럼버스 크루 경기 예측: 승리 시 다음 라운드 진출",
-     "url": "https://www.vietnam.vn/ko/nhan-dinh-new-england-revolution-vs-columbus-crew-thang-de-di-tiep",
-     "source": "Vietnam.vn"
-    },
-    {
-     "title": "뉴잉글랜드 레벌루션 vs 콜럼버스 크루 중계 – MLS 실시간 무료 생중계 | All Football",
-     "url": "https://m.dongqiudi.com/ko/live/4675439",
-     "source": "懂球帝"
-    },
-    {
-     "title": "뉴잉글랜드 레벌루션 대 콜럼버스 크루 실시간 중계 – 경기 시간, 라인업 & 라이브 스코어 (MLS) | All Football",
-     "url": "https://m.dongqiudi.com/ko/live/new-england-vs-columbus-sc/50002006-50002007",
-     "source": "懂球帝"
+     "title": "‘BRING DERBY MENTALITY TO EVERY GAME!’",
+     "url": "https://sports.yahoo.com/general/articles/bring-derby-mentality-every-game-000000502.html",
+     "source": "Yahoo Sports"
     }
    ],
    "safe": true
   },
   {
-   "rank": 8,
-   "keyword": "기말고사",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
+   "rank": 7,
+   "keyword": "다랑어",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "기타",
+   "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "부정행위 인증 글 올린 ‘내신냥이’ 결국···경찰 수사 나섰다",
-     "url": "https://www.khan.co.kr/article/202612061025001",
-     "source": "경향신문"
+     "title": "\"참치회 맘껏 먹을 수 있나\"…애호가들 좋아할 '희소식'",
+     "url": "https://www.hankyung.com/article/2026120623391",
+     "source": "한국경제"
     },
     {
-     "title": "\"나는 내신냥이, AI로 수학 빼고 1등급\"…부정행위 인증글에 학교 '발칵'",
-     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60474",
-     "source": "주간조선"
+     "title": "국내 연안 참다랑어 어획량 늘린다…대형어 쿼터 75.8% 확대",
+     "url": "https://www.yna.co.kr/view/AKR20261204169900051",
+     "source": "연합뉴스"
     },
     {
-     "title": "\"수학 빼고 1등급…머리카락에 카메라 숨겨\" 경찰 조사",
-     "url": "https://news.jtbc.co.kr/article/NB12331495",
-     "source": "JTBC"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 9,
-   "keyword": "방탄소년단",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "down",
-   "delta": -1,
-   "news": [
-    {
-     "title": "BTS 진, 34번째 생일 맞아 병원 3곳에 1억원씩 기부",
-     "url": "https://www.chosun.com/national/welfare-medical/2026/12/05/T53UGHH5MJG2BIN2ZLJCD754XA/",
-     "source": "조선일보"
-    },
-    {
-     "title": "BTS 진, 생일 맞아 3억 기부…아산·고대·순천향병원에 각 1억씩",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877932",
-     "source": "SBS 뉴스"
-    },
-    {
-     "title": "잔 속에 담긴 BTS 진…멤버들과 훈훈한 생일 파티 [N샷]",
-     "url": "https://www.news1.kr/entertain/celebrity-topic/6377266",
-     "source": "뉴스1"
+     "title": "참다랑어 더 잡을 수 있게 되었다. 대형 참다랑어 어획 쿼터 75.8% 추가 확보",
+     "url": "https://go.seoul.co.kr/news/prnewsView.php?id=460786",
+     "source": "서울Pn"
     }
    ],
    "safe": true
