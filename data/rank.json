@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T12:21:00+09:00",
- "prev_updated": "2026-12-06T08:02:00+09:00",
+ "updated": "2026-12-06T12:51:00+09:00",
+ "prev_updated": "2026-12-06T12:21:00+09:00",
  "items": [
   {
    "rank": 1,
@@ -9,7 +9,7 @@
    "label": "약 2,000회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -37,7 +37,7 @@
    "label": "약 2,000회 이상",
    "cat": "IT·테크",
    "emo": "💻",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -46,14 +46,14 @@
      "source": "연합뉴스"
     },
     {
-     "title": "여전한 노노갈등 속 새 임단협…삼성전자, 더 커진 보상 딜레마",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04204966645675240",
-     "source": "마켓인"
-    },
-    {
      "title": "수억 성과급 삼성전자는 ‘귀족노조’?…“정당한 세수로 진짜 연대 설계했어야”",
      "url": "https://www.hani.co.kr/arti/society/labor/1290676.html",
      "source": "한겨레"
+    },
+    {
+     "title": "여전한 노노갈등 속 새 임단협…삼성전자, 더 커진 보상 딜레마",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04204966645675240",
+     "source": "마켓인"
     }
    ],
    "safe": false
@@ -65,7 +65,7 @@
    "label": "약 2,000회 이상",
    "cat": "IT·테크",
    "emo": "💻",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -93,7 +93,7 @@
    "label": "약 500회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -102,14 +102,14 @@
      "source": "연합뉴스"
     },
     {
-     "title": "남대문 스카프리오, 이번엔 ’라방’ 출격…“카메라 울렁증, 잘 할라나“",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261205133049JLr",
-     "source": "연합뉴스TV"
-    },
-    {
      "title": "[백세시대 금요칼럼] 남대문 시장 스카프 아저씨 / 신은경",
      "url": "https://www.100ssd.co.kr/news/articleView.html?idxno=215083",
      "source": "백세시대"
+    },
+    {
+     "title": "남대문 스카프리오, 이번엔 ’라방’ 출격…“카메라 울렁증, 잘 할라나“",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261205133049JLr",
+     "source": "연합뉴스TV"
     }
    ],
    "safe": true
@@ -121,7 +121,7 @@
    "label": "약 500회 이상",
    "cat": "경제·재테크",
    "emo": "💰",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -149,16 +149,26 @@
    "label": "약 500회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
+    {
+     "title": "보스턴, 디트로이트 꺾고 NBA컵 4강 진출 : NBA",
+     "url": "https://news.jkn.co.kr/post/1147399",
+     "source": "재경일보"
+    },
     {
      "title": "보스턴 대 디트로이트…테이텀 26점과 로빈슨 16.2점 격돌 : NBA",
      "url": "https://news.jkn.co.kr/post/1146866",
      "source": "재경일보"
+    },
+    {
+     "title": "보스턴, 디트로이트 117-103 격파…테이텀 27점 폭발 : NBA",
+     "url": "https://news.jkn.co.kr/post/1147386",
+     "source": "재경일보"
     }
    ],
-   "safe": true
+   "safe": false
   },
   {
    "rank": 7,
@@ -167,7 +177,7 @@
    "label": "약 500회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -190,84 +200,56 @@
   },
   {
    "rank": 8,
+   "keyword": "기말고사",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "부정행위 인증 글 올린 ‘내신냥이’ 결국···경찰 수사 나섰다",
+     "url": "https://www.khan.co.kr/article/202612061025001",
+     "source": "경향신문"
+    },
+    {
+     "title": "\"나는 내신냥이, AI로 수학 빼고 1등급\"…부정행위 인증글에 학교 '발칵'",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60474",
+     "source": "주간조선"
+    },
+    {
+     "title": "\"수학 빼고 1등급…머리카락에 카메라 숨겨\" 경찰 조사",
+     "url": "https://news.jtbc.co.kr/article/NB12331495",
+     "source": "JTBC"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 9,
    "keyword": "방탄소년단",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
-   "delta": 0,
+   "move": "down",
+   "delta": -1,
    "news": [
     {
-     "title": "BTS 진, 고대안암병원 등 3억 기부",
-     "url": "https://www.donga.com/news/article/all/20261204/135147013/2",
-     "source": "동아일보"
+     "title": "BTS 진, 34번째 생일 맞아 병원 3곳에 1억원씩 기부",
+     "url": "https://www.chosun.com/national/welfare-medical/2026/12/05/T53UGHH5MJG2BIN2ZLJCD754XA/",
+     "source": "조선일보"
     },
     {
-     "title": "BTS 진, 생일 맞아 서울아산병원에 1억원 후원",
-     "url": "https://www.yna.co.kr/view/AKR20261204048000530",
-     "source": "연합뉴스"
+     "title": "BTS 진, 생일 맞아 3억 기부…아산·고대·순천향병원에 각 1억씩",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877932",
+     "source": "SBS 뉴스"
     },
     {
      "title": "잔 속에 담긴 BTS 진…멤버들과 훈훈한 생일 파티 [N샷]",
      "url": "https://www.news1.kr/entertain/celebrity-topic/6377266",
      "source": "뉴스1"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 9,
-   "keyword": "조원태",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "IT·테크",
-   "emo": "💻",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "조원태 회장 지분 추격에 한진칼 주가 급락…하루만에 16% 빠졌다",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448189",
-     "source": "연합인포맥스"
-    },
-    {
-     "title": "[CEO A to Z] '한진칼 주주는 좋겠지만' 중대 기로에 선 조원태",
-     "url": "https://economist.co.kr/article/view/ecn202612020065",
-     "source": "이코노미스트"
-    },
-    {
-     "title": "기능 설명을 곁들인 아이폰 8 무료 슬롯 게임 게임 둘러보기",
-     "url": "https://dto.ooo/?ID=1397.html",
-     "source": "https://dto.ooo/"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 10,
-   "keyword": "대한민국의 전시작전권 전환",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "빗속에도 도심 곳곳 집회…'전작권 환수''광화문 국민대회'",
-     "url": "https://www.yna.co.kr/view/AKR20261205039600004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "전시작전권 환수 국민대회",
-     "url": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261205_0021557291&pID=1&cID=&sID=1&type=photoMain&idx=4",
-     "source": "뉴시스"
-    },
-    {
-     "title": "[박성진의 국방 B컷](71) ‘짝퉁 한·미 연합훈련’ 된 태극 연습…‘미군 믿고’ 하는 장군 인사",
-     "url": "https://weekly.khan.co.kr/article/202612041430001",
-     "source": "주간경향"
     }
    ],
    "safe": true
