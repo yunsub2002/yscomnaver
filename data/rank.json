@@ -1,94 +1,122 @@
 {
- "updated": "2026-12-10T08:30:00+09:00",
- "prev_updated": "2026-12-10T01:26:00+09:00",
+ "updated": "2026-12-10T15:45:00+09:00",
+ "prev_updated": "2026-12-10T08:30:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "날씨",
-   "traffic": "500000+",
-   "label": "약 50만 회 이상",
-   "cat": "날씨·생활",
-   "emo": "🌤",
+   "keyword": "차량 화재",
+   "traffic": "10000+",
+   "label": "약 1만 회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "대설 경보, 최대 30cm 더 온다‥이 시각 미시령",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6872177_37004.html",
+     "title": "[속보] 국회 앞서 차량 분신‥조희대 탄핵 반대 주장",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6872403_36918.html",
      "source": "MBC 뉴스"
     },
     {
-     "title": "[날씨] 오늘 밤부터 비 그쳐…강원 내일까지 20㎝ 눈 더",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261210081632OId",
-     "source": "연합뉴스TV"
+     "title": "국회 정문 앞에서 폭발음과 함께 차량 화재…운전자 병원 이송",
+     "url": "https://www.khan.co.kr/article/202612101356001",
+     "source": "경향신문"
     },
     {
-     "title": "“출근길 우산 챙기세요”…전국 흐리고 비나 눈",
-     "url": "https://www.khan.co.kr/article/202612100718001",
-     "source": "경향신문"
+     "title": "국회 앞 차량 폭발…차 안엔 ‘민주당 언급’ 메모와 태극기",
+     "url": "https://news.jtbc.co.kr/article/NB12332335",
+     "source": "JTBC"
     }
    ],
-   "safe": true
+   "safe": false
   },
   {
    "rank": 2,
-   "keyword": "주차",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
+   "keyword": "기아",
+   "traffic": "5000+",
+   "label": "약 5,000회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "한국맥도날드, '2026년 지역·기업 상생협업 유공' 대통령 표창 수상",
+     "url": "https://www.mt.co.kr/living/2026/12/10/2026121014085260211",
+     "source": "머니투데이"
+    },
+    {
+     "title": "기아 송호성 사장, 지역-기업 상생 협업 대통령 표창 수상",
+     "url": "https://www.yna.co.kr/view/AKR20261210038100003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "롯데웰푸드 서나정 프로, 지역 특산물 활용 공로 국무총리 표창",
+     "url": "https://biz.chosun.com/distribution/food/2026/12/10/ASM2NVF5DJACPFC5TPTYEFS25I/",
+     "source": "Chosunbiz"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 3,
+   "keyword": "컵라면",
+   "traffic": "5000+",
+   "label": "약 5,000회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "없앴던 홍대 노상주차장, 절반으로 줄여 재운영한다[서울25]",
-     "url": "https://www.khan.co.kr/article/202612091119001",
-     "source": "경향신문"
+     "title": "드레스 입고 바닥서 컵라면 먹은 송혜교…17㎏ 뺀 비결은 '이 음식' [셀럽웰빙]",
+     "url": "https://www.mt.co.kr/thebio/2026/12/10/2026121008370554008",
+     "source": "머니투데이"
     },
     {
-     "title": "마포구 어울마당로 주차장 3년만에 부활…홍대 상권 주차난 숨통",
-     "url": "https://www.yna.co.kr/view/AKR20261209098300004",
-     "source": "연합뉴스"
+     "title": "송혜교, 드레스 입고 컵라면 먹방…감량엔 저녁 두부",
+     "url": "https://www.newsis.com/view/NISX20261207_0003898943",
+     "source": "뉴시스"
     },
     {
-     "title": "보행자 공간 됐던 홍대 어울마당로, 3년 만에 공영주차장 재설치",
-     "url": "https://www.news1.kr/local/moi/6381354",
+     "title": "'라붐' 소피 마르소, 송혜교 만나 \"넌 최고\" 극찬…60세 안믿기는 동안 미모까지",
+     "url": "https://www.news1.kr/entertain/celebrity-topic/6378063",
      "source": "뉴스1"
     }
    ],
    "safe": true
   },
   {
-   "rank": 3,
-   "keyword": "송혜교",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
-   "cat": "기타",
-   "emo": "🔎",
+   "rank": 4,
+   "keyword": "더 시즌즈",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "스포츠",
+   "emo": "⚾",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "[Y현장] 송혜교·공유, '천천히 강렬하게'로 첫 호흡 소감…\"활기찬 시간이었다\"",
-     "url": "https://www.ytn.co.kr/_sn/0117_202612031139174673",
-     "source": "YTN"
+     "title": "[잇슈 컬처] KBS2 ‘더 시즌즈’, 임영웅·성시경 한 무대",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734853",
+     "source": "KBS 뉴스"
     },
     {
-     "title": "얼굴 얼마나 작으면…송혜교, 161cm 맞아? 발까지 가린 롱스커트에도 놀라운 비율[Oh!쎈 이슈]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/05/HBRGGZJRGY4TKMZZGRSTKOJWGI/",
-     "source": "Chosunbiz"
+     "title": "KBS 지하에 물 안 새는데..임영웅, 우산으로 얼굴 가리고 극비 출근 '철통보안' [핫피플]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/08/MIZWCYJUHFSGENTCMQ4WKNZZGY/",
+     "source": "조선일보"
     },
     {
-     "title": "'천천히 강렬하게' 송혜교·공유가 뛰어든 1970년대 명동",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/09/2026120910167251015",
-     "source": "머니투데이"
+     "title": "“영웅아, 형이야” 외치더니…임영웅, 성시경 러브콜에 응답했다",
+     "url": "https://sports.donga.com/ent/article/all/20261208/135163929/1",
+     "source": "스포츠동아"
     }
    ],
    "safe": true
   },
   {
-   "rank": 4,
-   "keyword": "논술",
+   "rank": 5,
+   "keyword": "듄: 파트 3",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "기타",
@@ -97,19 +125,159 @@
    "delta": 0,
    "news": [
     {
-     "title": "경북대 논술고사서 전자기기 소지 2명 적발…불합격 처리",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261209182535ci7",
-     "source": "연합뉴스TV"
+     "title": "'듄3', 시리즈 역대 최고 사전 예매량...'듄친차' 출격 준비 완료",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/10/2026121014217265044",
+     "source": "머니투데이"
     },
     {
-     "title": "[속보]경북대 논술고사서 전자기기 소지 2명 적발…불합격 처리",
-     "url": "https://www.munhwa.com/article/11637508",
-     "source": "문화일보"
+     "title": "아부다비 자연사박물관, 아부다비 속 아라키스를 조명하는 신규 기획전 듄: 하나의 사막, 두 개의 세계 개최",
+     "url": "https://www.news1.kr/partners/globalmarket/6405885",
+     "source": "뉴스1"
     },
     {
-     "title": "경북대, 논술고사서 전자기기 소지한 2명…최종 불합격 처리",
-     "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093789",
-     "source": "경북일보"
+     "title": "'듄3'는 왜 골든글로브의 외면을 받았나…호불호 갈리는 최종장",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884947",
+     "source": "SBS 뉴스"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 6,
+   "keyword": "한국장기조직기증원",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "마트에 모금함-헌혈하던 50대 가장, 마지막엔 5명에 새 삶 선물",
+     "url": "https://www.donga.com/news/Society/article/all/20261210/135175276/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "“아빠가 살아가는 또 다른 방법”…53세 가장의 마지막 나눔과 유가족의 작별",
+     "url": "https://www.kyeonggi.com/article/20261210580137",
+     "source": "경기일보"
+    },
+    {
+     "title": "30년 동네 마트 지키던 성실한 가장…마지막 5명 살리고 떠났다",
+     "url": "https://www.news1.kr/bio/welfare-medical/6382387",
+     "source": "뉴스1"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 7,
+   "keyword": "kbs 연예대상",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다!",
+     "url": "https://sports.khan.co.kr/article/202612101142003",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "성시경→리센느…‘2026 KBS 연예대상’ 축하 공연 라인업 공개",
+     "url": "https://sports.donga.com/ent/article/all/20261210/135173947/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "장성규·최수영·문상민 '2026 KBS 연기대상' MC 확정…대상 누구?",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/08/GZSGMYRQHA2WGOBVMQYGIYJZMI/",
+     "source": "조선일보"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 8,
+   "keyword": "위스키",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "Why a Scotch tariff dispute will dominate the UK finance minister's India visit",
+     "url": "https://www.reuters.com/world/india/why-scotch-tariff-dispute-will-dominate-uk-finance-ministers-india-visit-2026-12-09/",
+     "source": "Reuters"
+    },
+    {
+     "title": "India to release bulk whisky held in trade tariff row",
+     "url": "https://www.bbc.com/news/articles/c6rrgp5nd1xpo",
+     "source": "BBC"
+    },
+    {
+     "title": "John Healey on mission to resolve scotch whisky tariff row on visit to India",
+     "url": "https://www.theguardian.com/politics/2026/dec/08/john-healey-on-mission-to-resolve-scotch-whisky-tariff-row-on-visit-to-india",
+     "source": "The Guardian"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 9,
+   "keyword": "과징금",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "대리점 등급에 따라 불이익‥공정위, 아디다스코리아 제재",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/6872359_36932.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "‘매장 등급 낮으면 상품 주문도 제한’…아디다스코리아에 과징금 2억5500만원",
+     "url": "https://www.khan.co.kr/article/202612101530011",
+     "source": "경향신문"
+    },
+    {
+     "title": "아디다스코리아(유)의 대리점법 위반행위에 대한 건",
+     "url": "https://go.seoul.co.kr/news/prnewsView.php?id=461631",
+     "source": "서울Pn"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 10,
+   "keyword": "장학금",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "서령고 교정에 퍼진 크리스마스 온기, 학부모 사랑, 장학금 나눔으로 결실",
+     "url": "http://m.joongdo.co.kr/view.php?key=20261209010003441",
+     "source": "중도일보"
+    },
+    {
+     "title": "한가람초등학교 학부모회, ‘크리스마스트리에 소망이 주렁주렁’ 소원트리 행사 개최",
+     "url": "https://www.atpaju.com/news/articleView.html?idxno=48509",
+     "source": "파주에서신문"
+    },
+    {
+     "title": "서령고 보호자들, 성탄 장식에 장학금까지",
+     "url": "https://www.todaychungnam.net/news/articleView.html?idxno=482927",
+     "source": "투데이충남"
     }
    ],
    "safe": true
