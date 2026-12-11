@@ -1,78 +1,94 @@
 {
- "updated": "2026-12-11T08:57:00+09:00",
- "prev_updated": "2026-12-10T19:32:00+09:00",
+ "updated": "2026-12-11T10:39:00+09:00",
+ "prev_updated": "2026-12-11T08:57:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "김지수",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
-   "cat": "날씨·생활",
-   "emo": "🌤",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "'음주운전' 김지수, 프라하서 원룸살이...\"막 산다\" 휑한 집 공개",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/11/2026121105121973957",
-     "source": "머니투데이"
-    },
-    {
-     "title": "김지수, 프라하 단칸방 공개…\"너무 많이 소비하고 살았다\"",
-     "url": "https://www.newsis.com/view/NISX20261211_0003904617",
-     "source": "뉴시스"
-    },
-    {
-     "title": "'여행사 대표' 김지수, 프라하 원룸 공개…\"남자 하숙생 같은 집…온수매트 사\"",
-     "url": "https://www.news1.kr/entertain/celebrity-topic/6383350",
-     "source": "뉴스1"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 2,
-   "keyword": "연차",
+   "keyword": "나솔",
    "traffic": "1000+",
    "label": "약 1,000회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
-   "news": [],
+   "news": [
+    {
+     "title": "도라지꽃은 못 찾았지만 국화는 찾았다! 1영호의 꽃다발과 깜짝 고백 #나솔사계 EP.195ㅣSBS PLUS X ENAㅣ목요일 밤 10시 30분",
+     "url": "https://programs.sbs.co.kr/plus/loveforever/clip/74495/22000641081",
+     "source": "programs.sbs.co.kr"
+    },
+    {
+     "title": "14기 광수, 외국인 여성 마음 훔쳤다…'나솔사계' 글로벌 특집 두 커플 탄생",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/11/2026121105253049929",
+     "source": "머니투데이"
+    },
+    {
+     "title": "‘4수생’ 1기 영호, 드디어 최커 됐다…‘뽀뽀남’ 20기 영호 귀환 (나솔사계)",
+     "url": "https://enews.imbc.com/News/RetrieveNewsInfo/527774",
+     "source": "iMBC 연예"
+    }
+   ],
    "safe": true
   },
   {
-   "rank": 3,
-   "keyword": "코요태",
-   "traffic": "500+",
-   "label": "약 500회 이상",
+   "rank": 2,
+   "keyword": "호찌민",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "Shin Ji Flaunts Radiant Beauty in Past Photo",
-     "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/11/GOGSAZEVQ5FAJHM6UO5GW4NIS4/",
-     "source": "조선일보"
+     "title": "호찌민시, 서울·부산서 관광 캠페인…해외객 933만명",
+     "url": "https://news.jkn.co.kr/post/1158025",
+     "source": "재경일보"
     },
     {
-     "title": "KOYOTE’s Shinji reveals bruises after treatment for Morton’s neuroma",
-     "url": "https://biz.chosun.com/en/en-entertainment/2026/12/09/XZPGS55675DWJDCK2RXNBVTFUQ/",
-     "source": "Chosunbiz"
+     "title": "이번 주말 붕따우에서 아침부터 밤까지 즐길 수 있는 재미있는 활동은 무엇이 있을까요?",
+     "url": "https://www.vietnam.vn/ko/di-vung-tau-cuoi-tuan-nay-co-gi-vui-tu-sang-toi-toi",
+     "source": "Vietnam.vn"
     },
     {
-     "title": "Shinji shares radiant photo while discussing worsening neuroma symptoms",
-     "url": "https://biz.chosun.com/en/en-entertainment/2026/12/11/5PBJUOZFRNACTBEG3MQB475B5E/",
-     "source": "Chosunbiz"
+     "title": "베트남 호찌민시, 서울·부산 등서 관광 홍보 캠페인 진행",
+     "url": "http://breaknews.com/1258843",
+     "source": "브레이크뉴스"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 3,
+   "keyword": "메타뮤즈",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "IT·테크",
+   "emo": "💻",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "[뉴스줌인] 뮤즈, 무료·인스타로 韓 시장 공략…네이버·카카오·통신사와 AI 에이전트 대전",
+     "url": "https://www.etnews.com/20261210000308",
+     "source": "전자신문"
+    },
+    {
+     "title": "\"딜링을 도와줘\"…미국서 난리 난 AI 비서 뮤즈 써보니",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449118",
+     "source": "연합인포맥스"
+    },
+    {
+     "title": "'모두의 AI' 출시 앞두고 메타·오픈AI·구글, AI 에이전트 공세",
+     "url": "https://www.mt.co.kr/tech/2026/12/10/2026121014453591831",
+     "source": "머니투데이"
     }
    ],
    "safe": true
   },
   {
    "rank": 4,
-   "keyword": "철도",
+   "keyword": "필라데피아 대 디트로이트",
    "traffic": "500+",
    "label": "약 500회 이상",
    "cat": "기타",
@@ -81,26 +97,26 @@
    "delta": 0,
    "news": [
     {
-     "title": "부산 노포∼양산 북정 25분 주파…도시철도 양산선 31일 개통",
-     "url": "https://www.yna.co.kr/view/AKR20261211019100051",
-     "source": "연합뉴스"
+     "title": "LIVE | Pistons 22, 76ers 18",
+     "url": "https://www.nba.com/game/det-vs-phi-0022601227/box-score",
+     "source": "NBA.com"
     },
     {
-     "title": "부산시 도시철도 양산선 31일 개통…15년의 노력 결실",
-     "url": "https://www.newspim.com/news/view/20261211000032",
-     "source": "뉴스핌"
+     "title": "San Antonio Spurs vs Memphis Grizzlies Dec 8, 2026 Box Scores",
+     "url": "https://www.nba.com/game/sas-vs-mem-0022601230/box-score",
+     "source": "NBA.com"
     },
     {
-     "title": "양산도시철도 개통일 확정…오는 31일부터 본격 운행",
-     "url": "https://www.idomin.com/news/articleView.html?idxno=2021694",
-     "source": "경남도민일보"
+     "title": "San Antonio Spurs vs Memphis Grizzlies Dec 8, 2026 Play-by-Play",
+     "url": "https://www.nba.com/game/sas-vs-mem-0022601230/play-by-play",
+     "source": "NBA.com"
     }
    ],
    "safe": true
   },
   {
    "rank": 5,
-   "keyword": "대기업",
+   "keyword": "정명훈",
    "traffic": "500+",
    "label": "약 500회 이상",
    "cat": "기타",
@@ -109,131 +125,103 @@
    "delta": 0,
    "news": [
     {
-     "title": "대기업·중견기업 하반기 신입 채용 공고 23% 증가…중견기업이 견인",
-     "url": "https://www.lawissue.co.kr/view.php?ud=202612110812474316204ead0791_12",
-     "source": "로이슈"
+     "title": "성악가 노래하는데 지휘 멈췄다…2000명 홀린 정명훈 ‘침묵’",
+     "url": "https://www.joongang.co.kr/article/25486287",
+     "source": "중앙일보"
     },
     {
-     "title": "\"하반기 신입채용 23% 반등…중기 주도·대기업은 제자리\"",
-     "url": "https://www.slist.kr/news/articleView.html?idxno=788906",
-     "source": "싱글리스트"
+     "title": "\"힘들어도 악보 다 외워 지휘… 고생이야말로 완벽한 기쁨\"",
+     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/10/TBZBOOJEPRFR5ETVMFJZGABE3Y/",
+     "source": "조선일보"
     },
     {
-     "title": "하반기 대기업·중견기업 신입 채용 공고 23% 증가…중견기업 주도",
-     "url": "https://www.beyondpost.co.kr/view.php?ud=20261211081737863946a9e4dd7f_30",
-     "source": "비욘드포스트"
+     "title": "취재진으로 가득한 라스칼라 극장 입구",
+     "url": "https://www.yna.co.kr/view/PYH20261208189300109",
+     "source": "연합뉴스"
     }
    ],
    "safe": true
   },
   {
    "rank": 6,
-   "keyword": "나스닥 100",
+   "keyword": "자동차산업",
    "traffic": "200+",
    "label": "약 200회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
+   "cat": "IT·테크",
+   "emo": "💻",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "미국 5개주, 앤트로픽 지수편입 연기요청…“변동성 커 연기금 위험”",
-     "url": "https://www.sedaily.com/article/20124952",
-     "source": "서울경제"
+     "title": "건설엔지니어링협회, 2027년 건설엔지니어링의 날 정부포상 후보자 접수",
+     "url": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202612030824403490752",
+     "source": "대한경제"
     },
     {
-     "title": "앤트로픽, 상장 랠리 후 밸류에이션 천장에 갇히나",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448716",
-     "source": "연합인포맥스"
+     "title": "2027년 자동차산업 발전 유공자 포상 후보자 공모…25일까지 접수",
+     "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206052",
+     "source": "에너지데일리"
     },
     {
-     "title": "\"앤트로픽 지수 편입 연기하라\"…美 5개주 연금 변동성 경고",
-     "url": "https://www.mt.co.kr/world/2026/12/09/2026120904461614021",
-     "source": "머니투데이"
+     "title": "AI 열풍에 내 차 값 또 오르나...완성차 '반도체 대란' 재발 우려",
+     "url": "https://www.ytn.co.kr/_ln/0104_202612081617543524",
+     "source": "YTN"
     }
    ],
-   "safe": true
+   "safe": false
   },
   {
    "rank": 7,
-   "keyword": "서장훈의 이웃집 백만장자",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "나물 팔아 母 자산 20억·아들 매출 230억 (이웃집 백만장자)",
-     "url": "https://sports.donga.com/ent/article/all/20261210/135180866/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "나물 팔아 연 매출 230억원…서재호·김순실 모자 성공 비결 공개",
-     "url": "https://www.newsis.com/view/NISX20261210_0003903893",
-     "source": "뉴시스"
-    },
-    {
-     "title": "서장훈 “재산 공개하면 어머니가 더 많을 듯” (이웃집 백만장자)",
-     "url": "https://sports.khan.co.kr/article/202612101837003",
-     "source": "스포츠경향"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 8,
-   "keyword": "어벤져스: 둠스데이",
-   "traffic": "200+",
-   "label": "약 200회 이상",
+   "keyword": "제이비어 브런슨",
+   "traffic": "100+",
+   "label": "약 100회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "'어벤져스:둠스데이', 북미 오프닝 역대 최초 '4억 달러' 전망…신기록 세울까",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887309",
-     "source": "SBS 뉴스"
+     "title": "유럽 초점 미국 장거리타격부대, 태평양 다영역작전 지원 재배치",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8736175",
+     "source": "KBS 뉴스"
     },
     {
-     "title": "로튼 77% '듄 'vs 로다주 리스크 '어벤져스', 예매율은 마블 일단 승 [N이슈]",
-     "url": "https://www.news1.kr/entertain/movie/6382422",
-     "source": "뉴스1"
+     "title": "[동아광장/이정은]브런슨 사령관의 잠 못 드는 밤",
+     "url": "https://www.donga.com/news/Opinion/article/all/20261210/135180900/2",
+     "source": "동아일보"
     },
     {
-     "title": "“어벤져스, 어셈블!” 한국 찾은 크리스 에반스-크리스 헴스워스[O! STAR 숏폼]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/10/G5RDCZJVGU2TCYRZMYZDKNTFGQ/",
-     "source": "Chosunbiz"
+     "title": "전략적 유연성 높이려는 미군⋯ 순환배치 확대 전망",
+     "url": "https://www.kmib.co.kr/article/20261208501988",
+     "source": "국민일보"
     }
    ],
    "safe": true
   },
   {
-   "rank": 9,
-   "keyword": "백화점",
+   "rank": 8,
+   "keyword": "베트남",
    "traffic": "100+",
    "label": "약 100회 이상",
-   "cat": "날씨·생활",
-   "emo": "🌤",
+   "cat": "기타",
+   "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "롯데百, 오프프라이스 '마크오프' 출범…경기 의왕에 첫 매장",
-     "url": "https://www.yna.co.kr/view/AKR20261209152400030",
-     "source": "연합뉴스"
+     "title": "Vietnam opens its biggest defence fair to seek bigger role in arms supply chains",
+     "url": "https://www.reuters.com/markets/emerging/vietnam-opens-its-biggest-defence-fair-seek-bigger-role-arms-supply-chains-2026-12-10/",
+     "source": "Reuters"
     },
     {
-     "title": "이월·재고 상품이 주력 상품으로…유통업계 ‘오프프라이스’ 승부수",
-     "url": "https://m.ekn.kr/view.php?key=20261210020201445",
-     "source": "에너지경제신문"
+     "title": "Vietnam defense expo showcases domestic weapons as Hanoi seeks to reduce reliance on Russia",
+     "url": "https://apnews.com/article/vietnam-russia-weapons-military-china-drones-f43ebf4a54de1b84bc3f00bd5efbf668",
+     "source": "AP News"
     },
     {
-     "title": "롯데백화점, 오프프라이스 사업 본격화...최대 90% 상시 할인",
-     "url": "https://www.mt.co.kr/living/2026/12/10/2026121009551946946",
-     "source": "머니투데이"
+     "title": "U.S. and Russian weapons court Vietnam at Hanoi expo",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/10/vietnam-defense-expo/6521796939979/",
+     "source": "upi"
     }
    ],
    "safe": true
