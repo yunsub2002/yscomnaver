@@ -1,122 +1,117 @@
 {
- "updated": "2026-12-13T22:09:00+09:00",
- "prev_updated": "2026-12-13T18:42:00+09:00",
+ "updated": "2026-12-14T08:53:00+09:00",
+ "prev_updated": "2026-12-13T22:09:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "삼성전자",
-   "traffic": "20000+",
-   "label": "약 2만 회 이상",
-   "cat": "IT·테크",
-   "emo": "💻",
+   "keyword": "버거킹",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "기타",
+   "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "SK하이닉스·삼성전자 HBM 점유율 격차 한자릿수로…HBM4에 시장 판도 변화",
-     "url": "https://www.chosun.com/economy/tech_it/2026/12/13/V3YC6VRPGJF4VH6AERWV2LBADI/",
-     "source": "조선일보"
+     "title": "[해외 크리에이티브] 버거킹이 인공 색소 없는 메뉴를 알리는 법… 광고에서 색을 빼다",
+     "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30033",
+     "source": "매드타임스"
     },
     {
-     "title": "삼성전자 HBM 맹추격…SK하이닉스와 점유율 격차 1년새 33→9%p",
-     "url": "https://www.yna.co.kr/view/AKR20261213029200003",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "삼성전자, HBM 점유율 35%로 상승…SK하이닉스와 격차 9%p로 축소",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449343",
-     "source": "연합인포맥스"
+     "title": "버거킹, 인기 폭발 ‘스누피 모자’ 10만개 무료로 푼다 > 시애틀 뉴스/핫이슈",
+     "url": "https://www.seattlen.com/hot/71766",
+     "source": "SeattleN"
     }
    ],
-   "safe": true
+   "safe": false
   },
   {
    "rank": 2,
-   "keyword": "안영준",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
+   "keyword": "초음속",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "경제·재테크",
+   "emo": "💰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "'잠실 워니' SK 통산 최다 득점자 우뚝…SK, 선두 정관장 격파(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261213038451007",
-     "source": "연합뉴스"
+     "title": "콩코드 이후 민간 여객기 첫 ‘초음속’ 비행",
+     "url": "https://www.khan.co.kr/article/202612132026015",
+     "source": "경향신문"
     },
     {
-     "title": "선두도 하위권도 힘든 원정… 정관장·kt, 집 떠나니 고생",
-     "url": "https://www.kyeongin.com/article/1776599",
-     "source": "경인일보"
+     "title": "투자자들이 봄바르디어(TSX:BBD.B)의 첫 비스타 제트기 인도에 어떻게 반응할 것인가",
+     "url": "https://simplywall.st/ko/stocks/ca/capital-goods/tsx-bbd.b/bombardier-shares/news/2e558a346a1cc154",
+     "source": "Simply Wall St"
     },
     {
-     "title": "힉스, '박정웅 돌파를 막아라'",
-     "url": "https://www.news1.kr/photos/8261167",
-     "source": "뉴스1"
+     "title": "日, 핵추진잠수함 논의 확산…\"가장 효과적인 선택인지 따져야\"",
+     "url": "https://www.mt.co.kr/world/2026/12/13/2026121115340223181",
+     "source": "머니투데이"
     }
    ],
    "safe": true
   },
   {
    "rank": 3,
-   "keyword": "데이터 센터",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "IT·테크",
-   "emo": "💻",
+   "keyword": "교황",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "기타",
+   "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "[단독] \"수조원 투자 놓칠 판\"…MS, 한국 대신 일본행 검토",
-     "url": "https://www.hankyung.com/article/202612136369i",
-     "source": "한국경제"
+     "title": "레오 14세, 새 추기경 7명 발표···한국인 추기경 임명 불발",
+     "url": "https://www.khan.co.kr/article/202612132235001",
+     "source": "경향신문"
     },
     {
-     "title": "‘AI 시대’ 건설, 새 먹거리 데이터센터…전력이 변수",
-     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010005011",
-     "source": "아시아투데이"
+     "title": "교황, 즉위 후 첫 추기경 임명…뉴욕 대주교 등 포함",
+     "url": "https://www.voakorea.com/a/8234505.html",
+     "source": "VOA 한국어 홈페이지"
     },
     {
-     "title": "GPU를 넘어 인프라로… 팬듀이트, 한국 AI 확장 이면의 인프라 과제 조명",
-     "url": "https://zdnet.co.kr/view/?no=20261211111003",
-     "source": "지디넷코리아"
+     "title": "교황, 즉위 후 첫 추기경 7명 임명…한국인은 제외",
+     "url": "https://www.seoultopnews.kr/news/articleView.html?idxno=100566",
+     "source": "톱뉴스"
     }
    ],
    "safe": true
   },
   {
    "rank": 4,
-   "keyword": "라치오 대 로마",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
+   "keyword": "모두의 ai",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "IT·테크",
+   "emo": "💻",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "“라치오 우승? 차라리 매일 전립선 검사 받겠다”…로마 레전드 토티의 ‘충격’ 선택",
-     "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=700552",
-     "source": "인터풋볼"
+     "title": "모두의 AI 15일 개시…전화 에이닷올·카카오톡 톡톡박사·TV 이음큐브",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=851641",
+     "source": "제민일보"
     },
     {
-     "title": "라치오 vs AS 로마 예측: 선두 자리를 향한 경쟁이 더욱 치열해집니다.",
-     "url": "https://www.vietnam.vn/ko/nhan-dinh-lazio-vs-as-roma-cuoc-dua-ngoi-dau-nong-len",
-     "source": "Vietnam.vn"
+     "title": "\"내가 놓친 복지 있어?\"… 질문만 하면 지원금 신청 뚝딱",
+     "url": "https://www.mk.co.kr/news/it/12233048",
+     "source": "매일경제"
     },
     {
-     "title": "이탈리아 세리에A 13일 라치오-로마 더비 등 4경기 개최",
-     "url": "https://news.jkn.co.kr/post/1163085",
-     "source": "재경일보"
+     "title": "세계 AI 석학도 지지한 '모두의 AI'…성공 열쇠는",
+     "url": "https://zdnet.co.kr/view/?no=20261210092031",
+     "source": "지디넷코리아"
     }
    ],
    "safe": true
   },
   {
    "rank": 5,
-   "keyword": "고령화",
+   "keyword": "미국 대 자메이카",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "기타",
@@ -125,103 +120,75 @@
    "delta": 0,
    "news": [
     {
-     "title": "10년 뒤 국민 10명 중 3명은 노인, 2075년엔 절반이 65세 이상",
-     "url": "https://bravo.etoday.co.kr/view/atc_view/20731",
-     "source": "이투데이"
+     "title": "미국 vs 자메이카 생중계: 선발 라인업",
+     "url": "https://www.vietnam.vn/ko/truc-tieptruc-tiep-my-vs-jamaica-doi-hinh-xuat-phat",
+     "source": "Vietnam.vn"
     },
     {
-     "title": "주택수요 ‘총량 축소ㆍ거점 쏠림’ 본격화…日 전철 밟나",
-     "url": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202612101342231300801",
-     "source": "대한경제"
+     "title": "미국과 자메이카의 맞대결…3골 기록한 줄리안 홀 출격",
+     "url": "https://news.jkn.co.kr/post/1163026",
+     "source": "재경일보"
     },
     {
-     "title": "인구 정점 2030년으로 10년 늦춰져...2075년 3천691만 명",
-     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612111102442943",
-     "source": "YTN 사이언스"
+     "title": "미국, 자메이카 4-0 완파…캐번 설리번 2골·줄리언 홀 1골 1도움",
+     "url": "https://news.jkn.co.kr/post/1163506",
+     "source": "재경일보"
     }
    ],
    "safe": true
   },
   {
    "rank": 6,
-   "keyword": "축제",
+   "keyword": "포르투 대 이스트렐라 아마도라",
    "traffic": "200+",
    "label": "약 200회 이상",
-   "cat": "날씨·생활",
-   "emo": "🌤",
+   "cat": "기타",
+   "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "장작불에 밤 굽고 곶감 따 먹고... 논산 양촌서 즐기는 겨울 추억여행",
-     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293780",
-     "source": "OhmyNews"
+     "title": "Estrela without four players for the FC Porto clash",
+     "url": "https://www.tufutbolero.com/en/news/estrela-without-four-players-for-the-fc-porto-clash-ec6213",
+     "source": "Tu Futbolero"
     },
     {
-     "title": "'논산양촌곶감축제' 13만 5000명 방문객 찾아",
-     "url": "https://www.news1.kr/local/daejeon-chungnam/6385230",
-     "source": "뉴스1"
+     "title": "Porto 3-2 Estrela da Amadora - Dragons Leave it Late in Liga Portugal",
+     "url": "https://portugoal.net/club-news/6374-porto-3-2-estrela-da-amadora-report-highlights",
+     "source": "portugoal.net"
     },
     {
-     "title": "[포토] 논산 양촌곶감축제 이모저모 ... 쫀득쫀득 달콤한 양촌곶감 맛보러 와유~",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780049",
-     "source": "국제뉴스"
+     "title": "Froholdt Scores Twice as Porto Defeat Estrela 3-2",
+     "url": "https://cwibc.co.id/en/froholdt-brace-porto-estrela",
+     "source": "cwibc.co.id"
     }
    ],
    "safe": true
   },
   {
    "rank": 7,
-   "keyword": "비건뉴스",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "직장 내 괴롭힘 넉 달째 제자리…항의 민원은 재외동포청으로[노동청은 처리 중①]",
-     "url": "https://www.newsis.com/view/NISX20261212_0003906468",
-     "source": "뉴시스"
-    },
-    {
-     "title": "직장 내 괴롭힘 목격자도 신고 가능·조사 미이행 시 과태료 500만 원",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780445",
-     "source": "국제뉴스"
-    },
-    {
-     "title": "\"영세사업장 위한 '직내괴' 국가 지원 필요…사용자 가해자 사건은 별도로\"",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01246406645677536&mediaCodeNo=257",
-     "source": "이데일리"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 8,
-   "keyword": "공유",
+   "keyword": "베르더 대 레버쿠젠",
    "traffic": "100+",
    "label": "약 100회 이상",
-   "cat": "기타",
-   "emo": "🔎",
+   "cat": "스포츠",
+   "emo": "⚾",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "\"가진 게 없으니 꿈이라도\"…노희경이 되살린 가난과 폭력의 시대",
-     "url": "https://www.yna.co.kr/view/AKR20261212002100005",
-     "source": "연합뉴스"
+     "title": "베르더 브레멘 vs 바이어 레버쿠젠 예측: 선두 자리를 노릴 기회",
+     "url": "https://www.vietnam.vn/ko/nhan-dinh-werder-bremen-vs-bayer-leverkusen-co-hoi-bam-duoi-ngoi-dau",
+     "source": "Vietnam.vn"
     },
     {
-     "title": "송혜교·공유 ‘천천히 강렬하게’, 베일 벗었다…‘딴따라’ 대서사 첫발",
-     "url": "https://www.donga.com/news/Culture/article/all/20261212/135188199/1",
-     "source": "동아일보"
+     "title": "베르더 브레멘 대 레버쿠젠 경기 결과 (0-3): 선발 라인업·순위·통계 – 분데스리가 | All Football",
+     "url": "https://m.dongqiudi.com/ko/match/54494467",
+     "source": "懂球帝"
     },
     {
-     "title": "'천천히 강렬하게', 초등생 아역이 담배를…청불이면 다 되나 [Oh!쎈 이슈]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/13/G4YGMMTGMFRDGZBVG43GKOJQMQ/",
-     "source": "Chosunbiz"
+     "title": "다니엘 티우네: 19시 30분 킥오프는 팬 친화적이지 않지만, 경기는 흥미진진할 것",
+     "url": "https://m.dongqiudi.com/ko/article/100086213",
+     "source": "懂球帝"
     }
    ],
    "safe": true
