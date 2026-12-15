@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-16T01:06:00+09:00",
- "prev_updated": "2026-12-15T14:18:00+09:00",
+ "updated": "2026-12-16T01:40:00+09:00",
+ "prev_updated": "2026-12-16T01:06:00+09:00",
  "items": [
   {
    "rank": 1,
    "keyword": "유럽",
    "traffic": "2000+",
    "label": "약 2,000회 이상",
-   "cat": "IT·테크",
-   "emo": "💻",
-   "move": "new",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -18,14 +18,14 @@
      "source": "인베스트조선"
     },
     {
-     "title": "EU, 27개 회원국서 테슬라 주행보조 시스템 사용 승인안 가결",
-     "url": "https://www.donga.com/news/Inter/article/all/20261215/135207674/1",
-     "source": "동아일보"
+     "title": "테슬라, 유럽 자율주행 서비스 확대…EU 회원국 표결 통과",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04808486645678848",
+     "source": "마켓인"
     },
     {
-     "title": "테슬라, 유럽서 주행보조 시스템 출시 문턱 넘어…개장전↑",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04621526645678848",
-     "source": "마켓인"
+     "title": "[디깅노트] 기약 없는 FSD, 등잔 밑 어두운 국토부",
+     "url": "https://v.daum.net/v/tXfCc8Q94M",
+     "source": "Daum"
     }
    ],
    "safe": true
@@ -37,7 +37,7 @@
    "label": "약 1,000회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [],
    "safe": true
@@ -47,9 +47,9 @@
    "keyword": "위대한",
    "traffic": "500+",
    "label": "약 500회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -63,12 +63,12 @@
      "source": "프레시안"
     },
     {
-     "title": "쯔엉반(Truong Van) 면이 \"위대한 연대\" 주택을 빈곤 가정에 인계했습니다.",
-     "url": "https://www.vietnam.vn/ko/xa-truong-van-ban-giao-nha-dai-doan-ket-cho-ho-ngheo",
-     "source": "Vietnam.vn"
+     "title": "‘윤석열 퇴진’ 외쳤던 학생들…지금은 ‘대법원장 탄핵 반대’",
+     "url": "https://news.jtbc.co.kr/article/NB12333143",
+     "source": "JTBC"
     }
    ],
-   "safe": true
+   "safe": false
   },
   {
    "rank": 4,
@@ -77,7 +77,7 @@
    "label": "약 500회 이상",
    "cat": "경제·재테크",
    "emo": "💰",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -86,14 +86,14 @@
      "source": "매일경제"
     },
     {
+     "title": "김구라, 일산 식사동 집 내놨다…\"비싸지 않은데 매수자 없어\"",
+     "url": "https://www.newsis.com/view/NISX20261215_0003909744",
+     "source": "뉴시스"
+    },
+    {
      "title": "김구라, 일산 식사동 아파트 매물로…\"비싸게 안 내놨는데 집 보러 안 와\"",
      "url": "https://www.news1.kr/entertain/celebrity-topic/6387206",
      "source": "뉴스1"
-    },
-    {
-     "title": "\"본의 아니게 두 집 살림\" 김구라 고심, 왜?...발목 잡은 '이것' 살펴보니",
-     "url": "https://economist.co.kr/article/view/ecn202612150012",
-     "source": "이코노미스트"
     }
    ],
    "safe": true
@@ -101,68 +101,40 @@
   {
    "rank": 5,
    "keyword": "리사",
-   "traffic": "200+",
-   "label": "약 200회 이상",
+   "traffic": "500+",
+   "label": "약 500회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
-     "title": "리사, 성적 모욕·허위 주장에 법적 대응 예고 \"책임 물을 것\"",
-     "url": "https://www.newsis.com/view/NISX20261215_0003910399",
-     "source": "뉴시스"
+     "title": "리사, 성적 모욕·허위 주장에 법적 대응 예고 “책임 물을 것”",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261215/135207521/1",
+     "source": "동아일보"
     },
     {
-     "title": "블랙핑크 리사, 가족 향한 악성 루머에 칼 빼들었다…소속사 법적 대응 착수",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=852143",
-     "source": "제민일보"
+     "title": "“일일이 해명 안 한다”…리사 측, 루머 대신 법으로 답한다",
+     "url": "https://www.mk.co.kr/news/entertain/12235032",
+     "source": "매일경제"
     },
     {
-     "title": "리사 악플러 처단 “법적 조치 이미 진행, 책임 물을 것” [공식]",
-     "url": "https://sports.donga.com/ent/article/all/20261215/135207168/1",
-     "source": "스포츠동아"
+     "title": "블랙핑크 리사, 가족 향한 악성 게시물에 칼 빼들었다…\"법적 조치\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/15/2026121522441935934",
+     "source": "머니투데이"
     }
    ],
    "safe": true
   },
   {
    "rank": 6,
-   "keyword": "재판",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "'뇌물 혐의' 문재인 전 대통령 국민참여재판 취소‥이상직 신청 철회",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10000709_36918.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "문재인 전 대통령 ‘뇌물 혐의’ 일반재판으로…법원 \"배심원 공정한 판단에 어려움\"",
-     "url": "https://news.jtbc.co.kr/article/NB12333089",
-     "source": "JTBC"
-    },
-    {
-     "title": "文 국민참여재판 취소…법원 \"배심원 공정한 판단 어려울 수도\"(종합2보)",
-     "url": "https://www.yna.co.kr/view/AKR20261215126752004",
-     "source": "연합뉴스"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 7,
    "keyword": "전청조",
-   "traffic": "200+",
-   "label": "약 200회 이상",
+   "traffic": "500+",
+   "label": "약 500회 이상",
    "cat": "경제·재테크",
    "emo": "💰",
-   "move": "new",
-   "delta": 0,
+   "move": "up",
+   "delta": 1,
    "news": [
     {
      "title": "전청조 10개월 추가 실형·남현희 11억 승소…3년 만에 TV 소환된 사기극",
@@ -183,13 +155,41 @@
    "safe": false
   },
   {
+   "rank": 7,
+   "keyword": "재판",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "down",
+   "delta": -1,
+   "news": [
+    {
+     "title": "'뇌물 혐의' 문재인 전 대통령 국민참여재판 취소‥이상직 신청 철회",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10000709_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "文 ‘뇌물수수’ 국민참여재판 한달 앞두고 돌연 취소 결정",
+     "url": "https://www.chosun.com/national/court_law/2026/12/16/JCKLLV5NYFGY5E4X6TZN7POVEQ/",
+     "source": "조선일보"
+    },
+    {
+     "title": "문재인 전 대통령 ‘뇌물 혐의’ 일반재판으로…법원 \"배심원 공정한 판단에 어려움\"",
+     "url": "https://news.jtbc.co.kr/article/NB12333089",
+     "source": "JTBC"
+    }
+   ],
+   "safe": false
+  },
+  {
    "rank": 8,
    "keyword": "김도현",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -217,7 +217,7 @@
    "label": "약 200회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
