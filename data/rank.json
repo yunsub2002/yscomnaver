@@ -1,239 +1,267 @@
 {
- "updated": "2026-12-16T01:40:00+09:00",
- "prev_updated": "2026-12-16T01:06:00+09:00",
+ "updated": "2026-12-16T12:47:00+09:00",
+ "prev_updated": "2026-12-16T01:40:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "유럽",
+   "keyword": "이마트",
    "traffic": "2000+",
    "label": "약 2,000회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "same",
+   "cat": "날씨·생활",
+   "emo": "🌤",
+   "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "유럽도 뚫는 테슬라 FSD…국토부 규제 명분 '흔들'에 현대차 비상",
-     "url": "https://www.investchosun.com/site/data/html_dir/2026/12/13/2026121380042.html",
-     "source": "인베스트조선"
+     "title": "이마트, 23일까지 창립 33주년 할인…\"방어회 반값 판매\"",
+     "url": "https://www.yna.co.kr/view/AKR20261215168800030",
+     "source": "연합뉴스"
     },
     {
-     "title": "테슬라, 유럽 자율주행 서비스 확대…EU 회원국 표결 통과",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04808486645678848",
-     "source": "마켓인"
+     "title": "방어회 반값에 생필품 52% 이상 할인…이마트, 창립 33주년 감사제",
+     "url": "https://www.etnews.com/20261216000048",
+     "source": "전자신문"
     },
     {
-     "title": "[디깅노트] 기약 없는 FSD, 등잔 밑 어두운 국토부",
-     "url": "https://v.daum.net/v/tXfCc8Q94M",
-     "source": "Daum"
+     "title": "이마트, 창립 33주년 맞아 대규모 할인전… 방어회 반값·양배추 3통 3480원",
+     "url": "https://www.viva100.com/article/20261215501253",
+     "source": "브릿지경제"
     }
    ],
    "safe": true
   },
   {
    "rank": 2,
-   "keyword": "생계",
+   "keyword": "현대 싼타페",
    "traffic": "1000+",
    "label": "약 1,000회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "same",
+   "cat": "IT·테크",
+   "emo": "💻",
+   "move": "new",
    "delta": 0,
-   "news": [],
+   "news": [
+    {
+     "title": "3년 만에 확 바뀐 싼타페… 차세대 하이브리드·AI 탑재",
+     "url": "https://www.chosun.com/economy/auto/2026/12/16/YZXIU6YWGNABBMEDFWO2H3GZYU/",
+     "source": "조선일보"
+    },
+    {
+     "title": "[포토] 'H-엣지 라이팅'으로 존재감 UP...현대차 '더 뉴 싼타페' 실물",
+     "url": "https://www.g-enews.com/article/Economy/2026/12/20261216084817399231a5c2dd38_1",
+     "source": "글로벌이코노믹"
+    },
+    {
+     "title": "'싼타페 맞아?'…3년간 욕먹던 국민 SUV, 결국 '이것' 뗐다",
+     "url": "https://www.hankyung.com/article/202612147584g",
+     "source": "한국경제"
+    }
+   ],
    "safe": true
   },
   {
    "rank": 3,
-   "keyword": "위대한",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "same",
+   "keyword": "서울 지하철 2호선",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "‘100일의 거짓말’ 봤다면, 여긴 꼭 가봐요 ‘플리즈~’···위대한 ‘대한 독립 외침’ 실제 역사는",
-     "url": "https://www.khan.co.kr/article/202612150600061",
-     "source": "경향신문"
+     "title": "'철도지도 바뀐다' 원주시, GTX-D 원주 연결 최종계획 반영 총력",
+     "url": "https://www.yna.co.kr/view/AKR20261215042800062",
+     "source": "연합뉴스"
     },
     {
-     "title": "[배지완의 문화횡단] 1905년의 거짓말과 멕시코 한인들의 독립운동",
-     "url": "https://www.pressian.com/pages/articles/2026121110540263782",
-     "source": "프레시안"
-    },
-    {
-     "title": "‘윤석열 퇴진’ 외쳤던 학생들…지금은 ‘대법원장 탄핵 반대’",
-     "url": "https://news.jtbc.co.kr/article/NB12333143",
-     "source": "JTBC"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 4,
-   "keyword": "김구라",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
-   "move": "same",
-   "delta": 0,
-   "news": [
-    {
-     "title": "김구라, 일산 식사동 집 매물로 내놨다…“보러 오지를 않네”",
-     "url": "https://www.mk.co.kr/news/broadcasting-service/12234424",
-     "source": "매일경제"
-    },
-    {
-     "title": "김구라, 일산 식사동 집 내놨다…\"비싸지 않은데 매수자 없어\"",
-     "url": "https://www.newsis.com/view/NISX20261215_0003909744",
+     "title": "[원주소식]GTX-D 원주 연결, 수도권 광역철도망 편입 첫발 등",
+     "url": "https://www.newsis.com/view/NISX20261215_0003909460",
      "source": "뉴시스"
     },
     {
-     "title": "김구라, 일산 식사동 아파트 매물로…\"비싸게 안 내놨는데 집 보러 안 와\"",
-     "url": "https://www.news1.kr/entertain/celebrity-topic/6387206",
+     "title": "GTX-D 원주 연장 탄력…광역교통시행계획안에도 반영",
+     "url": "https://www.news1.kr/local/kangwon/6387824",
      "source": "뉴스1"
     }
    ],
    "safe": true
   },
   {
-   "rank": 5,
-   "keyword": "리사",
-   "traffic": "500+",
-   "label": "약 500회 이상",
+   "rank": 4,
+   "keyword": "핫픽스",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "same",
+   "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "리사, 성적 모욕·허위 주장에 법적 대응 예고 “책임 물을 것”",
-     "url": "https://www.donga.com/news/Entertainment/article/all/20261215/135207521/1",
-     "source": "동아일보"
+     "title": "World of Warcraft: Forever – All Class and Dungeon Changes in December 14 Hotfix",
+     "url": "https://www.vice.com/en/article/world-of-warcraft-forever-all-class-and-dungeon-changes-in-december-14-hotfix/",
+     "source": "VICE"
     },
     {
-     "title": "“일일이 해명 안 한다”…리사 측, 루머 대신 법으로 답한다",
-     "url": "https://www.mk.co.kr/news/entertain/12235032",
-     "source": "매일경제"
+     "title": "World of Warcraft: Forever receives Blizzard hotfix to simplify reputation progression and unlock crafting recipes",
+     "url": "https://karlobag.eu/en/technology/world-of-warcraft-forever-receives-blizzard-hotfix-to-simplify-reputation-progre-8n44c/",
+     "source": "KarloBag.eu"
     },
     {
-     "title": "블랙핑크 리사, 가족 향한 악성 게시물에 칼 빼들었다…\"법적 조치\"",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/15/2026121522441935934",
-     "source": "머니투데이"
+     "title": "WoW: Forever’s First Big Balancing Pass Hugely Nerfs One Class and Buffs Another",
+     "url": "https://www.polygon.com/wow-forever-balance-changes-hunter-nerf-rogue-buff/",
+     "source": "Polygon.com"
     }
    ],
    "safe": true
   },
   {
+   "rank": 5,
+   "keyword": "마크 카니",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "이 대통령, 캐나다 총리와 정상회담…AI·핵심광물·방산 협력 확대",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978043",
+     "source": "정책브리핑"
+    },
+    {
+     "title": "李대통령, 英 버넘 총리와 첫 정상회담…FTA·첨단기술 협력 강화",
+     "url": "https://www.kyeongin.com/article/1776836",
+     "source": "경인일보"
+    },
+    {
+     "title": "한영 정상, FTA 개선 협정 조속 발효…교역·투자 확대",
+     "url": "https://www.kyeonggi.com/article/20261216580023",
+     "source": "경기일보"
+    }
+   ],
+   "safe": false
+  },
+  {
    "rank": 6,
-   "keyword": "전청조",
+   "keyword": "sk하이닉스 자사주 매입 종료와 최근 코스피 하락 원인 및 전망에 대해 알려줘",
    "traffic": "500+",
    "label": "약 500회 이상",
    "cat": "경제·재테크",
    "emo": "💰",
-   "move": "up",
-   "delta": 1,
-   "news": [
-    {
-     "title": "전청조 10개월 추가 실형·남현희 11억 승소…3년 만에 TV 소환된 사기극",
-     "url": "https://www.mk.co.kr/news/entertain/12233995",
-     "source": "매일경제"
-    },
-    {
-     "title": "'징역 13년' 전청조 \"나 좀 사기꾼같은데\" 투자 강의→울부짖던 체포 현장 '충격'('악인 취재기')",
-     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025168",
-     "source": "SPOTV NEWS"
-    },
-    {
-     "title": "전청조, \"다이아몬드 수저\"라더니 남현희에 절규…'악인취재기' 30억 사기·혼인 빙자 전말 공개 [엑's 이슈]",
-     "url": "https://www.xportsnews.com/article/2228945",
-     "source": "엑스포츠뉴스"
-    }
-   ],
-   "safe": false
+   "move": "new",
+   "delta": 0,
+   "news": [],
+   "safe": true
   },
   {
    "rank": 7,
-   "keyword": "재판",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "down",
-   "delta": -1,
+   "keyword": "무인 자동차",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "'뇌물 혐의' 문재인 전 대통령 국민참여재판 취소‥이상직 신청 철회",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10000709_36918.html",
-     "source": "MBC 뉴스"
+     "title": "운전자 없는 첫 자율주행택시…차선 변경도, 돌발상황도 '척척'",
+     "url": "https://www.yna.co.kr/view/AKR20261215159200004",
+     "source": "연합뉴스"
     },
     {
-     "title": "文 ‘뇌물수수’ 국민참여재판 한달 앞두고 돌연 취소 결정",
-     "url": "https://www.chosun.com/national/court_law/2026/12/16/JCKLLV5NYFGY5E4X6TZN7POVEQ/",
-     "source": "조선일보"
+     "title": "운전자 없는 ‘자율주행택시’",
+     "url": "https://www.munhwa.com/article/11639141",
+     "source": "문화일보"
     },
     {
-     "title": "문재인 전 대통령 ‘뇌물 혐의’ 일반재판으로…법원 \"배심원 공정한 판단에 어려움\"",
-     "url": "https://news.jtbc.co.kr/article/NB12333089",
-     "source": "JTBC"
+     "title": "비보호 좌회전·과속방지턱도 척척…상암에 뜬 ‘기사 없는 택시’ [르포]",
+     "url": "https://www.joongang.co.kr/article/25487956",
+     "source": "중앙일보"
     }
    ],
-   "safe": false
+   "safe": true
   },
   {
    "rank": 8,
-   "keyword": "김도현",
+   "keyword": "ssc 나폴리",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "same",
+   "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "연극 ‘슛 더 크로우’ 국내 초연…임하룡·박지일·김도현·최재웅 등 캐스팅",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8739022",
-     "source": "KBS 뉴스"
+     "title": "Napoli vs Fiorentina: Coppa Italia stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cq808n51jpeet",
+     "source": "BBC"
     },
     {
-     "title": "연극 '슛 더 크로우' 프리뷰 마치고 본공연 돌입…2027년 3월까지 공연",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3782266",
-     "source": "국제뉴스"
+     "title": "Napoli vs Fiorentina: Preview",
+     "url": "https://www.violanation.com/fiorentina-match-coverage/23421/napoli-fiorentina-preview-coppa-italia-lineup-score-prediction",
+     "source": "Viola Nation"
     },
     {
-     "title": "‘슛 더 크로우’ 김신비, 패기 넘치는 랜돌프로 무대 위 존재감 각인",
-     "url": "https://www.beyondpost.co.kr/view.php?ud=202612101018148628d3244b4fed_30",
-     "source": "비욘드포스트"
+     "title": "The match that could cost Allegri his job",
+     "url": "https://www.mundodeportivo.com/en/20261214/1004263004/the-match-that-could-cost-allegri-his-job.html",
+     "source": "Mundo Deportivo"
     }
    ],
    "safe": true
   },
   {
    "rank": 9,
-   "keyword": "김희애",
+   "keyword": "한국마사회",
    "traffic": "200+",
    "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "same",
+   "cat": "IT·테크",
+   "emo": "💻",
+   "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "\"주름 자글자글, 김희애 맞아?\" 급노화 지적에…관계자들 해명",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/15/2026121517473321861",
-     "source": "머니투데이"
+     "title": "마사회, 국민 5106명과 함께 ‘우수 혁신사례’ 선정",
+     "url": "https://m.ekn.kr/view.php?key=20261214022222914",
+     "source": "에너지경제신문"
     },
     {
-     "title": "59세 김희애 급 노화 영상에 “역광·조명 탓”…전문가의 시선",
-     "url": "https://sports.donga.com/ent/article/all/20261215/135207278/1",
+     "title": "한국마사회, 2026 우수사례 선발대회 개최…포니랜드 혁신 사례 1위",
+     "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255965",
+     "source": "넥스트데일리"
+    },
+    {
+     "title": "마사회, 데이터·AI 기반 건전화 고삐",
+     "url": "http://www.amnews.co.kr/news/articleView.html?idxno=76155",
+     "source": "농축유통신문"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 10,
+   "keyword": "토르",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "연예·방송",
+   "emo": "🎬",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "‘어벤져스’ 크리스 에반스 “로다주 집서 마블 세계관 스터디” (유퀴즈)",
+     "url": "https://www.mk.co.kr/news/broadcasting-service/12235382",
+     "source": "매일경제"
+    },
+    {
+     "title": "크리스 헴스워스 “딸 출연료? 21살 되면 줄 것” (유퀴즈)",
+     "url": "https://sports.donga.com/ent/article/all/20261216/135209624/1",
      "source": "스포츠동아"
     },
     {
-     "title": "곧 환갑 맞아? 김희애, 말도 안 되는 민낯..노화 품평에도 당당한 자연미",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/15/GAYDOMJWMRRDSN3CMQ2DOOBXMM/",
-     "source": "Chosunbiz"
+     "title": "크리스 헴스워스 \"'둠스데이'서 실제 딸과 부녀 호흡, 자기 출연료 묻더라\"('유퀴즈')",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025429",
+     "source": "SPOTV NEWS"
     }
    ],
    "safe": true
