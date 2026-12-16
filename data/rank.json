@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T03:50:00+09:00",
- "prev_updated": "2026-12-16T18:54:00+09:00",
+ "updated": "2026-12-17T03:59:00+09:00",
+ "prev_updated": "2026-12-17T03:50:00+09:00",
  "items": [
   {
    "rank": 1,
@@ -9,7 +9,7 @@
    "label": "약 5,000회 이상",
    "cat": "스포츠",
    "emo": "⚾",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -37,7 +37,7 @@
    "label": "약 1,000회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -65,7 +65,7 @@
    "label": "약 1,000회 이상",
    "cat": "IT·테크",
    "emo": "💻",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -93,7 +93,7 @@
    "label": "약 500회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -121,7 +121,7 @@
    "label": "약 200회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -149,7 +149,7 @@
    "label": "약 100회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -158,14 +158,14 @@
      "source": "경기일보"
     },
     {
+     "title": "에어부산·진에어·에어서울 임직원, ‘사랑의 연탄 나눔 봉사’",
+     "url": "https://www.sedaily.com/article/20127442",
+     "source": "서울경제"
+    },
+    {
      "title": "에어프레미아 승무원들, 연탄 1500장 나르며 이웃에 온기 전달",
      "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02115606645679176",
      "source": "마켓인"
-    },
-    {
-     "title": "에어부산·진에어·에어서울 연탄 나눔 봉사활동",
-     "url": "https://www.mt.co.kr/policy/2026/12/16/2026121615022131005",
-     "source": "머니투데이"
     }
    ],
    "safe": true
@@ -175,9 +175,9 @@
    "keyword": "양현종",
    "traffic": "100+",
    "label": "약 100회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
-   "move": "new",
+   "cat": "연예·방송",
+   "emo": "🎬",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -186,14 +186,14 @@
      "source": "매일경제"
     },
     {
-     "title": "'라디오스타' 오늘(16일) 야구 특집⋯류현진ㆍ윤석민ㆍ황재균ㆍ양현종 출연",
-     "url": "https://www.etoday.co.kr/news/view/2661844",
-     "source": "이투데이"
-    },
-    {
      "title": "황재균, 지연과 이혼했는데 어쩌나…김구라 “한때 유명 연예인 사로잡았을 정도”",
      "url": "https://sports.donga.com/ent/article/all/20261216/135215150/1",
      "source": "스포츠동아"
+    },
+    {
+     "title": "결혼 11년 차 양현종, 아내 정라헬 향한 사랑꾼 면모",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784231",
+     "source": "국제뉴스"
     }
    ],
    "safe": true
@@ -205,7 +205,7 @@
    "label": "약 100회 이상",
    "cat": "사회·정치",
    "emo": "📰",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -219,9 +219,9 @@
      "source": "조선일보"
     },
     {
-     "title": "'쌍방울 대북송금' 박상용 검사, 조작기소특검법 헌법소원 낸다",
-     "url": "https://www.yna.co.kr/view/AKR20261216168800004",
-     "source": "연합뉴스"
+     "title": "‘검사직 박탈’ 박상용, 조작기소 특검법에 헌법소원 예고…“난 대통령 공소취소 희생양”",
+     "url": "https://www.khan.co.kr/article/202612161753001",
+     "source": "경향신문"
     }
    ],
    "safe": false
