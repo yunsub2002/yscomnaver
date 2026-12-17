@@ -1,255 +1,234 @@
 {
- "updated": "2026-12-17T16:04:00+09:00",
- "prev_updated": "2026-12-17T11:35:00+09:00",
+ "updated": "2026-12-17T23:12:00+09:00",
+ "prev_updated": "2026-12-17T16:04:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "헌법소원심판",
+   "keyword": "가정폭력",
    "traffic": "2000+",
    "label": "약 2,000회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "[속보]박상용 등 조작기소 특검 대상 검사들 헌법소원…“살아있는 권력이 죽은 권력 수사”",
-     "url": "https://www.khan.co.kr/article/202612171200011",
-     "source": "경향신문"
-    },
-    {
-     "title": "검사들, 조작기소 특검법에 \"유례없는 위헌법\" 잇단 헌법소원(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261217095251004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "‘이화영 등에 버거, 커피, 김밥, 빵 제공’이 박 검사 면직 사유",
-     "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231269",
-     "source": "법률신문"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 2,
-   "keyword": "우리은행",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "우리은행도 AI 해킹피해…개인정보 1만4천건 유출(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261217100151002",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "우리은행마저…4대은행, 단 3개월만에 AI 해킹에 뚫렸다",
-     "url": "https://www.mk.co.kr/news/economy/12236638",
-     "source": "매일경제"
-    },
-    {
-     "title": "우리은행 사실상 전 직원 정보 털려, 1만4000건 정보 유출…SC제일은행도 해킹",
-     "url": "https://www.khan.co.kr/article/202612171416001",
-     "source": "경향신문"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 3,
-   "keyword": "퇴직금",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "'퇴직금 미지급' 쿠팡CFS 전현직 대표 1심서 무죄",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10001027_36918.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "상설특검, 쿠팡CFS 전·현 대표 '퇴직금 미지급' 1심 무죄에 항소",
-     "url": "https://www.newsis.com/view/NISX20261217_0003913448",
-     "source": "뉴시스"
-    },
-    {
-     "title": "일한 기간 다시 따진 쿠팡 ‘퇴직금 리셋’…법원, 미지급 고의 인정 안 해",
-     "url": "https://news.jtbc.co.kr/article/NB12333271",
-     "source": "JTBC"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 4,
-   "keyword": "한국장기조직기증원",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "\"엄마 좋아해요\" 먼저 안아주던 지적장애 청년, 6명에 새 삶 선물...어머니 \"너는 나의 전부였어\" [살맛나는 세상]",
-     "url": "https://www.ikbc.co.kr/article/view/kbc202612170031",
-     "source": "KBC광주방송"
-    },
-    {
-     "title": "“엄마 좋아해요” 안기던 29세 아들, 6명에 새 삶 주고 하늘의 별 되다",
-     "url": "https://www.kyeonggi.com/article/20261217580069",
-     "source": "경기일보"
-    },
-    {
-     "title": "\"나의 전부\" 사랑 많던 아들의 뇌사…6명에 새 삶",
-     "url": "https://www.newsis.com/view/NISX20261217_0003912597",
-     "source": "뉴시스"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 5,
-   "keyword": "ai 버블",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "오라클, 美정부 수출통제로 선불금 18조원 반환 예정",
-     "url": "https://www.yna.co.kr/view/AKR20261216117800009",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[오라클]오라클, 클라우드 매출 80% 증가…AI 인프라 사업이 실적을 바꾸고 있다 (2027년_2Q)",
-     "url": "https://contents.premium.naver.com/bilanxlyc/curiousir/contents/261216142735514di",
-     "source": "네이버 프리미엄콘텐츠"
-    },
-    {
-     "title": "오늘 Oracle 주가가 오르는 이유는?",
-     "url": "https://kr.investing.com/news/stock-market-news/article-93CH-2212034",
-     "source": "Investing.com 한국어"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 6,
-   "keyword": "중국",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "인천시교육청·주중한국문화원, 학생 창작예술 교류 협약",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784985",
-     "source": "국제뉴스"
-    },
-    {
-     "title": "인천시교육청, 베이징서 국악합창 공연…K-콘텐츠 교류 확대",
-     "url": "https://www.m-i.kr/news/articleView.html?idxno=2032279",
-     "source": "매일일보"
-    },
-    {
-     "title": "도성훈 인천시교육감, 학생 창작예술 세계로…‘K-콘텐츠’ 미래인재 양성",
-     "url": "https://www.beyondpost.co.kr/view.php?ud=2026121711024279794c878f8fa1_30",
-     "source": "비욘드포스트"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 7,
-   "keyword": "박근형",
-   "traffic": "100+",
-   "label": "약 100회 이상",
    "cat": "연예·방송",
    "emo": "🎬",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "\"앞으로 많이 활동해야 5년\" '86세' 박근형, 연극 향한 진심 전했다",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/16/GVTGIMBXGY3WINBYMZQTGYJRHE/",
-     "source": "조선일보"
+     "title": "19세 결혼, 가정폭력에 막노동하던 女…‘굴욕 방송’으로 인생역전한 사연[아하 중국]",
+     "url": "https://www.munhwa.com/article/11639479",
+     "source": "문화일보"
     },
     {
-     "title": "\"수십 명 기다리게 해\" 박근형, 배우병 걸린 후배 참교육 일화",
-     "url": "https://www.hankookilbo.com/news/article/A2026121714240002569",
-     "source": "한국일보"
+     "title": "폭력 남편에 5천만원 주고 이혼하더니…100만 인플루언서 된 여성, 화제",
+     "url": "https://www.mk.co.kr/news/world/12236485",
+     "source": "매일경제"
     },
     {
-     "title": "86세 현역 박근형 \"앞으로 5년 정도 더 연기\"",
-     "url": "https://www.newsis.com/view/NISX20261216_0003912263",
-     "source": "뉴시스"
+     "title": "막노동하던 女, 폭력 남편에 5000만원 준 뒤 ‘인생 역전’…무슨 사연? [월드픽]",
+     "url": "https://www.seoul.co.kr/news/world/global-topic/2026/12/17/20261217500002",
+     "source": "서울신문"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 2,
+   "keyword": "소방관",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "\"본능적으로 몸이 움직였다\"…퇴근길 차량 화재 진압한 소방관들",
+     "url": "https://www.news1.kr/local/ulsan/6390797",
+     "source": "뉴스1"
+    },
+    {
+     "title": "퇴근하다 차량화재 목격한 울산 소방관 2명, 2차 사고 막아",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295288",
+     "source": "OhmyNews"
+    },
+    {
+     "title": "퇴근길 도로에서 차량 화재‥일부 교통 혼잡",
+     "url": "https://www.usmbc.co.kr/NewsArticle/879335",
+     "source": "울산MBC"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 3,
+   "keyword": "대한민국 국세청",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [],
+   "safe": true
+  },
+  {
+   "rank": 4,
+   "keyword": "정동원",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "연예·방송",
+   "emo": "🎬",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "정동원 극장가로… 군 복무 공백 달랜다",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087274",
+     "source": "뉴스클레임"
+    },
+    {
+     "title": "'정동원 성탄총동원 더 무비' 우주총동원과 2년 만의 재회! 12월 24일 크리스마스 이브 특별 상영",
+     "url": "https://www.newsinstar.com/news/article.html?no=84605",
+     "source": "뉴스인스타"
+    },
+    {
+     "title": "영화사그램, 정동원 성탄총동원 더 무비 24일 특별 상영",
+     "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895075",
+     "source": "한스경제"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 5,
+   "keyword": "검단신도시",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "연내 착공 계획했던 검단신도시 연결도로 개설사업…예산 문제로 내년으로",
+     "url": "https://www.joongboo.com/news/articleView.html?idxno=363745586",
+     "source": "중부일보"
+    },
+    {
+     "title": "검단IC 2028년으로 또 지연…공정률 95% 계획에 실제 6%",
+     "url": "https://www.creditnews.kr/news/articleView.html?idxno=33894",
+     "source": "한국신용신문"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 6,
+   "keyword": "조혜련",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "조혜련, 어머니 칠순에 강호동 1020만 원 축의…“전화 와서 돌려달라고”",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261217/135218882/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "강호동, 1000만 원권 수표를 10만 원권으로 착각…남다른 재력 ‘화제’",
+     "url": "https://sports.khan.co.kr/article/202612171516003",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "강호동, 조혜련 어머니 칠순에 1020만원 쾌척? 알고보니",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121716544787628",
+     "source": "머니투데이"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 7,
+   "keyword": "모더나",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "경제·재테크",
+   "emo": "💰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "모더나, 또 개장전 급등…맞춤형 mRNA 암 백신 방광암 임상 2상 성과",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04818326645679504",
+     "source": "마켓인"
+    },
+    {
+     "title": "UBS 데스크 “모더나 급등세, 중간 결과 불확실성에 꺾일 수도”",
+     "url": "https://kr.investing.com/news/stock-market-news/article-2213273",
+     "source": "Investing.com 한국어"
+    },
+    {
+     "title": "머크·모더나, 방광암 2상서 성과…프리마켓서 모더나 주가 40% 급등",
+     "url": "https://www.sedaily.com/article/20128214",
+     "source": "서울경제"
     }
    ],
    "safe": true
   },
   {
    "rank": 8,
-   "keyword": "남현희",
-   "traffic": "100+",
-   "label": "약 100회 이상",
-   "cat": "기타",
-   "emo": "🔎",
+   "keyword": "전인화",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "연예·방송",
+   "emo": "🎬",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "'남현희 재혼' 얼굴공개 후 실체 드러나도...전청조, 사기 멈추지 않는 이유",
-     "url": "https://www.mt.co.kr/society/2026/12/17/2026121708190852210",
-     "source": "머니투데이"
+     "title": "전인화, 30년 넘게 함께 산 시어머니의 유언에 뭉클. 시어머니 레시피로 만드는 [가지찜무침] | KBS 261217 방송",
+     "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026227114-01-000_MFSC2&program_code=T2019-0286&program_id=PS-2026227114-01-000&section_code=04&broadcast_complete_yn=N&section_id=10742",
+     "source": "대한민국 대표 공영미디어 KBS"
     },
     {
-     "title": "“현, 다시는 안올게 한 번만”…남현희 집 앞에서 애원한 전청조",
-     "url": "https://www.mk.co.kr/news/society/12236659",
-     "source": "매일경제"
+     "title": "전인화 “♥유동근 반찬 투정에 3일간 파업” (편스토랑)",
+     "url": "https://sports.donga.com/ent/article/all/20261217/135219221/1",
+     "source": "스포츠동아"
     },
     {
-     "title": "\"현, 한 번만\"·\"나 좀 사기꾼 같은데\"…전청조 발언 재조명",
-     "url": "https://www.hankyung.com/article/202612175382H",
-     "source": "한국경제"
+     "title": "전인화, 아들과 방송 첫 동반 출연…장혁 닮은꼴",
+     "url": "https://www.newsis.com/view/NISX20261217_0003913004",
+     "source": "뉴시스"
     }
    ],
-   "safe": false
+   "safe": true
   },
   {
    "rank": 9,
-   "keyword": "충청남도",
+   "keyword": "수익률",
    "traffic": "100+",
    "label": "약 100회 이상",
-   "cat": "기타",
-   "emo": "🔎",
+   "cat": "경제·재테크",
+   "emo": "💰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "충남 명장 26명 한자리에…기술 전수 아카데미 내년 시범 운영",
-     "url": "https://www.anewsa.com/detail.php?number=3229501",
-     "source": "아시아뉴스통신"
+     "title": "미래대응기금의 운용 방식·수입 기반 강화 방안 Q&A - 전체 | 카드/한컷 | 멀티미디어",
+     "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148978174&pWise=sub&pWiseSub=R3",
+     "source": "대한민국 정책브리핑"
     },
     {
-     "title": "충남 산업현장 숙련기술인 한자리에…‘명장 숙련기술인의 밤’ 개최",
-     "url": "https://www.news-home.co.kr/news/articleView.html?idxno=82521",
-     "source": "뉴스홈(newshome)"
+     "title": "201조 미래대응기금 출범…여유자금 65% 국내 투자",
+     "url": "https://www.newsis.com/view/NISX20261217_0003912894",
+     "source": "뉴시스"
     },
     {
-     "title": "충남 산업현장 버팀목 ‘명장’ 한자리에",
-     "url": "https://www.ikbn.news/news/article.html?no=218930",
-     "source": "한국방송뉴스"
+     "title": "반도체 세수 호황에 201조원 미래대응기금 출범…129조원 금융시장 운용",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=852495",
+     "source": "제민일보"
     }
    ],
    "safe": true
