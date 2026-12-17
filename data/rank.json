@@ -1,66 +1,50 @@
 {
- "updated": "2026-12-17T09:52:00+09:00",
- "prev_updated": "2026-12-17T03:59:00+09:00",
+ "updated": "2026-12-17T11:35:00+09:00",
+ "prev_updated": "2026-12-17T09:52:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "고소영",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
+   "keyword": "손새은",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "기타",
+   "emo": "🔎",
    "move": "new",
    "delta": 0,
-   "news": [
-    {
-     "title": "고소영, 뺑소니 피해 고백 “꽝 하더니 기억 안 나”",
-     "url": "https://www.donga.com/news/Entertainment/article/all/20261216/135207919/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "'억대 광고퀸' 고소영, 알고보니 '뺑소니' 피해자였다..아찔한 사고 고백 [핫피플]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/16/GFSTOZDFHA3DMMLDMU3DGMLEMM/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "고소영 \"직접 운전해 스케줄 다녀…매니저 기다리게 하는 게 미안해\"",
-     "url": "https://www.news1.kr/entertain/celebrity-topic/6389326",
-     "source": "뉴스1"
-    }
-   ],
-   "safe": false
+   "news": [],
+   "safe": true
   },
   {
    "rank": 2,
-   "keyword": "윤성한",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
+   "keyword": "택시",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "기타",
+   "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "\"그대로 뒀으면 30억\" 주식 단타로 250억 매매한 개그맨…억대 손해",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121705530811264",
-     "source": "머니투데이"
+     "title": "’운전자 없는’ 자율주행 택시 첫 선…돌발상황도 대응 척척",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261216143500gQI",
+     "source": "연합뉴스TV"
     },
     {
-     "title": "단타로 250억 사고판 윤성한, 남은 건 '마이너스 1억700만원'",
-     "url": "https://mobile.newsis.com/view.html?ar_id=NISX20261217_0003912310",
-     "source": "뉴시스"
-    },
-    {
-     "title": "“갖고 있었으면 30억”…윤성한, 250억 단타 매매에 1억 넘게 날렸다",
-     "url": "https://www.mk.co.kr/news/hot-issues/12236288",
+     "title": "美웨이모는 4억㎞ 데이터 쌓았는데… 상암동에 갇힌 K자율주행",
+     "url": "https://www.mk.co.kr/news/business/12235914",
      "source": "매일경제"
+    },
+    {
+     "title": "비보호 좌회전·과속방지턱도 척척…상암에 뜬 ‘기사 없는 택시’ [르포]",
+     "url": "https://www.joongang.co.kr/article/25487956",
+     "source": "중앙일보"
     }
    ],
    "safe": true
   },
   {
    "rank": 3,
-   "keyword": "수성구",
+   "keyword": "최저임금",
    "traffic": "500+",
    "label": "약 500회 이상",
    "cat": "사회·정치",
@@ -69,196 +53,189 @@
    "delta": 0,
    "news": [
     {
-     "title": "고산·욱수농악 한곳서 배운다…수성구 전수교육관 건립",
-     "url": "https://www.newsis.com/view/NISX20261215_0003909864",
-     "source": "뉴시스"
+     "title": "[도로 비정규직] 도로공사 현장직 빈자리 채우는 ‘민간도급’",
+     "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238266",
+     "source": "매일노동뉴스"
     },
     {
-     "title": "대구 수성구 농악전수관 공모에 '하나의 마당, 세 개의 문' 선정",
-     "url": "https://www.news1.kr/local/daegu-gyeongbuk/6387882",
-     "source": "뉴스1"
+     "title": "7년 만에 다시 도로공사 로비…저임금에 임금피크제까지",
+     "url": "https://www.theonetv.kr/news/articleView.html?idxno=257641",
+     "source": "OBC 뉴스"
     },
     {
-     "title": "수성구, 농악전수교육관 밑그림 공개…농악 울림 건축에 담아",
-     "url": "https://www.imaeil.com/page/view/2026121514333341753",
-     "source": "매일신문"
+     "title": "최저임금 ‘턱걸이’ 임금피크제, 도로공사 현장직 단식",
+     "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238294",
+     "source": "매일노동뉴스"
     }
    ],
    "safe": true
   },
   {
    "rank": 4,
-   "keyword": "스페이스 엑스 스타링크",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
+   "keyword": "순찰",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "스페이스X, 스타링크 위성 1000기 궤도서 내린다…이유는?",
-     "url": "https://www.donga.com/news/It/article/all/20261216/135211082/2",
-     "source": "동아일보"
+     "title": "474억 투입해 민간순찰대 운영…현장선 \"경찰 인력부터 늘려라\"",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01200486645679504&mediaCodeNo=257",
+     "source": "이데일리"
     },
     {
-     "title": "스페이스X, 스타링크 위성 1000기 궤도서 내린다…왜? [우주로 간다]",
-     "url": "https://zdnet.co.kr/view/?no=20261215153758",
-     "source": "지디넷코리아"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 5,
-   "keyword": "제32보병사단",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "참군인 대상 陸32사 김유빈 군무원…훈련중 부상전우 돕다 큰 부상",
-     "url": "https://www.newsis.com/view/NISX20261216_0003911762",
+     "title": "정부 '초안전사회 대책' 후속 첫 TF 회의…안심순찰대 등 과제 중점 관리",
+     "url": "https://www.newsis.com/view/NISX20261216_0003912004",
      "source": "뉴시스"
     },
     {
-     "title": "32사단 김유빈 주무관 참군인 대상 포상금 전액 기탁 '잔잔한 감동'",
-     "url": "https://www.pressian.com/pages/articles/2026121614432103490",
-     "source": "프레시안"
+     "title": "정부, 안심순찰대 신설·공공이송단 도입 중점 관리…이행 상황 점검",
+     "url": "https://www.news1.kr/politics/president/6389267",
+     "source": "뉴스1"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 5,
+   "keyword": "mbk 파트너스",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "'홈플 사태' MBK 제재 연내 불발…마지막 금융위 안건서 빠져",
+     "url": "https://www.yna.co.kr/view/AKR20261216106200008",
+     "source": "연합뉴스"
     },
     {
-     "title": "전우 돕다 다친 해병대 부사관, 이번엔 '참군인 대상' 포상금 전액 쾌척",
-     "url": "https://m.joongdo.co.kr/view.php?key=20261216010005863",
-     "source": "중도일보"
+     "title": "홈플러스 노조, 공소청 첫 사건심의위 앞두고 “김병주 회장 기소 의견 내야”",
+     "url": "https://www.etoday.co.kr/news/view/2661687",
+     "source": "이투데이"
+    },
+    {
+     "title": "김현정, '홈플러스 사태' 공소청 사건심의위 앞두고 \"결론에 이르는 과정 공정해야\"",
+     "url": "https://www.newsis.com/view/NISX20261216_0003911624",
+     "source": "뉴시스"
     }
    ],
    "safe": false
   },
   {
    "rank": 6,
-   "keyword": "이혼",
-   "traffic": "100+",
-   "label": "약 100회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "'지연과 이혼' 황재균, 2년 만의 핑크빛?",
-     "url": "https://www.newsis.com/view/NISX20261217_0003912292",
-     "source": "뉴시스"
-    },
-    {
-     "title": "황재균, 체지방 3.9%까지 뺐다가…\"보디프로필 절대 반대, 몸 이상해졌다\" ('라스')",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/MM2DQZRSMNSDIYJQMJQTSOBZMY/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "'라디오스타' 황재균, 류현진·배지현 부부싸움 끼어든 사연",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/16/2026121620007248922",
-     "source": "머니투데이"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 7,
-   "keyword": "lng선",
-   "traffic": "100+",
-   "label": "약 100회 이상",
+   "keyword": "지방이전",
+   "traffic": "200+",
+   "label": "약 200회 이상",
    "cat": "경제·재테크",
    "emo": "💰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "한화오션, 중형 가스운반선 시장 22년 만에 재진입",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740896&ref=A",
-     "source": "KBS 뉴스"
+     "title": "與권칠승, 韓銀 이전 반발에 총재·노조 비판 \"선 넘었다\"",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/17/6SOYBLFVEBBCZICD6MBGET4QYI/",
+     "source": "조선일보"
     },
     {
-     "title": "“한화오션, LNG선 수주 잭팟…실적 개선·가격 협상력 ‘두 토끼’”",
-     "url": "https://stock.mk.co.kr/news/view/1218050",
-     "source": "매일경제 마켓"
-    },
-    {
-     "title": "LNG선 초호황에 … 韓 기술 눈독들이는 美·日",
-     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650135.html",
-     "source": "뉴데일리 경제"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 8,
-   "keyword": "이현중",
-   "traffic": "100+",
-   "label": "약 100회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "이현중, 윈터 쇼케이스 전 마지막 경기서 13점 5리바운드",
-     "url": "https://imnews.imbc.com/news/2026/sports/article/10000916_36946.html",
+     "title": "한은 지방 이전 갈등 격화‥노조, 파업 찬반 투표 추진",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/10001247_36932.html",
      "source": "MBC 뉴스"
     },
     {
-     "title": "日도 감탄한 이현중의 한 마디 \"모든 일에는 이유가 있다\"→단단한 멘탈 집중 조명",
-     "url": "https://www.mt.co.kr/sports/2026/12/17/2026121621114876854",
-     "source": "머니투데이"
-    },
-    {
-     "title": "유일한 '3점슛 40%·리바운드 7개↑'…NBA 문 열까?",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896505",
-     "source": "SBS 뉴스"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 9,
-   "keyword": "제야의 종",
-   "traffic": "100+",
-   "label": "약 100회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "양산시, ‘제야의 종’ 올해부터 안 울린다",
-     "url": "https://www.busan.com/view/busan/view.php?code=2026121610062382140",
-     "source": "부산일보"
-    },
-    {
-     "title": "천성산 해맞이공원 갈등, 새해 행사로 번져",
-     "url": "https://www.yangsanilbo.com/news/articleView.html?idxno=129493",
-     "source": "양산신문"
-    },
-    {
-     "title": "익산시, 31일 문화예술의 거리서 '제야의 종 타종행사'",
-     "url": "https://www.yna.co.kr/view/AKR20261216160600055",
+     "title": "\"한국은행 지방 이전 반대\"…본부 로비서 집회",
+     "url": "https://www.yna.co.kr/view/IPT20261217000002365?section=gallery/index",
      "source": "연합뉴스"
     }
    ],
    "safe": true
   },
   {
-   "rank": 10,
-   "keyword": "비용",
+   "rank": 7,
+   "keyword": "포항시",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "18년 표류 포항 영일만대교 마침표…2조7000억 절충안 합의",
+     "url": "https://www.kbmaeil.com/article/20261216500811",
+     "source": "경북매일"
+    },
+    {
+     "title": "경북도·포항시, 영일만대교 노선 국토부 안에 합의",
+     "url": "https://www.yna.co.kr/view/AKR20261216175800053",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "경북도, 포항시 영일만대교 국토부 제시안 합의…국토부에 통보",
+     "url": "https://www.news1.kr/local/daegu-gyeongbuk/6389431",
+     "source": "뉴스1"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 8,
+   "keyword": "제네시스 g80",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "IT·테크",
+   "emo": "💻",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "“주유 한 번에 1029㎞” 제네시스, ‘G80 하이브리드’ 출시…연비 34% 개선, 가격은 6880만원",
+     "url": "https://www.khan.co.kr/article/202612170916011",
+     "source": "경향신문"
+    },
+    {
+     "title": "G80 하이브리드, 한 번 주유로 1029km 달린다…가격 6880만원",
+     "url": "https://zdnet.co.kr/view/?no=20261217084549",
+     "source": "지디넷코리아"
+    },
+    {
+     "title": "제네시스 G80 하이브리드 출시…한번 주유로 1천29㎞ 주행",
+     "url": "https://www.yna.co.kr/view/AKR20261217046300003",
+     "source": "연합뉴스"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 9,
+   "keyword": "제프 베이조스",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
-   "news": [],
+   "news": [
+    {
+     "title": "“금고 텅 빌 때까지 계속”…베이조스 전처, 또 1조원대 기부",
+     "url": "https://www.koreadaily.com/article/20261216085103320",
+     "source": "미주중앙일보"
+    },
+    {
+     "title": "“금고 텅 빌 때까지 기부”…베이조스 전처 스콧, 또 1조4500억 쾌척",
+     "url": "https://www.etnews.com/20261216000403",
+     "source": "전자신문"
+    },
+    {
+     "title": "\"금고 텅 빌 때까지\"…아마존 창업자 전 부인, 1조원대 또 기부",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261216114404Iso",
+     "source": "연합뉴스TV"
+    }
+   ],
    "safe": true
   }
  ]
