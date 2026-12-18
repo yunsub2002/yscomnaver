@@ -1,198 +1,193 @@
 {
- "updated": "2026-12-18T20:08:00+09:00",
- "prev_updated": "2026-12-18T14:01:00+09:00",
+ "updated": "2026-12-19T00:06:00+09:00",
+ "prev_updated": "2026-12-18T20:08:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "박동원",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
-   "cat": "기타",
-   "emo": "🔎",
+   "keyword": "시장",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "경제·재테크",
+   "emo": "💰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "'홍창기 보니, 구자욱이 싸게 느껴진다' 308억, 100억 연속 대충격...그런데 두산이 성적 내버리면",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/17/GY4DANRZME3WGODBMM4GENDCGQ/",
-     "source": "조선일보"
+     "title": "'지방 이전 반대' 한은 직원들 청와대 앞 집회‥\"한은 책무를 정부가 방해\"",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/10001632_36932.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "또 한 번의 황금기를 꿈꾸며… 두산의 내일 밝히는 ‘두 살 터울’ 네 남자",
-     "url": "https://www.sportsworldi.com/newsView/20261216510471",
-     "source": "스포츠월드"
+     "title": "\"한은·금융 공공기관 이전, 서울 금융허브 경쟁력 약화 우려\"",
+     "url": "https://www.yna.co.kr/view/AKR20261218176200002",
+     "source": "연합뉴스"
     },
     {
-     "title": "“구자욱도 홍창기도 놓쳤잖아요” 두산, LG 박동원에게 3년 35억원을 제안?",
-     "url": "https://v.daum.net/v/0ivOlOCESq",
-     "source": "Daum"
+     "title": "거리로 나선 한국은행 노동조합",
+     "url": "https://www.newsis.com/view/NISI20261218_0021573233",
+     "source": "뉴시스"
     }
    ],
    "safe": true
   },
   {
    "rank": 2,
-   "keyword": "천천히 강렬하게",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
-   "cat": "연예·방송",
-   "emo": "🎬",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "흥행은 ‘천천히’, 논란은 ‘강렬하게’…노희경의 아쉬운 귀환 [한현정의 직구리뷰]",
-     "url": "https://www.mk.co.kr/news/hot-issues/12235493",
-     "source": "매일경제"
-    },
-    {
-     "title": "버려진 자매, 노래로 꿈 찾다…딴따라 길 연 '천천히 강렬하게'",
-     "url": "https://www.yna.co.kr/view/AKR20261218101300005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "송혜교의 첫 가수는 김설현 '천천히 강렬하게' 파트2 오늘 공개",
-     "url": "https://www.newsis.com/view/NISX20261218_0003914704",
-     "source": "뉴시스"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 3,
-   "keyword": "토지거래허가제",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "서울 전역·경기 12곳 토지거래허가구역 6개월 연장",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/10001587_36932.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "서울 전역·경기 12곳 토허구역 규제, 6개월 더 연장된 이유는?",
-     "url": "https://story.pay.naver.com/content/4264_3_C1",
-     "source": "네이버페이 머니스토리"
-    },
-    {
-     "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-     "url": "https://www.yna.co.kr/view/AKR20261218152300011",
-     "source": "연합뉴스"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 4,
-   "keyword": "임은정",
+   "keyword": "기성용",
    "traffic": "500+",
    "label": "약 500회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "임은정 \"한준호, 헌혈·골수 구별 못하는데 경찰청·중수청 구별하시겠나\"",
-     "url": "https://www.chosun.com/national/court_law/2026/12/18/PIUUI4EBWZANDIQJB2NNX6SSXE/",
-     "source": "조선일보"
-    },
-    {
-     "title": "임은정 “한준호, 경찰청·중수청 구별하겠냐 걱정하는 시민·공직자 많아”",
-     "url": "https://www.khan.co.kr/article/202612181708001",
-     "source": "경향신문"
-    },
-    {
-     "title": "임은정, 한준호 행안부 장관 임명 전 \"대통령님 말려달라\"",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10001654_36918.html",
-     "source": "MBC 뉴스"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 5,
-   "keyword": "가요대축제",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "날씨·생활",
-   "emo": "🌤",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "이수만, 오늘 KBS '가요대축제' 등장…개회사로 개막 선포",
-     "url": "https://www.yna.co.kr/view/AKR20261218072800005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "‘가요대축제’ 이수만이 포문 열었다..”K팝, 세계적 문화 언어 됐다”",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/18/G42WENJVG4ZGGNDEGQZWEN3EGM/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "‘믿드맘무’ 마마무, 솔라·문별·휘인·화사 완전체로 귀환…오늘(18일) ‘가요대축제’ 출격",
-     "url": "https://www.mk.co.kr/news/entertain/12238046",
-     "source": "매일경제"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 6,
-   "keyword": "2호선",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "서울 지하철 2호선 신호장애로 퇴근길 혼란 극심…복구는 완료",
-     "url": "https://www.yna.co.kr/view/AKR20261218166600004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "서울 지하철 2호선 '신호 오류' 지연 운행‥20여 분만 정상 운행",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10001660_36918.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "[속보] 서울 지하철 2호선 지연 운행...신대방~합정역 신호 오류",
-     "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612181846263535_005.html",
-     "source": "YTN"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 7,
-   "keyword": "백정현",
-   "traffic": "200+",
-   "label": "약 200회 이상",
    "cat": "스포츠",
    "emo": "⚾",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "'삼성 원클럽맨' 백정현, 지도자 각오 밝혔다 \"질책·비판도 달게 받겠다→내 미숙함이 후배 아픔되지 않도록\"",
-     "url": "https://www.mt.co.kr/sports/2026/12/18/2026121817094057864",
+     "title": "‘기성용♥’ 한혜진, 축구선수 아내 14년 차인데…“오프사이드도 몰라”",
+     "url": "https://sports.khan.co.kr/article/202612181531003",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "한혜진은 14년 마음고생, 야노 시호는 남편 은퇴에 뭉클…스포츠 스타 아내의 무게 [Oh!쎈 이슈]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/18/GQ4DMMRUME3TQNZZGUZDKMBWHA/",
+     "source": "조선일보"
+    },
+    {
+     "title": "남편이 축구선수 기성용인데…결혼 14년 차 한혜진 “아직도 축구 몰라”",
+     "url": "https://biz.heraldcorp.com/article/10974158",
+     "source": "헤럴드경제"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 3,
+   "keyword": "해병대 교육훈련단",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "포항문화재단, 해병대 교육훈련단과 장병 문화예술 향유 맞손",
+     "url": "https://www.kbmaeil.com/article/20261216500492",
+     "source": "경북매일"
+    },
+    {
+     "title": "필리핀 해병, 포항 해병대교육훈련단서 4주간 한국형장갑차 교육",
+     "url": "https://www.news1.kr/local/daegu-gyeongbuk/6391813",
+     "source": "뉴스1"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 4,
+   "keyword": "일본 지진",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "날씨·생활",
+   "emo": "🌤",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "[속보] 日 홋카이도 인근 해역서 규모 7.2 지진 발생",
+     "url": "https://www.hankyung.com/article/2026121897947",
+     "source": "한국경제"
+    },
+    {
+     "title": "日 홋카이도 동쪽 해역서 규모 7.2 강진…피해 미확인",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218235421JQc",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "일본 홋카이도 아사히카와시 동쪽 바다서 규모 7.2 지진 발생",
+     "url": "https://www.ytn.co.kr/_ln/0104_202612182224263394",
+     "source": "YTN"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 5,
+   "keyword": "스타필드 하남",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "IT·테크",
+   "emo": "💻",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "젠틀몬스터, 스타필드 하남점 리뉴얼 오픈",
+     "url": "https://www.mt.co.kr/living/2026/12/18/2026121822383681368",
      "source": "머니투데이"
     },
     {
-     "title": "참 백정현다운 은퇴 인사, 지도자 새출발 \"후배들의 불행과 아픔으로 경험을 채우고 싶지 않다\"",
-     "url": "https://isplus.com/article/view/isp202612180081",
-     "source": "일간스포츠"
+     "title": "젠틀몬스터, 스타필드 하남점 새 단장…AI 아이웨어 체험 공간 마련",
+     "url": "https://www.lawissue.co.kr/view.php?ud=202612182008323414204ead0791_12",
+     "source": "로이슈"
     },
     {
-     "title": "'야구를 그만하겠다'는 말을 꺼내기까지 29년 걸렸다…20년 삼성맨 백정현이 끝내 쓰지 못한 작별 편지",
-     "url": "https://www.mt.co.kr/sports/2026/12/18/202612181720774618O",
+     "title": "[패션브리핑] 젠틀몬스터, 스타필드 하남점에 '인텔리전트 존' 선봬 외",
+     "url": "https://www.seoulfn.com/news/articleView.html?idxno=646202",
+     "source": "서울파이낸스"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 6,
+   "keyword": "이하늬",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "이하늬, 둘째 임신 중 D라인 포착…‘천천히 강렬하게’ 촬영 현장 공개",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261217/135222261/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "패티 김·조용필 거친 미8군 무대… K팝 사관학교 였다",
+     "url": "https://www.chosun.com/culture-life/2026/12/15/UYNHA2LTCFHM3IASPI2WDETNUM/",
+     "source": "조선일보"
+    },
+    {
+     "title": "아역 사이…'천천히 강렬하게' 이하늬, 파트1 이끈 존재감[김가영의 View]",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=03450566645679832&mediaCodeNo=257",
+     "source": "이데일리"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 7,
+   "keyword": "경상북도",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "경제·재테크",
+   "emo": "💰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "경북도, 올해 투자유치 13조원 달성…7개사 시상",
+     "url": "https://www.newsis.com/view/NISX20261218_0003914236",
+     "source": "뉴시스"
+    },
+    {
+     "title": "[패트롤]경북도-박순범 경북도의회 부의장-경북공무원노조-경북교육청",
+     "url": "https://m.ekn.kr/view.php?key=20261218025215213",
+     "source": "에너지경제신문"
+    },
+    {
+     "title": "경북도, 올해 12조9656억 투자유치…'경북형 투자 플랫폼' 실행력 증명",
+     "url": "https://www.mt.co.kr/policy/2026/12/18/2026121810303611253",
      "source": "머니투데이"
     }
    ],
@@ -200,7 +195,7 @@
   },
   {
    "rank": 8,
-   "keyword": "남희석",
+   "keyword": "보그",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "기타",
@@ -209,47 +204,75 @@
    "delta": 0,
    "news": [
     {
-     "title": "남희석 둘째 딸, 서울대·이대 동시 합격…자식 농사 '대박'",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121722313095507",
-     "source": "머니투데이"
+     "title": "롱 코트 입는 날엔 ‘이 청바지’가 예쁩니다",
+     "url": "https://www.vogue.co.kr/2026/12/18/%EB%A1%B1-%EC%BD%94%ED%8A%B8-%EC%9E%85%EB%8A%94-%EB%82%A0%EC%97%94-%EC%9D%B4-%EC%B2%AD%EB%B0%94%EC%A7%80%EA%B0%80-%EC%98%88%EC%81%A9%EB%8B%88%EB%8B%A4/",
+     "source": "Vogue korea"
     },
     {
-     "title": "서울대부터 카이스트·NYU까지…올해 연예계 ‘자식 농사’ 풍년이요",
-     "url": "https://sports.khan.co.kr/article/202612181134003",
-     "source": "스포츠경향"
+     "title": "10년 뒤에도 멋있을 코트를 찾고 있다면",
+     "url": "https://www.wkorea.com/2026/12/13/%EC%9C%A0%ED%96%89%ED%95%98%EB%8A%94-%EC%BD%94%ED%8A%B8%EB%8A%94-%EB%A7%8E%EC%A7%80%EB%A7%8C-%EA%B2%B0%EA%B5%AD-%EC%9D%B4-%EC%BD%94%ED%8A%B8%EB%A5%BC-%EC%B0%BE%EA%B2%8C-%EB%90%98%EB%8D%94%EA%B5%B0/",
+     "source": "W Korea"
     },
     {
-     "title": "남희석 ‘자식농사 대박’…딸, 서울대·이대 약대 동시 합격",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01640006645679832&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "올겨울 롱코트는 이 남자들처럼만 입어보세요",
+     "url": "https://www.esquirekorea.co.kr/article/1915003",
+     "source": "에스콰이어 코리아"
     }
    ],
    "safe": true
   },
   {
    "rank": 9,
-   "keyword": "설날",
+   "keyword": "나영희",
    "traffic": "100+",
    "label": "약 100회 이상",
-   "cat": "날씨·생활",
-   "emo": "🌤",
+   "cat": "연예·방송",
+   "emo": "🎬",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "설날 연휴 기간 항공편이 제한되면서 가족들은 귀국 날짜를 다시 생각해 봐야 합니다.",
-     "url": "https://www.vietnam.vn/ko/ve-may-bay-tet-thu-hep-lua-chon-gia-dinh-phai-tinh-lai-ngay-ve-que",
-     "source": "Vietnam.vn"
+     "title": "배우 나영희 모친상…향년 90세",
+     "url": "https://www.newspim.com/news/view/20261216000081",
+     "source": "뉴스핌"
     },
     {
-     "title": "호치민시에서 단기 임대 아파트를 운영하는 사람들은 2027년 설 연휴 기간 동안 세입자 부족을 우려하고 있습니다.",
-     "url": "https://www.vietnam.vn/ko/chu-can-ho-cho-thue-ngan-han-o-tphcm-lo-vang-khach-dip-tet-2027",
-     "source": "Vietnam.vn"
+     "title": "한지일, 나영희 모친 빈소 공개 결국 사과…“물의 일으켜 죄송”",
+     "url": "https://www.donga.com/news/Culture/article/all/20261217/135217413/1",
+     "source": "동아일보"
     },
     {
-     "title": "호치민시에서 베트남 중부 지역으로 가는 설 연휴 항공권: 많은 노선이 매진되었으며, 일부 노선의 항공권 가격은 편도 최대 660만 VND에 달합니다.",
-     "url": "https://www.vietnam.vn/ko/ve-may-bay-tet-tu-tphcm-ve-mien-trung-nhieu-chang-het-cho-co-noi-6-6-trieu-dong-chieu",
-     "source": "Vietnam.vn"
+     "title": "상주 모습까지 SNS에…한지일, 나영희 모친상 빈소 공개 사과",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261217103058xvW",
+     "source": "연합뉴스TV"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 10,
+   "keyword": "포항시",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "포항 도시 숲 '온실가스 96t 흡수'…지자체 중 최다",
+     "url": "https://www.newsis.com/view/NISX20261218_0003915500",
+     "source": "뉴시스"
+    },
+    {
+     "title": "포항 도시숲 7곳, 탄소배출권 외부사업 승인… 전국 지자체 최다",
+     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318080",
+     "source": "스트레이트뉴스"
+    },
+    {
+     "title": "포항시 도시숲 7곳 온실가스 30년간 2880톤 줄여…탄소중립 도시 박차",
+     "url": "https://www.etoday.co.kr/news/view/2662900",
+     "source": "이투데이"
     }
    ],
    "safe": true
