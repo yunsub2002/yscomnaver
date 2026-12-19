@@ -1,150 +1,94 @@
 {
- "updated": "2026-12-19T06:50:00+09:00",
- "prev_updated": "2026-12-19T02:39:00+09:00",
+ "updated": "2026-12-19T10:10:00+09:00",
+ "prev_updated": "2026-12-19T06:50:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "바이에른 대 베르더",
-   "traffic": "5000+",
-   "label": "약 5,000회 이상",
+   "keyword": "2025 kbs 연예대상",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "윈터 브레이크 앞둔 분데스리가, 선두 경쟁 '삼파전'…뮌헨은 1위 불발",
-     "url": "https://www.news1.kr/sports/overseas-soccer/6390741",
-     "source": "뉴스1"
-    },
-    {
-     "title": "김민재 평점, 10점 만점에 8.2점! ‘수비스탯 1위, 경합승리 1위’ 압도적 존재감으로 퓔크루크 지웠다",
-     "url": "https://www.footballist.co.kr/news/articleView.html?idxno=218080",
-     "source": "풋볼리스트"
-    },
-    {
-     "title": "'무패무승승패패, 파티가 웬 말' 김민재, 크리스마스 파티 68분 만에 귀가...獨 언론은 \"대형 실수부터 바로잡아라\"",
-     "url": "https://www.mt.co.kr/sports/2026/12/16/202612161448778111O",
-     "source": "머니투데이"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 2,
-   "keyword": "아들",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "down",
-   "delta": -1,
-   "news": [
-    {
-     "title": "‘유동근♥전인화’ 아들, 택배 상하차까지…“부모에 손 벌리기 싫어”",
-     "url": "https://www.mk.co.kr/news/hot-issues/12237420",
+     "title": "김숙·김종민·신동엽·전현무 맞붙는다…‘KBS 연예대상’ 대상 후보 7인 확정",
+     "url": "https://www.mk.co.kr/news/broadcasting-service/12237447",
      "source": "매일경제"
     },
     {
-     "title": "전인화 아들 유지상 “식당·상하차 알바까지”…부모 이름 숨기고 홀로선 이유",
-     "url": "https://www.donga.com/news/Culture/article/all/20261218/135223802/2",
-     "source": "동아일보"
+     "title": "유재석 없는데 박서진 있다..영예의 'KBS 연예대상' 후보 7인",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/18/MZQTINLBGBSDSZJVGU2DANTEMY/",
+     "source": "Chosunbiz"
     },
     {
-     "title": "전인화, 유동근 반찬 투정 고쳤다 \"3일 동안 요리 파업\"",
-     "url": "https://www.newsis.com/view/NISX20261218_0003914581",
-     "source": "뉴시스"
+     "title": "KBS 연예대상 40주년, 대상 트로피 향방은… 김영희, 첫 대상 도전",
+     "url": "https://www.hankookilbo.com/news/article/A2026121810120005411",
+     "source": "한국일보"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 2,
+   "keyword": "버스",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "성주군, 대중교통 요금인하와 전기저상버스 도입으로 이용객 급증",
+     "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/18/2026121850172.html",
+     "source": "뉴데일리 대구경북"
+    },
+    {
+     "title": "성주 농어촌버스 하루 이용객 32% 증가…내년 실시간 위치정보 제공",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=04086886645679832&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "성주군, 전기저상버스 도입 확대…내년 실시간 버스정보 제공",
+     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1436938",
+     "source": "데일리한국"
     }
    ],
    "safe": true
   },
   {
    "rank": 3,
-   "keyword": "트럼프",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "한미, ‘핵잠-마스가’ 구체화 주목… “트럼프 확실한 답변이 관건”",
-     "url": "https://www.donga.com/news/Politics/article/all/20261218/135228866/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "잠시 뒤 네 번째 한미 정상회담...안보·조선 협력 의제",
-     "url": "https://www.ytn.co.kr/_ln/0101_202612190501241301",
-     "source": "YTN"
-    },
-    {
-     "title": "이 대통령 “2028년 의장국으로 혁신·성장 선순환 주도”",
-     "url": "https://gonggam.korea.kr/newsContentView.es?mid=a12501000000&section_id=NCCD_POLICY_TOTAL&news_id=7750f3d7-31fe-4ea5-bc62-758d673838a9&pWise=main&pWiseMain=I1",
-     "source": "K-공감"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 4,
-   "keyword": "황인범",
+   "keyword": "이현중",
    "traffic": "500+",
    "label": "약 500회 이상",
    "cat": "스포츠",
    "emo": "⚾",
-   "move": "up",
-   "delta": 2,
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "[스포츠 영상] 머리로 한번, 오른발로 한번‥황인범 '폭풍 2도움'",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001689_37004.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "황인범, 50일만에 선발출전 ‘풀타임 2도움’…포르투 8강행 견인",
-     "url": "https://www.donga.com/news/Sports/article/all/20261218/135223937/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "축구를 보는 시야가 다르다, 황인범 2도움 펄펄",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743013",
-     "source": "KBS 뉴스"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 5,
-   "keyword": "앤트로픽 주가",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
-   "move": "up",
-   "delta": 2,
-   "news": [
-    {
-     "title": "앤트로픽 주가 사상 최고치…나스닥100 편입 앞두고 시총 1조9천억 달러",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=853075",
+     "title": "‘3점슛 45.6%’ 이현중, NBA 윈터 쇼케이스 출격…하승진 이후 22년 만의 도전",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=853119",
      "source": "제민일보"
     },
     {
-     "title": "Anthropic 주가, 오늘 왜 급등했나?",
-     "url": "https://kr.investing.com/news/stock-market-news/article-93CH-2214776",
-     "source": "Investing.com 한국어"
+     "title": "이현중의 진심 \"병역 혜택 없어도 금메달 따고 싶었다\"... 오직 대한민국 위해 뛰었다, 마줄스 감독을 위해서도",
+     "url": "https://www.mt.co.kr/sports/2026/12/19/2026121908353738443",
+     "source": "머니투데이"
     },
     {
-     "title": "앤트로픽, 상장 한달만에 나스닥100 입성…JP모건 \"25조원 매수 수요\"",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04523126645679832",
-     "source": "마켓인"
+     "title": "\"이현중, NBA 뛸 능력 충분하다\"…마줄스 감독의 '강렬한 전망'",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898693",
+     "source": "SBS 뉴스"
     }
    ],
    "safe": true
   },
   {
-   "rank": 6,
-   "keyword": "프로시노네 대 라치오",
+   "rank": 4,
+   "keyword": "박기량",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "기타",
@@ -153,131 +97,161 @@
    "delta": 0,
    "news": [
     {
-     "title": "Serie A leaders Lazio hit six past Frosinone",
-     "url": "https://www.bbc.com/sport/football/live/ckx28z35nzg3t",
-     "source": "BBC"
+     "title": "박기량 치어리더, 팬심까지 '체포하겠어'[O! SPORTS 숏폼]",
+     "url": "https://www.mt.co.kr/sports/2026/12/17/202612171620779331O",
+     "source": "머니투데이"
     },
     {
-     "title": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
-     "url": "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen",
-     "source": "The Guardian"
+     "title": "치어리더 서현숙,’아름다운 금발’ [O! SPORTS 숏폼]",
+     "url": "https://biz.chosun.com/sports/sports_general/2026/12/17/MUZDCOJQGQZDSMTBGAYTQNJYHA/",
+     "source": "Chosunbiz"
     },
     {
-     "title": "'That's pub talk' - Gennaro Gattuso dismisses Serie A title talk after Lazio's 6-2 thrashing of Frosinone and warns against complacency",
-     "url": "https://www.goal.com/en-us/news/gennaro-gattuso-lazio-serie-a-title-race-frosinone/blt13441dabc7a90b59",
-     "source": "Goal.com"
+     "title": "`빨래판 복근` 박기량 치어리더, 자기관리 끝판왕 [치얼UP영상]",
+     "url": "https://mydaily.co.kr/page/view/2026121611303792453",
+     "source": "마이데일리"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 5,
+   "keyword": "함양울산고속도로",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "道公, 10년 만에 기술형입찰 합숙심의 ‘촉각’",
+     "url": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202612111039248350915",
+     "source": "대한경제"
+    },
+    {
+     "title": "KCC건설, 함양울산道 지선 2공구 수주 유력… 코오롱글로벌 제쳐",
+     "url": "https://news.mtn.co.kr/article/2026121813290246009",
+     "source": "MTN 머니투데이방송"
+    },
+    {
+     "title": "함양울산道 지선 2공구 설계심의 돌입… 평가위원 18명 공개",
+     "url": "https://news.mtn.co.kr/article/2026121511194557244",
+     "source": "MTN 머니투데이방송"
     }
    ],
    "safe": true
   },
   {
-   "rank": 7,
-   "keyword": "김포시",
+   "rank": 6,
+   "keyword": "대구광역시",
    "traffic": "200+",
    "label": "약 200회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
-   "move": "down",
-   "delta": -4,
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [],
+   "safe": true
+  },
+  {
+   "rank": 7,
+   "keyword": "한국배구연맹",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "스포츠",
+   "emo": "⚾",
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "6억대 김포 아파트가 41억원에 낙찰… ‘0’ 하나 실수한 대가는",
-     "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/18/JCEHIEDBPFARDKFVPVFDST3RBQ/",
-     "source": "Chosunbiz"
+     "title": "배구연맹, KOVO 12세 이하 엘리트 유소년 선수 공개 모집",
+     "url": "https://www.yna.co.kr/view/AKR20261216094000007",
+     "source": "연합뉴스"
     },
     {
-     "title": "4억 쓰려다 41억?…김포 아파트 경매서 ‘0’ 하나에 3천만원 날릴 위기",
-     "url": "https://www.kyeonggi.com/article/20261218580339",
-     "source": "경기일보"
+     "title": "[프로배구] KOVO, 초등 배구 꿈나무 찾는다…내년 1월 4일까지 남녀 신입 선수 선발 접수",
+     "url": "https://www.newspim.com/news/view/20261216000748",
+     "source": "뉴스핌"
     },
     {
-     "title": "[자막뉴스] '0' 하나 더 써서 6억짜릴 41억에 낙찰…\"수천만 원 보증금 날릴 판\" 황당 사연",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899242",
-     "source": "SBS 뉴스"
+     "title": "KOVO, U-12 엘리트 배구유망주 공모",
+     "url": "https://www.sedaily.com/article/20127363",
+     "source": "서울경제"
     }
    ],
    "safe": true
   },
   {
    "rank": 8,
-   "keyword": "한파",
+   "keyword": "전북특별자치도교육청",
    "traffic": "100+",
    "label": "약 100회 이상",
-   "cat": "날씨·생활",
-   "emo": "🌤",
+   "cat": "사회·정치",
+   "emo": "📰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "[오늘 날씨] 주말 아침 전국 영하권…밤부터 제주 눈·비",
-     "url": "https://www.mt.co.kr/society/2026/12/19/2026121817350399651",
-     "source": "머니투데이"
+     "title": "[인사] 대구시교육청",
+     "url": "https://www.seoul.co.kr/news/society/2026/12/18/20261218500168",
+     "source": "서울신문"
     },
     {
-     "title": "내일 서울 체감 -7도 강추위…일요일 곳곳 눈비",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261218152251II0",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "산림청 \"눈 많이 온 강원 산간, 산림 피해 없어\"…헬기로 예찰",
-     "url": "https://www.yna.co.kr/view/AKR20261218137900063",
+     "title": "강원교육청, 지방공무원 686명 인사…춘천교육문화관장 김성호",
+     "url": "https://www.yna.co.kr/view/AKR20261217134000062",
      "source": "연합뉴스"
+    },
+    {
+     "title": "전북교육청 행정국장에 김형대 부이사관…지방공무원 인사 단행",
+     "url": "https://www.news1.kr/local/jeonbuk/6392046",
+     "source": "뉴스1"
     }
    ],
    "safe": true
   },
   {
    "rank": 9,
-   "keyword": "마우리시오 포체티노",
+   "keyword": "kt",
    "traffic": "100+",
    "label": "약 100회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
+   "cat": "기타",
+   "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "\"강등권? 맨유는 맨유! 우리 구단 진짜 매력적\" 포체티노의 '근자감'...\"맨유의 가치는 돈으로 못 매겨\"",
-     "url": "https://www.mt.co.kr/sports/2026/12/19/202612182318777188O",
-     "source": "머니투데이"
-    },
-    {
-     "title": "\"제발 우리 강등당하자\" 맨유 현지팬들 입에서 나온 충격 발언...'19위 추락' 맨유, 52년 만에 강등 위기→구단주 퇴진이 먼저다",
-     "url": "https://www.chosun.com/sports/world-football/2026/12/18/HBTGCZRWMIYTONRZMI2TEODDGI/",
-     "source": "조선일보"
-    },
-    {
-     "title": "‘충격 발언!’→“맨유, 브루노 페르난데스 방출해라” 선배 애슐리 영의 주장 “브루노 팔고 모건 깁스화이트 영입...",
-     "url": "https://sports.khan.co.kr/article/202612180909003",
-     "source": "스포츠경향"
+     "title": "베테랑 내야수 김상수, KT 잔류 확정... 최대 18억원",
+     "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199267",
+     "source": "금강일보"
     }
    ],
-   "safe": false
+   "safe": true
   },
   {
    "rank": 10,
-   "keyword": "라치오",
+   "keyword": "한미약품",
    "traffic": "100+",
    "label": "약 100회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
+   "cat": "기타",
+   "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "라치오, 프로시노네 원정 6대2 승리…로벨라 후반 10분 사이 두 골",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=853086",
-     "source": "제민일보"
+     "title": "한미약품, 경영권 분쟁 속 본업으로 정면돌파…‘정통 R&D’ 최인영 대표 체제 출범",
+     "url": "https://www.donga.com/news/Economy/article/all/20261218/135226161/1",
+     "source": "동아일보"
     },
     {
-     "title": "프로시노네 vs 라치오 경기 예측: 원정팀이 우위를 유지할 수 있을까요?",
-     "url": "https://www.vietnam.vn/ko/nhan-dinh-frosinone-vs-lazio-doi-khach-tiep-tuc-duy-tri-uu-the",
-     "source": "Vietnam.vn"
+     "title": "\"신약은 회사의 미래\"…R&D 전문가들 경영전면에",
+     "url": "https://www.newsis.com/view/NISX20261217_0003913891",
+     "source": "뉴시스"
     },
     {
-     "title": "라치오, 프로시노네에 6-2 대승…리그 선두 질주",
-     "url": "https://news.jkn.co.kr/post/1177333",
-     "source": "재경일보"
+     "title": "한미약품 황상연 전 대표, 자진 사임 대신 이사회에 해임 요청",
+     "url": "https://www.sedaily.com/article/20128225",
+     "source": "서울경제"
     }
    ],
    "safe": true
