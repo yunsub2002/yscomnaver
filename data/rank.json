@@ -1,218 +1,234 @@
 {
- "updated": "2026-12-19T10:26:00+09:00",
- "prev_updated": "2026-12-19T10:10:00+09:00",
+ "updated": "2026-12-19T16:44:00+09:00",
+ "prev_updated": "2026-12-19T10:26:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "2025 kbs 연예대상",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "same",
+   "keyword": "정년",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "김숙·김종민·신동엽·전현무 맞붙는다…‘KBS 연예대상’ 대상 후보 7인 확정",
-     "url": "https://www.mk.co.kr/news/broadcasting-service/12237447",
-     "source": "매일경제"
+     "title": "정년, 그때는 맞고 지금은 틀리다 [논설위원의 뉴스 요리]",
+     "url": "https://www.busan.com/view/busan/view.php?code=2026121610341002607",
+     "source": "부산일보"
     },
     {
-     "title": "유재석 없는데 박서진 있다..영예의 'KBS 연예대상' 후보 7인",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/18/MZQTINLBGBSDSZJVGU2DANTEMY/",
-     "source": "Chosunbiz"
+     "title": "더 일하고 싶은 부모·취업 걱정되는 자녀…정년 연장의 딜레마",
+     "url": "https://www.mt.co.kr/society/2026/12/19/2026121709100044570",
+     "source": "머니투데이"
     },
     {
-     "title": "KBS 연예대상 40주년, 대상 트로피 향방은… 김영희, 첫 대상 도전",
-     "url": "https://www.hankookilbo.com/news/article/A2026121810120005411",
-     "source": "한국일보"
+     "title": "김영훈 노동 장관 “정년연장 안 하면 결국 미래세대 부담”",
+     "url": "https://www.segye.com/newsView/20261217506053",
+     "source": "세계일보"
     }
    ],
    "safe": false
   },
   {
    "rank": 2,
-   "keyword": "조갑제",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
+   "keyword": "두산 베어스",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "스포츠",
+   "emo": "⚾",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "대법원장 탄핵 규탄 대학생 공동 행동 확산",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743180",
+     "title": "프로야구 두산, 프랜차이즈 정수빈과 재계약…4년 최대 44억원",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8742703",
      "source": "KBS 뉴스"
     },
     {
-     "title": "연세대도 ‘대법원장 탄핵규탄’ 학생총회…대학가로 번진다",
-     "url": "https://www.munhwa.com/article/11639868",
-     "source": "문화일보"
+     "title": "한화 제안 거절! 또 의리 지켰더니 56억+44억 대박 터졌다…'22년' 종신 베어스맨의 진심 \"남은 인생 갈아넣어 우승하겠다\"",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/19/HA2TMYRVMIYDOMRVHEYTGYRXMY/",
+     "source": "조선일보"
     },
     {
-     "title": "핫팩 쥐고 광장 지킨 고대 학생들… 찬반 의견에 똑같이 박수 보냈다",
-     "url": "https://www.chosun.com/national/national_general/2026/12/19/CMAYPSDLTZGAVMRDLCD3PEWNQQ/",
-     "source": "조선일보"
+     "title": "FA 4년 계약 정수빈, ‘불혹’까지 두산에서 뛴다",
+     "url": "https://www.donga.com/news/Sports/article/all/20261218/135225623/1",
+     "source": "동아일보"
     }
    ],
-   "safe": false
+   "safe": true
   },
   {
    "rank": 3,
-   "keyword": "함양울산고속도로",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "up",
-   "delta": 2,
+   "keyword": "오은영",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "날씨·생활",
+   "emo": "🌤",
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "道公, 10년 만에 기술형입찰 합숙심의 ‘촉각’",
-     "url": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202612111039248350915",
-     "source": "대한경제"
+     "title": "오은영, 19㎏ 감량 성공…운동 싫어하는 그가 바꾼 식습관은?[셀럽웰빙]",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/19/2026121911141689578",
+     "source": "머니투데이"
     },
     {
-     "title": "KCC건설, 함양울산道 지선 2공구 수주 유력… 코오롱글로벌 제쳐",
-     "url": "https://news.mtn.co.kr/article/2026121813290246009",
-     "source": "MTN 머니투데이방송"
+     "title": "오은영 맞아? 19kg 빼고 확 달라졌다…\"부한 옷 입었는데도 확 날씬\"",
+     "url": "https://www.sportschosun.com/entertainment/2026-12-18/202612180100109430008404",
+     "source": "스포츠조선"
     },
     {
-     "title": "함양울산道 지선 2공구 설계심의 돌입… 평가위원 18명 공개",
-     "url": "https://news.mtn.co.kr/article/2026121511194557244",
-     "source": "MTN 머니투데이방송"
+     "title": "'19kg 감량' 오은영, 눈부신 비주얼",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612190047",
+     "source": "bnt뉴스"
     }
    ],
    "safe": true
   },
   {
    "rank": 4,
-   "keyword": "버스",
-   "traffic": "500+",
-   "label": "약 500회 이상",
+   "keyword": "방어진",
+   "traffic": "200+",
+   "label": "약 200회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "down",
-   "delta": -2,
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "성주군, 대중교통 요금인하와 전기저상버스 도입으로 이용객 급증",
-     "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/18/2026121850172.html",
-     "source": "뉴데일리 대구경북"
+     "title": "울산 방어진 앞바다서 북한 추정 목선 발견",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8742872",
+     "source": "KBS 뉴스"
     },
     {
-     "title": "성주 농어촌버스 하루 이용객 32% 증가…내년 실시간 위치정보 제공",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=04086886645679832&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "울산 앞바다서 북한 선박 추정 목선 발견…대공용의점 낮아",
+     "url": "https://www.news1.kr/local/ulsan/6391191",
+     "source": "뉴스1"
     },
     {
-     "title": "성주군, 전기저상버스 도입 확대…내년 실시간 버스정보 제공",
-     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1436938",
-     "source": "데일리한국"
+     "title": "울산 앞바다서 북한 배 추정 목선 발견…“대공 용의점 없어”",
+     "url": "https://www.donga.com/news/Society/article/all/20261218/135224014/1",
+     "source": "동아일보"
     }
    ],
    "safe": true
   },
   {
    "rank": 5,
-   "keyword": "전북특별자치도교육청",
+   "keyword": "서든어택",
    "traffic": "200+",
    "label": "약 200회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "up",
-   "delta": 3,
+   "cat": "스포츠",
+   "emo": "⚾",
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "[인사] 대구시교육청",
-     "url": "https://www.seoul.co.kr/news/society/2026/12/18/20261218500168",
-     "source": "서울신문"
+     "title": "상금 4000만 원 걸린 마지막 승부…‘서든어택’ 최강팀 가린다[오늘의 게임 업데이트]",
+     "url": "https://www.sedaily.com/article/20128635",
+     "source": "서울경제"
     },
     {
-     "title": "강원교육청, 지방공무원 686명 인사…춘천교육문화관장 김성호",
-     "url": "https://www.yna.co.kr/view/AKR20261217134000062",
-     "source": "연합뉴스"
+     "title": "넥슨, '서든어택' 챔피언십 시즌2 결승·쇼케이스 19일 개최",
+     "url": "https://zdnet.co.kr/view/?no=20261218171641",
+     "source": "지디넷코리아"
     },
     {
-     "title": "전북교육청 행정국장에 김형대 부이사관…지방공무원 인사 단행",
-     "url": "https://www.news1.kr/local/jeonbuk/6392046",
-     "source": "뉴스1"
+     "title": "넥슨, '2026 서든어택 챔피언십 시즌2' 결승전 19일 개최",
+     "url": "https://www.newspim.com/news/view/20261218000769",
+     "source": "뉴스핌"
     }
    ],
    "safe": true
   },
   {
    "rank": 6,
-   "keyword": "박기량",
+   "keyword": "헌법재판소",
    "traffic": "200+",
    "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "down",
-   "delta": -2,
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "박기량 치어리더, 팬심까지 '체포하겠어'[O! SPORTS 숏폼]",
-     "url": "https://www.mt.co.kr/sports/2026/12/17/202612171620779331O",
-     "source": "머니투데이"
+     "title": "김상환 헌재소장, ‘무분별한 탄핵소추 방지책’ 묻는 고교생에 “답변할 수 없는 상황”",
+     "url": "https://www.khan.co.kr/article/202612191410001",
+     "source": "경향신문"
     },
     {
-     "title": "치어리더 서현숙,’아름다운 금발’ [O! SPORTS 숏폼]",
-     "url": "https://biz.chosun.com/sports/sports_general/2026/12/17/MUZDCOJQGQZDSMTBGAYTQNJYHA/",
-     "source": "Chosunbiz"
+     "title": "김상환 헌재소장 “헌법은 민주공화국 받치는 주춧돌”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743252",
+     "source": "KBS 뉴스"
     },
     {
-     "title": "`빨래판 복근` 박기량 치어리더, 자기관리 끝판왕 [치얼UP영상]",
-     "url": "https://mydaily.co.kr/page/view/2026121611303792453",
-     "source": "마이데일리"
+     "title": "토크콘서트 인사말 하는 정근식 서울시교육감",
+     "url": "https://www.newsis.com/view/NISI20261219_0021573729",
+     "source": "뉴시스"
     }
    ],
    "safe": false
   },
   {
    "rank": 7,
-   "keyword": "대구광역시",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "down",
-   "delta": -1,
-   "news": [],
-   "safe": true
-  },
-  {
-   "rank": 8,
-   "keyword": "설인아",
+   "keyword": "테니스 선수",
    "traffic": "100+",
    "label": "약 100회 이상",
-   "cat": "연예·방송",
-   "emo": "🎬",
+   "cat": "스포츠",
+   "emo": "⚾",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "‘심박수 195’에도 전력 질주…‘무쇠소녀단3’ 한지현, 국대도 인정한 ‘新 에이스’",
-     "url": "https://www.viva100.com/article/20261218500315",
-     "source": "브릿지경제"
+     "title": "'승부조작' 테니스 선수에 18년 자격 정지…2043년까지 대회 관람도 불",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02033606645680160&mediaCodeNo=257",
+     "source": "이데일리"
     },
     {
-     "title": "'무쇠소녀단3' 설인아→연우, 독한 훈련에 첫 쇼트트랙 계주 완주…시청률 자체 최저 2.3% [종합]",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/18/2026121808417243411",
+     "title": "테니스 승부 조작으로 중징계",
+     "url": "https://ko.laodong.vn/tennis/an-phat-nang-vi-dan-xep-ti-so-trong-quan-vot-1819469.ldo",
+     "source": "Laodong.vn"
+    },
+    {
+     "title": "\"멋있으면서도 귀엽다\" 日 열도 사로잡은 31세 미녀 테니스 선수…청순미 발산하더니 이번엔 탄탄한 건강미→매니지먼트 계약까지 체결 \"새로운 길을 개척하고 있는 셈\" 호평",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025785",
+     "source": "SPOTV NEWS"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 8,
+   "keyword": "홍창기 응원가",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "‘홍창기 응원가’도 KIA로 가져간다고, LG 팬들이 찬성할까...원작자 답하다 “팬들 생각이 중요하다”",
+     "url": "https://www.mt.co.kr/sports/2026/12/19/202612182030771703O",
      "source": "머니투데이"
     },
     {
-     "title": "설인아, 코너링 난관에 눈물…곽윤기에 \"방법 알려줘!\"",
-     "url": "https://www.news1.kr/entertain/broadcast-tv/6390814",
-     "source": "뉴스1"
+     "title": "'역대급 명곡' 홍창기 응원가는 어떻게 되나? 원곡자 \"팬분들 생각이 중요\"",
+     "url": "https://www.sportschosun.com/baseball/2026-12-18/202612180100106990008204",
+     "source": "스포츠조선"
+    },
+    {
+     "title": "홍경민 “타이거즈 간 홍창기 응원가 사용? 내가 만들었지만” 입장 표명(철파엠)",
+     "url": "https://m.newsen.com/news_view.php?uid=202612171100222110",
+     "source": "뉴스엔"
     }
    ],
    "safe": true
   },
   {
    "rank": 9,
-   "keyword": "새마을금고",
+   "keyword": "양산 도시철도",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "기타",
@@ -221,19 +237,19 @@
    "delta": 0,
    "news": [
     {
-     "title": "새마을금고 합병 3년⋯부실 털어냈지만 정상화는 ‘숙제’",
-     "url": "https://www.etoday.co.kr/news/view/2661789",
-     "source": "이투데이"
+     "title": "양산시, 도시철도 개통 맞춰 사송신도시 시내버스 노선 개편",
+     "url": "https://www.yna.co.kr/view/AKR20261218100700052",
+     "source": "연합뉴스"
     },
     {
-     "title": "'경영개선 조치' 새마을금고 103곳, '연체 부실'로 위기 격화",
-     "url": "https://www.newstomato.com/ReadNews.aspx?no=1324721",
-     "source": "뉴스토마토"
+     "title": "양산선 개통 맞춰 사송 버스 5개 노선 개편…순환버스 운행 중단",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261218.99099006192",
+     "source": "국제신문"
     },
     {
-     "title": "[뉴스락 단독] 새마을금고, 연체채권 공시마저 '성역'",
-     "url": "http://www.newslock.co.kr/news/articleView.html?idxno=142859",
-     "source": "뉴스락"
+     "title": "25분만에 부산 노포-양산 북정 이동 '양산선 개통'",
+     "url": "http://m.ysnewspark.com/news/articleView.html?idxno=17373",
+     "source": "양산뉴스파크"
     }
    ],
    "safe": true
