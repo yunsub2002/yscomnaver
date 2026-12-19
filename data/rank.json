@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T10:10:00+09:00",
- "prev_updated": "2026-12-19T06:50:00+09:00",
+ "updated": "2026-12-19T10:26:00+09:00",
+ "prev_updated": "2026-12-19T10:10:00+09:00",
  "items": [
   {
    "rank": 1,
@@ -9,7 +9,7 @@
    "label": "약 1,000회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -32,97 +32,41 @@
   },
   {
    "rank": 2,
-   "keyword": "버스",
+   "keyword": "조갑제",
    "traffic": "500+",
    "label": "약 500회 이상",
-   "cat": "기타",
-   "emo": "🔎",
+   "cat": "사회·정치",
+   "emo": "📰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "성주군, 대중교통 요금인하와 전기저상버스 도입으로 이용객 급증",
-     "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/18/2026121850172.html",
-     "source": "뉴데일리 대구경북"
+     "title": "대법원장 탄핵 규탄 대학생 공동 행동 확산",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743180",
+     "source": "KBS 뉴스"
     },
     {
-     "title": "성주 농어촌버스 하루 이용객 32% 증가…내년 실시간 위치정보 제공",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=04086886645679832&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "연세대도 ‘대법원장 탄핵규탄’ 학생총회…대학가로 번진다",
+     "url": "https://www.munhwa.com/article/11639868",
+     "source": "문화일보"
     },
     {
-     "title": "성주군, 전기저상버스 도입 확대…내년 실시간 버스정보 제공",
-     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1436938",
-     "source": "데일리한국"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 3,
-   "keyword": "이현중",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "‘3점슛 45.6%’ 이현중, NBA 윈터 쇼케이스 출격…하승진 이후 22년 만의 도전",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=853119",
-     "source": "제민일보"
-    },
-    {
-     "title": "이현중의 진심 \"병역 혜택 없어도 금메달 따고 싶었다\"... 오직 대한민국 위해 뛰었다, 마줄스 감독을 위해서도",
-     "url": "https://www.mt.co.kr/sports/2026/12/19/2026121908353738443",
-     "source": "머니투데이"
-    },
-    {
-     "title": "\"이현중, NBA 뛸 능력 충분하다\"…마줄스 감독의 '강렬한 전망'",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898693",
-     "source": "SBS 뉴스"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 4,
-   "keyword": "박기량",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "박기량 치어리더, 팬심까지 '체포하겠어'[O! SPORTS 숏폼]",
-     "url": "https://www.mt.co.kr/sports/2026/12/17/202612171620779331O",
-     "source": "머니투데이"
-    },
-    {
-     "title": "치어리더 서현숙,’아름다운 금발’ [O! SPORTS 숏폼]",
-     "url": "https://biz.chosun.com/sports/sports_general/2026/12/17/MUZDCOJQGQZDSMTBGAYTQNJYHA/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "`빨래판 복근` 박기량 치어리더, 자기관리 끝판왕 [치얼UP영상]",
-     "url": "https://mydaily.co.kr/page/view/2026121611303792453",
-     "source": "마이데일리"
+     "title": "핫팩 쥐고 광장 지킨 고대 학생들… 찬반 의견에 똑같이 박수 보냈다",
+     "url": "https://www.chosun.com/national/national_general/2026/12/19/CMAYPSDLTZGAVMRDLCD3PEWNQQ/",
+     "source": "조선일보"
     }
    ],
    "safe": false
   },
   {
-   "rank": 5,
+   "rank": 3,
    "keyword": "함양울산고속도로",
-   "traffic": "200+",
-   "label": "약 200회 이상",
+   "traffic": "500+",
+   "label": "약 500회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
-   "delta": 0,
+   "move": "up",
+   "delta": 2,
    "news": [
     {
      "title": "道公, 10년 만에 기술형입찰 합숙심의 ‘촉각’",
@@ -143,54 +87,42 @@
    "safe": true
   },
   {
-   "rank": 6,
-   "keyword": "대구광역시",
-   "traffic": "200+",
-   "label": "약 200회 이상",
+   "rank": 4,
+   "keyword": "버스",
+   "traffic": "500+",
+   "label": "약 500회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [],
-   "safe": true
-  },
-  {
-   "rank": 7,
-   "keyword": "한국배구연맹",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
-   "move": "new",
-   "delta": 0,
+   "move": "down",
+   "delta": -2,
    "news": [
     {
-     "title": "배구연맹, KOVO 12세 이하 엘리트 유소년 선수 공개 모집",
-     "url": "https://www.yna.co.kr/view/AKR20261216094000007",
-     "source": "연합뉴스"
+     "title": "성주군, 대중교통 요금인하와 전기저상버스 도입으로 이용객 급증",
+     "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/18/2026121850172.html",
+     "source": "뉴데일리 대구경북"
     },
     {
-     "title": "[프로배구] KOVO, 초등 배구 꿈나무 찾는다…내년 1월 4일까지 남녀 신입 선수 선발 접수",
-     "url": "https://www.newspim.com/news/view/20261216000748",
-     "source": "뉴스핌"
+     "title": "성주 농어촌버스 하루 이용객 32% 증가…내년 실시간 위치정보 제공",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=04086886645679832&mediaCodeNo=257",
+     "source": "이데일리"
     },
     {
-     "title": "KOVO, U-12 엘리트 배구유망주 공모",
-     "url": "https://www.sedaily.com/article/20127363",
-     "source": "서울경제"
+     "title": "성주군, 전기저상버스 도입 확대…내년 실시간 버스정보 제공",
+     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1436938",
+     "source": "데일리한국"
     }
    ],
    "safe": true
   },
   {
-   "rank": 8,
+   "rank": 5,
    "keyword": "전북특별자치도교육청",
-   "traffic": "100+",
-   "label": "약 100회 이상",
+   "traffic": "200+",
+   "label": "약 200회 이상",
    "cat": "사회·정치",
    "emo": "📰",
-   "move": "new",
-   "delta": 0,
+   "move": "up",
+   "delta": 3,
    "news": [
     {
      "title": "[인사] 대구시교육청",
@@ -211,26 +143,76 @@
    "safe": true
   },
   {
-   "rank": 9,
-   "keyword": "kt",
-   "traffic": "100+",
-   "label": "약 100회 이상",
+   "rank": 6,
+   "keyword": "박기량",
+   "traffic": "200+",
+   "label": "약 200회 이상",
    "cat": "기타",
    "emo": "🔎",
+   "move": "down",
+   "delta": -2,
+   "news": [
+    {
+     "title": "박기량 치어리더, 팬심까지 '체포하겠어'[O! SPORTS 숏폼]",
+     "url": "https://www.mt.co.kr/sports/2026/12/17/202612171620779331O",
+     "source": "머니투데이"
+    },
+    {
+     "title": "치어리더 서현숙,’아름다운 금발’ [O! SPORTS 숏폼]",
+     "url": "https://biz.chosun.com/sports/sports_general/2026/12/17/MUZDCOJQGQZDSMTBGAYTQNJYHA/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "`빨래판 복근` 박기량 치어리더, 자기관리 끝판왕 [치얼UP영상]",
+     "url": "https://mydaily.co.kr/page/view/2026121611303792453",
+     "source": "마이데일리"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 7,
+   "keyword": "대구광역시",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "down",
+   "delta": -1,
+   "news": [],
+   "safe": true
+  },
+  {
+   "rank": 8,
+   "keyword": "설인아",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "연예·방송",
+   "emo": "🎬",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "베테랑 내야수 김상수, KT 잔류 확정... 최대 18억원",
-     "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199267",
-     "source": "금강일보"
+     "title": "‘심박수 195’에도 전력 질주…‘무쇠소녀단3’ 한지현, 국대도 인정한 ‘新 에이스’",
+     "url": "https://www.viva100.com/article/20261218500315",
+     "source": "브릿지경제"
+    },
+    {
+     "title": "'무쇠소녀단3' 설인아→연우, 독한 훈련에 첫 쇼트트랙 계주 완주…시청률 자체 최저 2.3% [종합]",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/18/2026121808417243411",
+     "source": "머니투데이"
+    },
+    {
+     "title": "설인아, 코너링 난관에 눈물…곽윤기에 \"방법 알려줘!\"",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6390814",
+     "source": "뉴스1"
     }
    ],
    "safe": true
   },
   {
-   "rank": 10,
-   "keyword": "한미약품",
+   "rank": 9,
+   "keyword": "새마을금고",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "기타",
@@ -239,19 +221,19 @@
    "delta": 0,
    "news": [
     {
-     "title": "한미약품, 경영권 분쟁 속 본업으로 정면돌파…‘정통 R&D’ 최인영 대표 체제 출범",
-     "url": "https://www.donga.com/news/Economy/article/all/20261218/135226161/1",
-     "source": "동아일보"
+     "title": "새마을금고 합병 3년⋯부실 털어냈지만 정상화는 ‘숙제’",
+     "url": "https://www.etoday.co.kr/news/view/2661789",
+     "source": "이투데이"
     },
     {
-     "title": "\"신약은 회사의 미래\"…R&D 전문가들 경영전면에",
-     "url": "https://www.newsis.com/view/NISX20261217_0003913891",
-     "source": "뉴시스"
+     "title": "'경영개선 조치' 새마을금고 103곳, '연체 부실'로 위기 격화",
+     "url": "https://www.newstomato.com/ReadNews.aspx?no=1324721",
+     "source": "뉴스토마토"
     },
     {
-     "title": "한미약품 황상연 전 대표, 자진 사임 대신 이사회에 해임 요청",
-     "url": "https://www.sedaily.com/article/20128225",
-     "source": "서울경제"
+     "title": "[뉴스락 단독] 새마을금고, 연체채권 공시마저 '성역'",
+     "url": "http://www.newslock.co.kr/news/articleView.html?idxno=142859",
+     "source": "뉴스락"
     }
    ],
    "safe": true
