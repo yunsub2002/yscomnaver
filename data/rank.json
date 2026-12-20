@@ -1,38 +1,28 @@
 {
- "updated": "2026-12-20T15:04:00+09:00",
- "prev_updated": "2026-12-20T10:10:00+09:00",
+ "updated": "2026-12-20T20:58:00+09:00",
+ "prev_updated": "2026-12-20T15:04:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "주식",
-   "traffic": "10000+",
-   "label": "약 1만 회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
+   "keyword": "치지직",
+   "traffic": "5000+",
+   "label": "약 5,000회 이상",
+   "cat": "연예·방송",
+   "emo": "🎬",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "“250만원 따고 500만원 잃었는데 세금 내라고요?”…서학개미, 稅 덜 내는법",
-     "url": "https://www.mk.co.kr/news/stock/12238539",
-     "source": "매일경제"
-    },
-    {
-     "title": "\"12월 지나면 늦어요\"…이렇게 해야 앉아서 돈 번다 [고정삼의 절세GPT]",
-     "url": "https://www.hankyung.com/article/2026121892196",
-     "source": "한국경제"
-    },
-    {
-     "title": "둘다 주식으로 천만원 벌었는데…넌 세금 0원, 난 165만원! 왜 이런거야? [‘주린이’ 1억 벌기 프로젝트]",
-     "url": "https://mbiz.heraldcorp.com/article/10971658",
-     "source": "헤럴드경제"
+     "title": "북항 돔 경기장, 쇼핑몰과 콘서트장까지 품을까",
+     "url": "https://www.sisamagazine.co.kr/hot/8d51d0ff-4669-4297-a0be-da0743c8e5c9",
+     "source": "시사매거진"
     }
    ],
    "safe": true
   },
   {
    "rank": 2,
-   "keyword": "북한이탈주민",
+   "keyword": "국민연금공단",
    "traffic": "2000+",
    "label": "약 2,000회 이상",
    "cat": "사회·정치",
@@ -41,38 +31,26 @@
    "delta": 0,
    "news": [
     {
-     "title": "전용기 의원 '2026 국정감사 우수의원' 선정",
-     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339787",
-     "source": "인천일보"
+     "title": "\"서울 떠나면 경쟁력 하락?\"…김성주 이사장, 금융권 지방이전 반대론 직격",
+     "url": "https://busan.fnnews.com/news/202612201927340161",
+     "source": "부산파이낸셜뉴스"
     },
     {
-     "title": "김주영 국회의원, 6년 연속 국정감사 우수 의원 선정",
-     "url": "https://www.kyeonggi.com/article/20261220580090",
-     "source": "경기일보"
+     "title": "김성주 이사장 \"공공기관, 서울 떠나면 경쟁력 하락 논리는 과장·억지 가까워\"",
+     "url": "https://www.pressian.com/pages/articles/2026122017423451400",
+     "source": "프레시안"
     },
     {
-     "title": "정진욱, 민주당 국감 우수의원 3년 연속 선정",
-     "url": "https://view.asiae.co.kr/article/2026122010413653713",
+     "title": "김성주 국민연금 이사장 \"금융기관 서울에 있어야 한다는 건 과장\"",
+     "url": "https://view.asiae.co.kr/article/2026122016382149118",
      "source": "아시아경제"
     }
    ],
-   "safe": false
-  },
-  {
-   "rank": 3,
-   "keyword": "안양 정관장 대 대구 한국가스공사",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "new",
-   "delta": 0,
-   "news": [],
    "safe": true
   },
   {
-   "rank": 4,
-   "keyword": "심은경",
+   "rank": 3,
+   "keyword": "트레킹",
    "traffic": "500+",
    "label": "약 500회 이상",
    "cat": "날씨·생활",
@@ -81,134 +59,174 @@
    "delta": 0,
    "news": [
     {
-     "title": "이광수, 핑계고 시상식의 숨은 주역…버블 이행시·풍향중 오디션까지 웃음 선사",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=853497",
-     "source": "제민일보"
+     "title": "\"유리 바닥 아래 파도가?\"… 2030 친구들 주말 코스로 '대박' 난 출렁다리",
+     "url": "https://www.tourtoctoc.com/news/articleView.html?idxno=13576",
+     "source": "여행톡톡"
     },
     {
-     "title": "윤경호, '핑계고' 대상에 눈물…대자보 같은 수상소감에 웃음바다",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/20/2026122013393613213",
-     "source": "머니투데이"
+     "title": "\"배 타야 볼 수 있던 풍경, 이제 걸어서 본다\"… 기암괴석 이어지는 겨울 트레킹 명소",
+     "url": "https://www.balpumnews.com/travel/samcheok-coastal-trail",
+     "source": "발품뉴스"
     },
     {
-     "title": "\"형 아니면 객사했다\" 유재석, 큰형 이성민의 진심→윤경호 대상보다 더 값진상 받았다 [Oh!쎈 이슈]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/20/GJQWMOBVMJRDAMZYMU4WEZRXGY/",
-     "source": "Chosunbiz"
+     "title": "\"발아래로 푸른 동해가 펼쳐져요\"… 56m 투명 바닥 구간 품은 출렁다리 시니어 국내여행지",
+     "url": "https://www.balpumnews.com/travel/samcheok-chogok-yonggul-chotdaebawi-trail",
+     "source": "발품뉴스"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 4,
+   "keyword": "프로골퍼",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "스포츠",
+   "emo": "⚾",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "KLPGA 챔피언이 모였다...선수들의 ‘제2의 전성기’ 만드는 '엘스피릿' 창단",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01544886645680488&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "김다나, 정희원, 양수진, 백규정, 김시원, 김송연 6명...엘스피릿 클럽 1+ 골프팀 창단",
+     "url": "http://www.golfbiz.co.kr/news/articleView.html?idxno=28968",
+     "source": "골프경제신문"
+    },
+    {
+     "title": "엘스피릿, KLPGA 챔프 6명으로 골프 선수단 출범",
+     "url": "https://biz.heraldcorp.com/article/10969515",
+     "source": "헤럴드경제"
     }
    ],
    "safe": true
   },
   {
    "rank": 5,
-   "keyword": "경기장",
+   "keyword": "조정석",
    "traffic": "200+",
    "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
+   "cat": "날씨·생활",
+   "emo": "🌤",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "공 맞으면 색깔 바뀌는 경기장 바닥…“선 넘었나” 다툼 끝낼까",
-     "url": "https://www.khan.co.kr/article/202612200900021",
-     "source": "경향신문"
+     "title": "조정석, '워킹맘' ♥거미 위해 특급 외조..일일 매니저에 이벤트까지 \"아내, 슈퍼히어로 같아\"",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/18/MM3TEOLCGA2GKYTEMJQWMYTFGE/",
+     "source": "Chosunbiz"
     },
     {
-     "title": "공 맞으면 색깔 바뀐다…스포츠 오심 없앨 신소재 나왔다",
-     "url": "https://view.asiae.co.kr/article/2026122013440827488",
-     "source": "아시아경제"
+     "title": "‘조정석♥’ 거미, ‘건강이상설’ 나올 수밖에..두 딸 육아·일 병행에 “몸이 점점 축나”",
+     "url": "https://www.koreadaily.com/article/20261218033410420",
+     "source": "미주중앙일보"
     },
     {
-     "title": "인천 동춘 인라인하키경기장 현대화 추진…전국·국제대회 유치 기반 마련",
-     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044716",
-     "source": "기호일보"
+     "title": "거미, 만삭 몸으로 ♥조정석 쫓아다녔다..역대급 내조 \"식구만 많아졌다\"",
+     "url": "https://www.sportschosun.com/entertainment/2026-12-19/202612190100109780008427",
+     "source": "스포츠조선"
     }
    ],
    "safe": true
   },
   {
    "rank": 6,
-   "keyword": "경기도교육감",
-   "traffic": "100+",
-   "label": "약 100회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "교육부 교권보호 전담과 신설…경기 교권보호단 현장 대응에도 힘 실리나",
-     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339781",
-     "source": "인천일보"
-    },
-    {
-     "title": "안민석 경기도교육감, 교권 침해 초기 대응 강조…교사 보호에 교육청 책임",
-     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=726178",
-     "source": "뉴스타운"
-    },
-    {
-     "title": "학생 자살 매년 느는데…자살 예방-학교폭력 부서 합친다는 교육부",
-     "url": "https://www.hani.co.kr/arti/society/schooling/1292680.html",
-     "source": "한겨레"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 7,
-   "keyword": "박정훈",
-   "traffic": "100+",
-   "label": "약 100회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "채상병 관련 '박정훈 전 수사단장 허위영장' 군검사들 무죄 확정",
-     "url": "https://m.joseilbo.com/news/view.htm?newsid=582164",
-     "source": "조세일보"
-    },
-    {
-     "title": "특검, 군검사들 무죄 확정에 작심 비판‥\"영장 진실성 어떻게 담보\"",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10001645_36918.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "[칼럼] 오비이락? '삼권분립'과 구속영장청구서가 공문서가 아니라는 대법원 판결",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787028",
-     "source": "국제뉴스"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 8,
-   "keyword": "도널드 j. 트럼프",
-   "traffic": "100+",
-   "label": "약 100회 이상",
+   "keyword": "대한민국 국회",
+   "traffic": "200+",
+   "label": "약 200회 이상",
    "cat": "경제·재테크",
    "emo": "💰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "1년 전보다 노골화한 트럼프의 철수 위협···미 전문가 “대미 투자·국방비 늘려도 압박 계속될 수도”",
-     "url": "https://www.khan.co.kr/article/202612201029001",
-     "source": "경향신문"
+     "title": "\"삼성 투자 입장료 냈더니 무역적자 청구서 받아\"…韓·美 향후 과제는",
+     "url": "https://www.mt.co.kr/world/2026/12/20/2026122013552585565",
+     "source": "머니투데이"
     },
     {
-     "title": "국힘 \"한미 정상회담, 안보 불안만 남아‥마러라고 참사\"",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/10001879_36911.html",
+     "title": "민주 \"국힘, 한미 정상회담 정쟁 도구 삼아 불안 조장\"",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10001919_36911.html",
      "source": "MBC 뉴스"
     },
     {
-     "title": "與 \"동맹 미래 다져\"…野 \"참담한 성적표\"",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261220094117sHx",
-     "source": "연합뉴스TV"
+     "title": "수출로 번 달러, 투자로 나가는 달러…마러라고 이후 '환율 방정식'",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450477",
+     "source": "연합인포맥스"
     }
    ],
    "safe": false
+  },
+  {
+   "rank": 7,
+   "keyword": "고윤",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [],
+   "safe": true
+  },
+  {
+   "rank": 8,
+   "keyword": "산불",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "경남도, 산림청 2026 산불 예방·대응 평가서 최우수",
+     "url": "https://www.newsis.com/view/NISX20261220_0003916567",
+     "source": "뉴시스"
+    },
+    {
+     "title": "경남도, 산불 예방·대응 평가 전국 최우수…도민 홍보 강화 성과",
+     "url": "https://www.newspim.com/news/view/20261220000120",
+     "source": "뉴스핌"
+    },
+    {
+     "title": "산청군, 삼장 다기능 담수보 설치 완료…담수량 1만 9,200톤 확보",
+     "url": "https://m.anewsa.com/article_sub3.php?number=3229987&type=&mobile=",
+     "source": "아시아뉴스통신"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 9,
+   "keyword": "갬빗",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "Channing Tatum Explains Gambit Accent in ‘Avengers: Doomsday’ & Why It’s Hard to Understand Him",
+     "url": "https://www.imdb.com/news/ni66159078/?ref_=nwc_art_perm",
+     "source": "IMDb"
+    },
+    {
+     "title": "Channing Tatum Explains Gambits Missing Comic Book Eyes",
+     "url": "https://peradaban.id/en/tatum-explains-gambit-missing-eyes",
+     "source": "Peradaban.id"
+    },
+    {
+     "title": "Channing Tatum Started Preparing for Gambit MCU Role Way Earlier Than X-Men Fans Realize",
+     "url": "https://www.superherohype.com/news/718029-channing-tatum-manifestation-gambit-dream",
+     "source": "SuperHeroHype"
+    }
+   ],
+   "safe": true
   }
  ]
 }
