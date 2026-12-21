@@ -1,251 +1,255 @@
 {
- "updated": "2026-12-21T10:23:00+09:00",
- "prev_updated": "2026-12-21T10:05:00+09:00",
+ "updated": "2026-12-21T16:09:00+09:00",
+ "prev_updated": "2026-12-21T10:23:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "총학생회",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
+   "keyword": "스토킹",
+   "traffic": "10000+",
+   "label": "약 1만 회 이상",
+   "cat": "연예·방송",
+   "emo": "🎬",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "전국대학 총학, 모레 ‘탄핵 규탄’ 대규모 집회…국회로 행진",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743676",
+     "title": "유명 가수 스토킹에 출동 경찰관 차로 친 50대 검거",
+     "url": "https://www.yna.co.kr/view/AKR20261221085800060",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "공연 마친 트로트 가수 쫓아가…경찰 다리 친 50대 여성",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902824",
+     "source": "SBS 뉴스"
+    },
+    {
+     "title": "유명 트로트 가수 스토킹·경찰관 차로 “쾅”…50대 여성 검거",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8744186",
      "source": "KBS 뉴스"
-    },
-    {
-     "title": "대학 30여 곳 모레 총궐기...학생총회도 잇따라 소집",
-     "url": "https://www.ytn.co.kr/_ln/0103_202612210928267155",
-     "source": "YTN"
-    },
-    {
-     "title": "“23일 신촌서 총궐기 국회로”…30개 대학 총학, 조희대 탄핵 반대 행진 나선다",
-     "url": "https://www.khan.co.kr/article/202612202258001",
-     "source": "경향신문"
     }
    ],
    "safe": false
   },
   {
    "rank": 2,
-   "keyword": "저축",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
+   "keyword": "연금",
+   "traffic": "10000+",
+   "label": "약 1만 회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "down",
-   "delta": -1,
-   "news": [
-    {
-     "title": "\"연말 확인 필수\" 은퇴자가 챙겨야 할 절세 혜택 4",
-     "url": "https://bravo.etoday.co.kr/view/atc_view/20777",
-     "source": "이투데이"
-    },
-    {
-     "title": "한양증권, '최대 99만원 세액공제' 연금저축펀드 활용법…한양증권 LAB 공개",
-     "url": "https://www.etnews.com/20261221000041",
-     "source": "전자신문"
-    },
-    {
-     "title": "12월 31일 전에 챙길 것부터 2027년 달라지는 것까지, 사장님 연말·연초 체크리스트",
-     "url": "https://story.pay.naver.com/content/4209",
-     "source": "네이버페이 머니스토리"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 3,
-   "keyword": "우회전",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "down",
-   "delta": -1,
-   "news": [
-    {
-     "title": "경찰, 어린이 사망사고 잇따르자 우회전 일시정지 집중단속",
-     "url": "https://www.yna.co.kr/view/AKR20261220058100004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "오늘부터 우회전 집중단속…운전자들 ‘이때’ 반드시 멈춰야",
-     "url": "https://www.kyeonggi.com/article/20261221580002",
-     "source": "경기일보"
-    },
-    {
-     "title": "초록불 횡단보도 초1 어린이 허망한 죽음…‘일단멈춤’ 무시 우회전 차량 집중 단속 [세상&]",
-     "url": "https://biz.heraldcorp.com/article/10975441",
-     "source": "헤럴드경제"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 4,
-   "keyword": "인터엑스",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
-   "move": "same",
+   "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "제조 AI 플랫폼 앞세운 인터엑스, 코스닥 입성",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01410406645680816",
-     "source": "마켓인"
+     "title": "주택연금 들자 월수입 187만→263만원…41% 껑충",
+     "url": "https://www.mk.co.kr/news/economy/12239172",
+     "source": "매일경제"
     },
     {
-     "title": "[특징주] 인터엑스, 코스닥 상장 첫날 공모가 대비 182% 급등",
-     "url": "https://biz.chosun.com/stock/stock_general/2026/12/21/SA27G4O23RCWNBJWD7UHDTDQ3Q/",
-     "source": "Chosunbiz"
+     "title": "55세 이상 집 있는 국민 5명 중 1명만 \"노후자금 준비 충분\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR202612211434124XR",
+     "source": "연합뉴스TV"
     },
     {
-     "title": "인터엑스부터 제논까지…나흘 코스닥 상장에 올해 IPO 마무리 수순",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450502",
+     "title": "주금공 \"주택연금 가입 후 月수입 41% 증가\"",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450629",
      "source": "연합인포맥스"
     }
    ],
    "safe": true
   },
   {
-   "rank": 5,
-   "keyword": "민생지원금",
-   "traffic": "200+",
-   "label": "약 200회 이상",
+   "rank": 3,
+   "keyword": "허경환",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
+   "cat": "연예·방송",
+   "emo": "🎬",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "허경환, 혼전임신-결혼 깜짝 발표…“설레고 벅차”",
+     "url": "https://www.donga.com/news/Culture/article/all/20261221/135238656/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "허경환, 비연예인과 결혼·혼전 임신 깜짝 발표…\"결혼 준비 중 새 생명 찾아와\"",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/21/G5RTANJTHFSDQZBUMFSTKZRRMU/",
+     "source": "조선일보"
+    },
+    {
+     "title": "\"허경환 아빠 된다\" 결혼·혼전임신 '깜짝 발표'...신부는 누구?",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/21/2026122114165066846",
+     "source": "머니투데이"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 4,
+   "keyword": "핵연료",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
-   "news": [],
+   "news": [
+    {
+     "title": "‘통상에 안보 엮기’ 더 노골화…전작권·핵잠 등 협상 ‘불투명’",
+     "url": "https://www.khan.co.kr/article/202612202225005",
+     "source": "경향신문"
+    },
+    {
+     "title": "핵잠 묻자… 트럼프 “韓국민 사랑해” 동문서답",
+     "url": "https://www.donga.com/news/Politics/article/all/20261221/135235265/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "핵잠·원자력 논의 재시동… 내년초 실무협의 본격화 전망",
+     "url": "https://www.mt.co.kr/politics/2026/12/21/2026122019200883088",
+     "source": "머니투데이"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 5,
+   "keyword": "lck 어워드",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "스포츠",
+   "emo": "⚾",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "LCK Awards 2026 reveal nominees across all six player categories",
+     "url": "https://www.sheepesports.com/en/articles/lck-awards-2026-reveal-nominees-across-all-six-player-categories/en",
+     "source": "Sheep Esports"
+    },
+    {
+     "title": "Five Positional Award Winners: \"We'll Aim Even Higher Next Year\"",
+     "url": "https://www.invenglobal.com/articles/30075/five-positional-award-winners-well-aim-even-higher-next-year",
+     "source": "Inven Global"
+    },
+    {
+     "title": "Beyond The Trophies: Who Was The Real League Of Legends 2026 MVP?",
+     "url": "https://www.hotspawn.com/league-of-legends/news/league-of-legends-2026-mvp",
+     "source": "Hotspawn"
+    }
+   ],
    "safe": true
   },
   {
    "rank": 6,
-   "keyword": "중국",
+   "keyword": "이찬원",
    "traffic": "200+",
    "label": "약 200회 이상",
-   "cat": "IT·테크",
-   "emo": "💻",
-   "move": "down",
-   "delta": -1,
+   "cat": "연예·방송",
+   "emo": "🎬",
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "中주도 AI협력기구 가동…\"공급망 통제 반대·AI 안전장치 구축\"",
-     "url": "https://www.yna.co.kr/view/AKR20261220031200083",
-     "source": "연합뉴스"
+     "title": "이찬원, 그가 롱런하는 이유",
+     "url": "http://topclass.chosun.com/news/articleView.html?idxno=37216",
+     "source": "톱클래스"
     },
     {
-     "title": "“중국과의 협력 피할 수 없어”…치열한 미·중 기술 경쟁, 한국 ‘어찌할꼬’",
-     "url": "https://www.hani.co.kr/arti/international/china/1292822.html",
-     "source": "한겨레"
+     "title": "이찬원, 트로트부터 팝·국악까지…230분 꽉 채운 연말 콘서트",
+     "url": "https://sports.donga.com/ent/article/all/20261221/135235818/1",
+     "source": "스포츠동아"
     },
     {
-     "title": "미중 정상 ‘G20 빈손 회담’ 나흘 만에… 중국 주도 AI 국제기구 가동 ‘세 과시’",
-     "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/21/20261221030001",
-     "source": "서울신문"
+     "title": "“7년을 함께한 팬들 위해” 이찬원, 230분 꽉 채운 ‘찬스 감사제’ 성료",
+     "url": "https://www.mk.co.kr/news/musics/12239174",
+     "source": "매일경제"
     }
    ],
    "safe": true
   },
   {
    "rank": 7,
-   "keyword": "광주시",
+   "keyword": "이삭토스트",
    "traffic": "200+",
    "label": "약 200회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
-   "move": "down",
-   "delta": -1,
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "전남광주, 민선 9기 첫 해 3조7천936억원 투자협약",
-     "url": "https://www.yna.co.kr/view/AKR20261221027300054",
-     "source": "연합뉴스"
+     "title": "이순채 열풍에 뜻밖의 ‘피해자’…“팀장님이 이순채처럼 일하래요”",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60934",
+     "source": "주간조선"
     },
     {
-     "title": "[인터뷰] 손훈모 순천시장, “미래산업 ·교통·생태로 순천 도약”...국고확보 총력전",
-     "url": "https://www.etoday.co.kr/news/view/2663229",
-     "source": "이투데이"
+     "title": "야근 밥 먹듯 하는데...\"너희도 이삭토스트 알바처럼 일해\" 50분 팀장 훈계",
+     "url": "https://www.mt.co.kr/society/2026/12/21/2026122106365154271",
+     "source": "머니투데이"
     },
     {
-     "title": "전남광주시, 행정통합후 3.8조 투자유치 성과",
-     "url": "https://www.newsis.com/view/NISX20261221_0003916936",
-     "source": "뉴시스"
+     "title": "청년의 땀 저버리는 與 입법[뉴스와 시각]",
+     "url": "https://www.munhwa.com/article/11640143",
+     "source": "문화일보"
     }
    ],
    "safe": true
   },
   {
    "rank": 8,
-   "keyword": "한국산업인력공단",
-   "traffic": "100+",
-   "label": "약 100회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "산업인력공단서 8만839명 개인정보 유출…주소·전화번호 등",
-     "url": "https://www.yna.co.kr/view/AKR20261220054800530",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "산업인력공단 사이트도 해킹‥8만839명 개인정보 유출",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10001935_36918.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "국가직무능력표준·직무능력은행 회원 8만여명 휴대전화번호 등 유출",
-     "url": "https://www.hani.co.kr/arti/society/labor/1292866.html",
-     "source": "한겨레"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 9,
-   "keyword": "인벤",
+   "keyword": "도미닉 솔란케",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
-   "news": [],
-   "safe": true
-  },
-  {
-   "rank": 10,
-   "keyword": "안랩",
-   "traffic": "100+",
-   "label": "약 100회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
-   "move": "down",
-   "delta": -2,
    "news": [
     {
-     "title": "특징주, 한싹-정보보안 테마 상승세에 5.0% ↑",
-     "url": "https://stock.mk.co.kr/news/view/1220864",
-     "source": "매일경제 마켓"
+     "title": "손흥민 후계자 '단 한 명도' 없다 \"너무 심각한 수준... 골을 못 넣어\" 토트넘 암울한 현실",
+     "url": "https://www.mt.co.kr/sports/2026/12/20/2026122020501845241",
+     "source": "머니투데이"
     },
     {
-     "title": "쉴 새 없는 AI 해킹에…보안株 안랩 10% 급등 ‘불기둥’ [줍줍리포트]",
-     "url": "https://www.sedaily.com/article/20129033",
-     "source": "서울경제"
+     "title": "EPL 토트넘, 리버풀 원정서 1-2 덜미…4경기 무승 수렁",
+     "url": "https://www.newsis.com/view/NISX20261220_0003916373",
+     "source": "뉴시스"
     },
     {
-     "title": "석 달 만에 주가 7배 뛰었다…연말 증시 달군 '이 종목'",
-     "url": "https://www.hankyung.com/article/2026122119586",
-     "source": "한국경제"
+     "title": "수비수 4명이 달라붙어도 소용없다...'각포 멀티골 폭발' 리버풀, 토트넘 2-1 제압→3위 도약",
+     "url": "https://www.chosun.com/sports/world-football/2026/12/20/G44DAMZYMVSTSNBXMRSDSOLDGM/",
+     "source": "조선일보"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 9,
+   "keyword": "냉장고를 부탁해",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "연예·방송",
+   "emo": "🎬",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "페이커·아이유, 내달 JTBC '냉장고를 부탁해' 출연",
+     "url": "https://www.yna.co.kr/view/AKR20261221069300005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "아이유·페이커 무슨 인연?…'냉부해' 새해 첫 동반 게스트 \"1월 3·10일 방송\"[공식]",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026050",
+     "source": "SPOTV NEWS"
+    },
+    {
+     "title": "페이커·아이유, ‘냉장고를 부탁해’ 동반 출연…내년 1월 방송 [공식]",
+     "url": "https://www.mk.co.kr/news/broadcasting-service/12239156",
+     "source": "매일경제"
     }
    ],
    "safe": true
