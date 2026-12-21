@@ -1,44 +1,72 @@
 {
- "updated": "2026-12-21T10:05:00+09:00",
- "prev_updated": "2026-12-21T06:26:00+09:00",
+ "updated": "2026-12-21T10:23:00+09:00",
+ "prev_updated": "2026-12-21T10:05:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "저축",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
+   "keyword": "총학생회",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "김희상 애큐온저축銀 대표, 내부망 AI로 효율↑…혁신과제 집중 [저축은행 AX 점검 ②]",
-     "url": "https://www.fntimes.com/html/view.php?ud=202612182307026795dd55077bc2_18",
-     "source": "한국금융신문"
+     "title": "전국대학 총학, 모레 ‘탄핵 규탄’ 대규모 집회…국회로 행진",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743676",
+     "source": "KBS 뉴스"
     },
     {
-     "title": "'핀다저축은행' 공식 출범…금감원 전관에 김앤장·JB금융 총출동",
-     "url": "https://www.topdaily.kr/articles/113513",
-     "source": "톱데일리"
+     "title": "대학 30여 곳 모레 총궐기...학생총회도 잇따라 소집",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612210928267155",
+     "source": "YTN"
     },
     {
-     "title": "“서비스 이름에 ‘뱅크’ 빼라”… 금감원 지적 받은 핀다저축銀",
-     "url": "https://biz.chosun.com/stock/finance/2026/12/16/OBLBOF3UK5HVPDQ5B7AWULXU5M/",
-     "source": "Chosunbiz"
+     "title": "“23일 신촌서 총궐기 국회로”…30개 대학 총학, 조희대 탄핵 반대 행진 나선다",
+     "url": "https://www.khan.co.kr/article/202612202258001",
+     "source": "경향신문"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 2,
+   "keyword": "저축",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "down",
+   "delta": -1,
+   "news": [
+    {
+     "title": "\"연말 확인 필수\" 은퇴자가 챙겨야 할 절세 혜택 4",
+     "url": "https://bravo.etoday.co.kr/view/atc_view/20777",
+     "source": "이투데이"
+    },
+    {
+     "title": "한양증권, '최대 99만원 세액공제' 연금저축펀드 활용법…한양증권 LAB 공개",
+     "url": "https://www.etnews.com/20261221000041",
+     "source": "전자신문"
+    },
+    {
+     "title": "12월 31일 전에 챙길 것부터 2027년 달라지는 것까지, 사장님 연말·연초 체크리스트",
+     "url": "https://story.pay.naver.com/content/4209",
+     "source": "네이버페이 머니스토리"
     }
    ],
    "safe": true
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "우회전",
-   "traffic": "500+",
-   "label": "약 500회 이상",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
    "cat": "사회·정치",
    "emo": "📰",
-   "move": "new",
-   "delta": 0,
+   "move": "down",
+   "delta": -1,
    "news": [
     {
      "title": "경찰, 어린이 사망사고 잇따르자 우회전 일시정지 집중단속",
@@ -59,52 +87,24 @@
    "safe": false
   },
   {
-   "rank": 3,
-   "keyword": "매일경제신문",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "음식료품 소비도 줄였다‥소매판매 28개월 만에 최대폭 감소",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/10001994_36932.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "“여보, 3년 된 패딩 올해 한 번만 더 입자”…얼어붙은 소비심리에 지갑 ‘꽁꽁’",
-     "url": "https://stock.mk.co.kr/news/view/1220929",
-     "source": "매일경제 마켓"
-    },
-    {
-     "title": "경제지표는 호황인데 소비는 왜 부진할까…그렇다고 ‘K보너스’가 답은 아니다 [경제직설]",
-     "url": "https://www.segye.com/newsView/20261218512553",
-     "source": "세계일보"
-    }
-   ],
-   "safe": true
-  },
-  {
    "rank": 4,
    "keyword": "인터엑스",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "경제·재테크",
    "emo": "💰",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
-    {
-     "title": "유난히 추웠던 연말 공모주 시장…인터엑스 등 4곳 상장하며 마무리",
-     "url": "https://www.mt.co.kr/stock/2026/12/20/2026121813360287335",
-     "source": "머니투데이"
-    },
     {
      "title": "제조 AI 플랫폼 앞세운 인터엑스, 코스닥 입성",
      "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01410406645680816",
      "source": "마켓인"
+    },
+    {
+     "title": "[특징주] 인터엑스, 코스닥 상장 첫날 공모가 대비 182% 급등",
+     "url": "https://biz.chosun.com/stock/stock_general/2026/12/21/SA27G4O23RCWNBJWD7UHDTDQ3Q/",
+     "source": "Chosunbiz"
     },
     {
      "title": "인터엑스부터 제논까지…나흘 코스닥 상장에 올해 IPO 마무리 수순",
@@ -116,41 +116,53 @@
   },
   {
    "rank": 5,
-   "keyword": "중국",
+   "keyword": "민생지원금",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
+   "news": [],
+   "safe": true
+  },
+  {
+   "rank": 6,
+   "keyword": "중국",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "IT·테크",
+   "emo": "💻",
+   "move": "down",
+   "delta": -1,
    "news": [
     {
-     "title": "중국이 대만 침공하면 즉시 한반도에 벌어질 일은",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450505",
-     "source": "연합인포맥스"
+     "title": "中주도 AI협력기구 가동…\"공급망 통제 반대·AI 안전장치 구축\"",
+     "url": "https://www.yna.co.kr/view/AKR20261220031200083",
+     "source": "연합뉴스"
     },
     {
-     "title": "전작권의 조기 전환과 대만해협 위기[기고]",
-     "url": "https://www.hankookilbo.com/news/article/A2026121713400001453",
-     "source": "한국일보"
+     "title": "“중국과의 협력 피할 수 없어”…치열한 미·중 기술 경쟁, 한국 ‘어찌할꼬’",
+     "url": "https://www.hani.co.kr/arti/international/china/1292822.html",
+     "source": "한겨레"
     },
     {
-     "title": "[김용삼의 근대사] 미중 충돌 시대 한미 동맹 이탈의 종착역은?",
-     "url": "https://www.imaeil.com/page/view/2026121410124932528",
-     "source": "매일신문"
+     "title": "미중 정상 ‘G20 빈손 회담’ 나흘 만에… 중국 주도 AI 국제기구 가동 ‘세 과시’",
+     "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/21/20261221030001",
+     "source": "서울신문"
     }
    ],
    "safe": true
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "광주시",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "경제·재테크",
    "emo": "💰",
-   "move": "new",
-   "delta": 0,
+   "move": "down",
+   "delta": -1,
    "news": [
     {
      "title": "전남광주, 민선 9기 첫 해 3조7천936억원 투자협약",
@@ -171,42 +183,54 @@
    "safe": true
   },
   {
-   "rank": 7,
-   "keyword": "청원경찰",
-   "traffic": "200+",
-   "label": "약 200회 이상",
+   "rank": 8,
+   "keyword": "한국산업인력공단",
+   "traffic": "100+",
+   "label": "약 100회 이상",
    "cat": "사회·정치",
    "emo": "📰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "세아이 엄마, 정부대전청사 첫 여성 청원경찰 대장 됐다",
-     "url": "https://www.donga.com/news/People/article/all/20261220/135235038/2",
-     "source": "동아일보"
+     "title": "산업인력공단서 8만839명 개인정보 유출…주소·전화번호 등",
+     "url": "https://www.yna.co.kr/view/AKR20261220054800530",
+     "source": "연합뉴스"
     },
     {
-     "title": "세 아이 키우는 35세 워킹맘, 정부청사 최초 여성 청원경찰 대장 됐다",
-     "url": "https://www.mt.co.kr/policy/2026/12/20/2026122009580714402",
-     "source": "머니투데이"
+     "title": "산업인력공단 사이트도 해킹‥8만839명 개인정보 유출",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10001935_36918.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "세 아이 엄마, 정부청사 첫 여성 청원경찰 대장 됐다",
-     "url": "https://www.etoday.co.kr/news/view/2663022",
-     "source": "이투데이"
+     "title": "국가직무능력표준·직무능력은행 회원 8만여명 휴대전화번호 등 유출",
+     "url": "https://www.hani.co.kr/arti/society/labor/1292866.html",
+     "source": "한겨레"
     }
    ],
-   "safe": false
+   "safe": true
   },
   {
-   "rank": 8,
+   "rank": 9,
+   "keyword": "인벤",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [],
+   "safe": true
+  },
+  {
+   "rank": 10,
    "keyword": "안랩",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "경제·재테크",
    "emo": "💰",
-   "move": "new",
-   "delta": 0,
+   "move": "down",
+   "delta": -2,
    "news": [
     {
      "title": "특징주, 한싹-정보보안 테마 상승세에 5.0% ↑",
