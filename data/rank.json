@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T02:50:00+09:00",
- "prev_updated": "2026-12-21T16:09:00+09:00",
+ "updated": "2026-12-22T02:58:00+09:00",
+ "prev_updated": "2026-12-22T02:50:00+09:00",
  "items": [
   {
    "rank": 1,
@@ -9,7 +9,7 @@
    "label": "약 1,000회 이상",
    "cat": "IT·테크",
    "emo": "💻",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -37,7 +37,7 @@
    "label": "약 500회 이상",
    "cat": "날씨·생활",
    "emo": "🌤",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -60,69 +60,13 @@
   },
   {
    "rank": 3,
-   "keyword": "대진연",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "대학생 시국선언인데 유튜버 난입에 정치인 방문까지···“외부세력 사절합니다” 선 긋는 대학들",
-     "url": "https://www.khan.co.kr/article/202612211105001",
-     "source": "경향신문"
-    },
-    {
-     "title": "캠퍼스 난입한 유튜버·외부단체…대학생들 \"정쟁의 도구 불쾌\"",
-     "url": "https://www.yna.co.kr/view/AKR20261219038900004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "조희대 대법원장 탄핵 찬반 집회 대학가 확산…외부 정치세력 개입 우려",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787700",
-     "source": "국제뉴스"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 4,
-   "keyword": "엘리자베스 올슨",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "In Just 1 Day, Elizabeth Olsen's 2-Season Drama Is 1 of the Most-Watched Shows on Streaming",
-     "url": "https://www.cbr.com/sorry-for-your-loss-netflix-streaming-december-2026/",
-     "source": "Comic Book Resources"
-    },
-    {
-     "title": "Netflix’s Best New Show Has A 97% Rotten Tomatoes Score And Elizabeth Olsen",
-     "url": "https://www.forbes.com/sites/paultassi/2026/12/21/netflixs-best-new-show-has-a-97-rotten-tomatoes-score-and-elizabeth-olsen/",
-     "source": "Forbes"
-    },
-    {
-     "title": "7 reasons to binge Elizabeth Olsen’s Sorry for Your Loss on Netflix",
-     "url": "https://netflixlife.com/7-reasons-binge-elizabeth-olsen-sorry-for-your-loss-on-netflix",
-     "source": "Netflix Life"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 5,
    "keyword": "오영준",
-   "traffic": "200+",
-   "label": "약 200회 이상",
+   "traffic": "500+",
+   "label": "약 500회 이상",
    "cat": "사회·정치",
    "emo": "📰",
-   "move": "new",
-   "delta": 0,
+   "move": "up",
+   "delta": 2,
    "news": [
     {
      "title": "조희대 측 \"재판 불만 탄핵, 각하돼야\"‥소추인단 \"터무니없어\"",
@@ -143,13 +87,69 @@
    "safe": false
   },
   {
+   "rank": 4,
+   "keyword": "대진연",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "down",
+   "delta": -1,
+   "news": [
+    {
+     "title": "대학생 시국선언인데 유튜버 난입에 정치인 방문까지···“외부세력 사절합니다” 선 긋는 대학들",
+     "url": "https://www.khan.co.kr/article/202612211105001",
+     "source": "경향신문"
+    },
+    {
+     "title": "정치인도 유튜버도 사절...대학생들 단호하게 선 그었다 [Y녹취록]",
+     "url": "https://www.ytn.co.kr/_ln/0134_202612211657192408",
+     "source": "YTN"
+    },
+    {
+     "title": "캠퍼스 난입한 유튜버·외부단체…대학생들 \"정쟁의 도구 불쾌\"",
+     "url": "https://www.yna.co.kr/view/AKR20261219038900004",
+     "source": "연합뉴스"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 5,
+   "keyword": "엘리자베스 올슨",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "down",
+   "delta": -1,
+   "news": [
+    {
+     "title": "In Just 1 Day, Elizabeth Olsen's 2-Season Drama Is 1 of the Most-Watched Shows on Streaming",
+     "url": "https://www.cbr.com/sorry-for-your-loss-netflix-streaming-december-2026/",
+     "source": "Comic Book Resources"
+    },
+    {
+     "title": "Netflix’s Best New Show Has A 97% Rotten Tomatoes Score And Elizabeth Olsen",
+     "url": "https://www.forbes.com/sites/paultassi/2026/12/21/netflixs-best-new-show-has-a-97-rotten-tomatoes-score-and-elizabeth-olsen/",
+     "source": "Forbes"
+    },
+    {
+     "title": "7 reasons to binge Elizabeth Olsen’s Sorry for Your Loss on Netflix",
+     "url": "https://netflixlife.com/7-reasons-binge-elizabeth-olsen-sorry-for-your-loss-on-netflix",
+     "source": "Netflix Life"
+    }
+   ],
+   "safe": true
+  },
+  {
    "rank": 6,
    "keyword": "말자쇼",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "연예·방송",
    "emo": "🎬",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -177,7 +177,7 @@
    "label": "약 100회 이상",
    "cat": "사회·정치",
    "emo": "📰",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -186,14 +186,14 @@
      "source": "연합뉴스"
     },
     {
+     "title": "대구 의료계, 보건·의료 공공기관 13곳 대구 유치 촉구",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296288",
+     "source": "OhmyNews"
+    },
+    {
      "title": "명분만 ‘균형 발전’… 정치 논리에 휘둘리는 주먹구구식 공공기관 이전",
      "url": "https://www.chosun.com/economy/economy_general/2026/12/21/U2HUWTI5PNALHEFLBWS6LRB4KA/",
      "source": "조선일보"
-    },
-    {
-     "title": "\"탈서울 우려 억지, 전주에 큰손들 찾아와\"…국민연금 수장의 반박",
-     "url": "https://marketin.edaily.co.kr/News/Read?newsId=03047126645680816",
-     "source": "마켓인"
     }
    ],
    "safe": false
@@ -205,7 +205,7 @@
    "label": "약 100회 이상",
    "cat": "IT·테크",
    "emo": "💻",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -233,7 +233,7 @@
    "label": "약 100회 이상",
    "cat": "스포츠",
    "emo": "⚾",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -261,7 +261,7 @@
    "label": "약 100회 이상",
    "cat": "날씨·생활",
    "emo": "🌤",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
