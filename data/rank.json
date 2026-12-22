@@ -1,66 +1,122 @@
 {
- "updated": "2026-12-23T00:57:00+09:00",
- "prev_updated": "2026-12-23T00:46:00+09:00",
+ "updated": "2026-12-23T06:24:00+09:00",
+ "prev_updated": "2026-12-23T00:57:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "서천 지진",
-   "traffic": "10000+",
-   "label": "약 1만 회 이상",
-   "cat": "날씨·생활",
-   "emo": "🌤",
+   "keyword": "인테르 대 라치오",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "스포츠",
+   "emo": "⚾",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "[속보]충남 서천 동쪽서 규모 4.2 추정 지진",
-     "url": "https://www.fnnews.com/news/202612230000137192",
-     "source": "파이낸셜뉴스"
+     "title": "세리에A 구단 가치 변동: 라치오 9440만 유로 급증, 유벤투스·인테르나치오날레 하락",
+     "url": "https://m.dongqiudi.com/ko/article/100101447",
+     "source": "懂球帝"
     },
     {
-     "title": "[속보] 충남 서천 규모 3.6 지진 발생…지진속보 4.2서 하향 조정",
-     "url": "https://www.imaeil.com/page/view/2026122223585763454",
-     "source": "매일신문"
+     "title": "인터 밀란과 라치오, 22일 산시로서 수페르코파 이탈리아나 격돌",
+     "url": "https://news.jkn.co.kr/post/1184958",
+     "source": "재경일보"
     },
     {
-     "title": "충남 서천서 한밤중 규모 3.6 지진…기상청 “일부 피해 발생 가능성”",
-     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60991",
-     "source": "주간조선"
+     "title": "세리에A: 라우타로 마르티네스, 라치오전서 수페르코파 이탈리아나 단독 최다 득점 기록 노린다",
+     "url": "https://m.dongqiudi.com/ko/article/100101555",
+     "source": "懂球帝"
     }
    ],
    "safe": true
   },
   {
    "rank": 2,
-   "keyword": "자동차",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "down",
-   "delta": -1,
+   "keyword": "황성빈",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "스포츠",
+   "emo": "⚾",
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "2026 자동차인 혁신상에 현대차그룹 박민우 사장",
-     "url": "https://www.yna.co.kr/view/AKR20261222149400003",
-     "source": "연합뉴스"
+     "title": "윤동희? 황성빈? 롯데 외야수 치열한 경쟁 예고",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261222.22013006822",
+     "source": "국제신문"
     },
     {
-     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-     "url": "https://auto.danawa.com/news/6091097",
-     "source": "다나와 자동차"
+     "title": "[IS 포커스] 키움 광폭 행보에 머쓱한 롯데, '내부 경쟁' 시너지 믿는다",
+     "url": "https://isplus.com/article/view/isp202612220057",
+     "source": "일간스포츠"
     },
     {
-     "title": "‘2026 자동차인’에 박민우·정대진·양일영·정찬희",
-     "url": "https://www.hani.co.kr/arti/economy/car/1293229.html",
-     "source": "한겨레"
+     "title": "롯데·한화가 뒤늦게 깨달은 진리…‘FA’보다 ‘내실’이 우선 [김대호의 야구생각]",
+     "url": "https://news.tf.co.kr/read/baseball/2403352.htm",
+     "source": "더팩트"
     }
    ],
    "safe": true
   },
   {
    "rank": 3,
-   "keyword": "재난문자",
+   "keyword": "국내총생산",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "日 1인당 GDP, 3년 만에 한국 추월…불과 6달러 차이",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=06179526645681144&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "일본 “1인당 GDP 한국보다 6달러 많아···3년 만에 재역전”",
+     "url": "https://www.khan.co.kr/article/202612222243001",
+     "source": "경향신문"
+    },
+    {
+     "title": "일본, 명목 GDP 세계 4위 유지…세계 GDP 비중은 축소",
+     "url": "https://www.newsis.com/view/NISX20261222_0003919910",
+     "source": "뉴시스"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 4,
+   "keyword": "스페이스x 주가",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "경제·재테크",
+   "emo": "💰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "머스크, 미 아동에 스페이스X 2주씩 쐈다...트럼프 \"위대한 인물\"",
+     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612221102443685",
+     "source": "YTN 사이언스"
+    },
+    {
+     "title": "머스크, 美아동 920만명에 스페이스X 2주씩 선물",
+     "url": "https://www.donga.com/news/People/article/all/20261223/135251042/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "머스크, 성탄 선물로 26조원 ‘스페이스X 주식’ 쐈다",
+     "url": "https://www.khan.co.kr/article/202612222000005",
+     "source": "경향신문"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 5,
+   "keyword": "정청래",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "사회·정치",
@@ -69,130 +125,74 @@
    "delta": 0,
    "news": [
     {
-     "title": "경기 포천 의류창고서 불‥헬기 투입해 1시간 만에 초진",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10002405_36918.html",
-     "source": "MBC 뉴스"
+     "title": "[돌발영상] 한준호 걱정했던 최민희 몇 시간 뒤 '당원권 정지' 확정",
+     "url": "https://www.ytn.co.kr/replay/view.php?idx=16&key=202612221612575082",
+     "source": "YTN"
     },
     {
-     "title": "경기 포천 의류창고서 화재…55분 만에 큰 불길 잡아",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905107",
-     "source": "SBS 뉴스"
+     "title": "[뉴스분석] 최민희 '김민석의 민주당'에 전쟁 선언…친명-친청 민주당 쪼개질까",
+     "url": "https://www.newspim.com/news/view/20261222000979",
+     "source": "뉴스핌"
     },
     {
-     "title": "[속보] 경기 포천 동교동 공장 화재 발생",
-     "url": "https://www.etoday.co.kr/news/view/2664130",
-     "source": "이투데이"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 4,
-   "keyword": "hlb이노베이션",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "up",
-   "delta": 5,
-   "news": [
-    {
-     "title": "HLB이노베이션, 치료제 개발 순항…목표가↑-현대차",
-     "url": "https://www.mt.co.kr/stock/2026/12/22/2026122208205831427",
-     "source": "머니투데이"
-    },
-    {
-     "title": "HLB이노베이션, CAR-T 치료 후 재발 환자도 완전관해…혈액암 치료제 효과 기대 [Why 바이오]",
-     "url": "https://www.sedaily.com/article/20129515",
-     "source": "서울경제"
-    },
-    {
-     "title": "\"HLB이노베이션, 임상 1상 데이터 예상보다 훨씬 좋다 ... 상승 여력 62%\"",
-     "url": "https://www.hankyung.com/article/202612224492i",
-     "source": "한국경제"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 5,
-   "keyword": "송지효",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "down",
-   "delta": -3,
-   "news": [
-    {
-     "title": "[속보] 송지효 9억 안 준 전 대표 겸 세무사, 고액체납자였다",
-     "url": "https://sports.khan.co.kr/article/202612221535003",
-     "source": "스포츠경향"
-    },
-    {
-     "title": "송지효 전 소속사 대표 체납액 2억9400만원…정산금 9억8400만원 판결",
-     "url": "https://www.diarypoint.com/news/articleView.html?idxno=8444",
-     "source": "www.diarypoint.com"
-    },
-    {
-     "title": "`송지효 정산금 미지급` 前 소속사 대표, 국세 2억9400만원 체납자 명단에…[MD이슈]",
-     "url": "https://mydaily.co.kr/page/view/2026122215542016326",
-     "source": "마이데일리"
+     "title": "정청래, ‘당원권 2년 정지’ 최민희와 사찰행···“마음 다잡고 왔다”",
+     "url": "https://weekly.khan.co.kr/article/202612221622001",
+     "source": "주간경향"
     }
    ],
    "safe": false
   },
   {
    "rank": 6,
-   "keyword": "두번째 시그널",
-   "traffic": "100+",
-   "label": "약 100회 이상",
+   "keyword": "푸바오",
+   "traffic": "200+",
+   "label": "약 200회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "down",
-   "delta": -1,
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "‘두번째 시그널’ 김혜수 흔적 없이 사라졌다",
-     "url": "https://www.mk.co.kr/news/broadcasting-service/12240448",
-     "source": "매일경제"
+     "title": "中 돌아간 '푸바오' 동생들 영상 공개…경계심 줄고 식욕 늘어",
+     "url": "https://www.yna.co.kr/view/AKR20261222185500083",
+     "source": "연합뉴스"
     },
     {
-     "title": "이제훈의 가치…'두번째 시그널' 박해영의 '분노와 오열'",
-     "url": "https://www.etnews.com/20261222000140",
-     "source": "전자신문"
+     "title": "중국 돌아간 ‘푸바오’ 동생들 영상 공개…“식욕 늘고 경계심 줄어”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8745885",
+     "source": "KBS 뉴스"
     },
     {
-     "title": "'두번째 시그널' 김혜수·이제훈, 안재홍과 조우진의 연결고리 포착",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3788969",
-     "source": "국제뉴스"
+     "title": "중국 돌아간 '푸바오' 동생 판다들 영상 공개…\"새로운 환경 적응\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905576",
+     "source": "SBS 뉴스"
     }
    ],
    "safe": true
   },
   {
    "rank": 7,
-   "keyword": "이차 전지",
+   "keyword": "중앙일보",
    "traffic": "100+",
    "label": "약 100회 이상",
-   "cat": "IT·테크",
-   "emo": "💻",
-   "move": "down",
-   "delta": -1,
+   "cat": "경제·재테크",
+   "emo": "💰",
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "경북도, 새해 AI 기반 행정·산업 혁신…2조 규모 투자금융 추진",
-     "url": "https://www.yna.co.kr/view/AKR20261222088300053",
-     "source": "연합뉴스"
+     "title": "공정위, 다우-CJ 컨소시엄의 중앙일보 인수 승인",
+     "url": "https://www.donga.com/news/Economy/article/all/20261223/135251008/2",
+     "source": "동아일보"
     },
     {
-     "title": "[국립경국대 AX대학원 출범]단순 이론 교육 넘어 '현장 문제 해결형'으로…기업 맞춤형 커리큘럼·R&D 로드맵",
-     "url": "https://www.etnews.com/20261221000347",
-     "source": "전자신문"
+     "title": "[M&A 캘린더][12월 21~25일] 중앙일보, 23일 5200억원 투자금 납입 예정 : 네이버 블로그",
+     "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224526246491&redirect=Dlog",
+     "source": "Naver Blog"
     },
     {
-     "title": "이철우 지사 \"내년 정책 화두는 AI·민생·세계화\"",
-     "url": "https://www.newsis.com/view/NISX20261222_0003919562",
+     "title": "공정위, 다우키움·CJ의 중앙일보 인수 승인…\"경쟁제한성 없어\"",
+     "url": "https://www.newsis.com/view/NISX20261222_0003919712",
      "source": "뉴시스"
     }
    ],
@@ -200,59 +200,59 @@
   },
   {
    "rank": 8,
-   "keyword": "강원랜드",
+   "keyword": "서영교",
    "traffic": "100+",
    "label": "약 100회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "down",
-   "delta": -1,
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "\"오사카 리조트 개장시 강원랜드 44만명 이탈…규제 개선 필요\"",
-     "url": "https://www.yna.co.kr/view/AKR20261222090600030",
-     "source": "연합뉴스"
+     "title": "[단독] 조희대 측 \"직무정지 자체로 위헌…헌재에 ‘위헌 제거’ 책무 있어\"",
+     "url": "https://news.jtbc.co.kr/article/NB12334289",
+     "source": "JTBC"
     },
     {
-     "title": "김도균 강원랜드 대표 \"K카지노, 국가 전략산업으로 육성해야\"",
-     "url": "https://www.mt.co.kr/culture/2026/12/22/2026122210564250526",
-     "source": "머니투데이"
+     "title": "국회측, 대법관 증인 신청… 曺측 “헌법-법률 정면 위반”",
+     "url": "https://www.donga.com/news/Society/article/all/20261223/135251243/2",
+     "source": "동아일보"
     },
     {
-     "title": "日 오사카 IR 개장 4년도 안 남아…GKL·강원랜드, 공동 대응 나서나",
-     "url": "https://www.newsis.com/view/NISX20261222_0003919763",
-     "source": "뉴시스"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 9,
-   "keyword": "지휘관",
-   "traffic": "100+",
-   "label": "약 100회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "down",
-   "delta": -1,
-   "news": [
-    {
-     "title": "[기고] \"부하 지적하기 겁납니다\"… 흔들리는 軍 지휘권 바로 세워야",
-     "url": "https://www.chosun.com/opinion/contribution/2026/12/21/OAHBSEBHYJHNLAYAC6N3LO4FDU/",
+     "title": "조희대측, 답변서에 고서 인용... \"당 태종은 분노 참고 법 따랐다\"",
+     "url": "https://www.chosun.com/national/court_law/2026/12/22/6WVSFHGAFJBSRJK3KRW4BRIVGE/",
      "source": "조선일보"
-    },
-    {
-     "title": "\"이라크서 차량 피격에 혁수대원 사망\"…이란, 미국에 보복 예고",
-     "url": "https://www.yna.co.kr/view/AKR20261222175700079",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "악시오스 기자 \"미군, 21일 이라크서 이란 측 겨냥 공습 단행\"",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450682",
-     "source": "연합인포맥스"
     }
    ],
    "safe": false
+  },
+  {
+   "rank": 9,
+   "keyword": "일본 지진",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "날씨·생활",
+   "emo": "🌤",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "“80년 전 난카이 대지진보다 큰 지진 에너지 이미 축적 가능성”···NHK “8.5 규모 대비 필요” 보도",
+     "url": "https://www.khan.co.kr/article/202612211501011",
+     "source": "경향신문"
+    },
+    {
+     "title": "겨울에 지진나면 이것부터 챙겨야…日 주민들 사재기 나선 휴대용 물품",
+     "url": "https://www.mk.co.kr/news/world/12240835",
+     "source": "매일경제"
+    },
+    {
+     "title": "규모 7.4 지진 후 '주의' 발령 홋카이도…휴대용 난로 판매 5배↑(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261221080551009",
+     "source": "연합뉴스"
+    }
+   ],
+   "safe": true
   }
  ]
 }
