@@ -1,16 +1,44 @@
 {
- "updated": "2026-12-23T00:46:00+09:00",
- "prev_updated": "2026-12-22T16:28:00+09:00",
+ "updated": "2026-12-23T00:57:00+09:00",
+ "prev_updated": "2026-12-23T00:46:00+09:00",
  "items": [
   {
    "rank": 1,
+   "keyword": "서천 지진",
+   "traffic": "10000+",
+   "label": "약 1만 회 이상",
+   "cat": "날씨·생활",
+   "emo": "🌤",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "[속보]충남 서천 동쪽서 규모 4.2 추정 지진",
+     "url": "https://www.fnnews.com/news/202612230000137192",
+     "source": "파이낸셜뉴스"
+    },
+    {
+     "title": "[속보] 충남 서천 규모 3.6 지진 발생…지진속보 4.2서 하향 조정",
+     "url": "https://www.imaeil.com/page/view/2026122223585763454",
+     "source": "매일신문"
+    },
+    {
+     "title": "충남 서천서 한밤중 규모 3.6 지진…기상청 “일부 피해 발생 가능성”",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60991",
+     "source": "주간조선"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 2,
    "keyword": "자동차",
    "traffic": "2000+",
    "label": "약 2,000회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
-   "delta": 0,
+   "move": "down",
+   "delta": -1,
    "news": [
     {
      "title": "2026 자동차인 혁신상에 현대차그룹 박민우 사장",
@@ -31,14 +59,70 @@
    "safe": true
   },
   {
-   "rank": 2,
+   "rank": 3,
+   "keyword": "재난문자",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "경기 포천 의류창고서 불‥헬기 투입해 1시간 만에 초진",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10002405_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "경기 포천 의류창고서 화재…55분 만에 큰 불길 잡아",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905107",
+     "source": "SBS 뉴스"
+    },
+    {
+     "title": "[속보] 경기 포천 동교동 공장 화재 발생",
+     "url": "https://www.etoday.co.kr/news/view/2664130",
+     "source": "이투데이"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 4,
+   "keyword": "hlb이노베이션",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "up",
+   "delta": 5,
+   "news": [
+    {
+     "title": "HLB이노베이션, 치료제 개발 순항…목표가↑-현대차",
+     "url": "https://www.mt.co.kr/stock/2026/12/22/2026122208205831427",
+     "source": "머니투데이"
+    },
+    {
+     "title": "HLB이노베이션, CAR-T 치료 후 재발 환자도 완전관해…혈액암 치료제 효과 기대 [Why 바이오]",
+     "url": "https://www.sedaily.com/article/20129515",
+     "source": "서울경제"
+    },
+    {
+     "title": "\"HLB이노베이션, 임상 1상 데이터 예상보다 훨씬 좋다 ... 상승 여력 62%\"",
+     "url": "https://www.hankyung.com/article/202612224492i",
+     "source": "한국경제"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 5,
    "keyword": "송지효",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
-   "delta": 0,
+   "move": "down",
+   "delta": -3,
    "news": [
     {
      "title": "[속보] 송지효 9억 안 준 전 대표 겸 세무사, 고액체납자였다",
@@ -59,70 +143,14 @@
    "safe": false
   },
   {
-   "rank": 3,
-   "keyword": "정유미",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "연예·방송",
-   "emo": "🎬",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "유인영, 첫 손님 ‘강타♥’ 정유미에 긴장 “오자마자 욕할 것 같아”",
-     "url": "https://sports.donga.com/ent/article/all/20261221/135243004/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "유인영 크리스마스 홈파티, 고속터미널서 트리 용품 쇼핑부터 무알콜 칵테일 제조까지",
-     "url": "https://www.famtimes.co.kr/news/articleView.html?idxno=707369",
-     "source": "팸타임스 FAM Times"
-    },
-    {
-     "title": "'7년째 공개 열애' 강타·정유미, 결혼설 제기… 왼손 약지 반지 포착",
-     "url": "https://www.hankookilbo.com/news/article/A2026121613240000946",
-     "source": "한국일보"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 4,
-   "keyword": "부천 하나은행",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "[엠빅뉴스] 입국 사흘 만의 데뷔전! 강렬했던 델라로사!!",
-     "url": "https://imnews.imbc.com/original/mbig/10002398_29041.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "새 얼굴 델라로사 12점 6리바운드…여자농구 신한은행 단독 선두",
-     "url": "https://www.yna.co.kr/view/AKR20261221166100007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "'25점차 대패' 이상범 감독 쓴소리 \"2점 성공률 30%대, 이러면 시즌 내내 힘들어→부상 복귀도 무소용\" [부천 현장]",
-     "url": "https://www.mt.co.kr/sports/2026/12/21/2026122121321947327",
-     "source": "머니투데이"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 5,
+   "rank": 6,
    "keyword": "두번째 시그널",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
-   "delta": 0,
+   "move": "down",
+   "delta": -1,
    "news": [
     {
      "title": "‘두번째 시그널’ 김혜수 흔적 없이 사라졌다",
@@ -143,14 +171,14 @@
    "safe": true
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "이차 전지",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "IT·테크",
    "emo": "💻",
-   "move": "new",
-   "delta": 0,
+   "move": "down",
+   "delta": -1,
    "news": [
     {
      "title": "경북도, 새해 AI 기반 행정·산업 혁신…2조 규모 투자금융 추진",
@@ -171,14 +199,14 @@
    "safe": true
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "강원랜드",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
-   "delta": 0,
+   "move": "down",
+   "delta": -1,
    "news": [
     {
      "title": "\"오사카 리조트 개장시 강원랜드 44만명 이탈…규제 개선 필요\"",
@@ -199,14 +227,14 @@
    "safe": true
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "지휘관",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
-   "delta": 0,
+   "move": "down",
+   "delta": -1,
    "news": [
     {
      "title": "[기고] \"부하 지적하기 겁납니다\"… 흔들리는 軍 지휘권 바로 세워야",
@@ -225,34 +253,6 @@
     }
    ],
    "safe": false
-  },
-  {
-   "rank": 9,
-   "keyword": "hlb이노베이션",
-   "traffic": "100+",
-   "label": "약 100회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "HLB이노베이션, 치료제 개발 순항…목표가↑-현대차",
-     "url": "https://www.mt.co.kr/stock/2026/12/22/2026122208205831427",
-     "source": "머니투데이"
-    },
-    {
-     "title": "HLB이노베이션, CAR-T 치료 후 재발 환자도 완전관해…혈액암 치료제 효과 기대 [Why 바이오]",
-     "url": "https://www.sedaily.com/article/20129515",
-     "source": "서울경제"
-    },
-    {
-     "title": "\"HLB이노베이션, 임상 1상 데이터 예상보다 훨씬 좋다 ... 상승 여력 62%\"",
-     "url": "https://www.hankyung.com/article/202612224492i",
-     "source": "한국경제"
-    }
-   ],
-   "safe": true
   }
  ]
 }
