@@ -1,178 +1,150 @@
 {
- "updated": "2026-12-23T11:38:00+09:00",
- "prev_updated": "2026-12-23T11:06:00+09:00",
+ "updated": "2026-12-23T17:42:00+09:00",
+ "prev_updated": "2026-12-23T11:38:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "원자력",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "기타",
-   "emo": "🔎",
+   "keyword": "권한쟁의심판",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "[인사] 한국수력원자력",
-     "url": "https://www.electimes.com/news/articleView.html?idxno=376400",
-     "source": "전기신문"
+     "title": "[속보] 헌재, 첫 재판소원서 대법원 판결 취소‥\"재판받을 권리 침해\"",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10002686_36918.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "이돈국 월성원전 신임 본부장 취임… ＂안전 최우선 가치로＂",
-     "url": "https://ujnews.co.kr/news/newsview.php?ncode=1065591635332262",
-     "source": "울산종합일보"
+     "title": "헌재, 대법 판결 취소하며 꾸짖었다... \"공정 재판 훼손\"",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296850",
+     "source": "OhmyNews"
     },
     {
-     "title": "이돈국 월성원자력본부장 취임…\"안전 최우선으로\"",
-     "url": "https://www.hankookilbo.com/news/article/A2026122210370004669",
-     "source": "한국일보"
+     "title": "헌법재판소, ‘재판소원’ 첫 인용…대법 판결 무효화했다",
+     "url": "https://news.jtbc.co.kr/article/NB12334477",
+     "source": "JTBC"
     }
    ],
-   "safe": true
+   "safe": false
   },
   {
    "rank": 2,
-   "keyword": "카를로스 카라스코",
-   "traffic": "500+",
-   "label": "약 500회 이상",
+   "keyword": "hd현대중공업",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "Morning Briefing: Carlos Carrasco Signs in Taiwan",
-     "url": "https://metsmerizedonline.com/morning-briefing-carlos-carrasco-signs-in-taiwan/",
-     "source": "Metsmerized"
+     "title": "HD현대중공업, 외국인 근로자에 성과급 등 500억원 지급",
+     "url": "http://www.haesanews.com/news/articleView.html?idxno=154166",
+     "source": "해사신문"
     },
     {
-     "title": "Former New York Yankees Player Joining New Team After 17 MLB Seasons",
-     "url": "https://heavy.com/sports/mlb/new-york-yankees/former-player-joining-new-team-17-seasons/",
-     "source": "Heavy.com"
+     "title": "HD현대중, 외국인 근로자 1인당 최대 660만원 성과·격려금 지급",
+     "url": "https://www.yna.co.kr/view/AKR20261223067700057",
+     "source": "연합뉴스"
     },
     {
-     "title": "Ex-Guardians Fan Favorite Pitcher Signing Contract in Taiwan",
-     "url": "https://sports.yahoo.com/mlb/articles/ex-guardians-fan-favorite-pitcher-211215397.html",
-     "source": "Yahoo Sports"
+     "title": "HD현대중공업, 직영 외국인 근로자 기본급 다시 올린다",
+     "url": "https://www.busan.com/view/busan/view.php?code=2026122311231567023",
+     "source": "부산일보"
     }
    ],
    "safe": true
   },
   {
    "rank": 3,
-   "keyword": "정동영",
-   "traffic": "500+",
-   "label": "약 500회 이상",
+   "keyword": "대통령",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "李대통령, 신병들 격려…\"선배 전우 헌신으로 자유·평화 누려\"",
+     "url": "https://www.yna.co.kr/view/AKR20261223092800001",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "이재명 대통령, 경기 연천 최전방 찾아 “장병 헌신 당연하게 여기지 않겠다”",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340069",
+     "source": "인천일보"
+    },
+    {
+     "title": "철저하게",
+     "url": "https://www.newsis.com/view/NISI20261223_0021578445",
+     "source": "뉴시스"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 4,
+   "keyword": "충남 혁신 도시",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "정동영 퇴임 하루만에…하나재단 홍보물서 사라진 '북향민'(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261222155051504",
+     "title": "2차 공공기관 이전 결과에 충북 중부권 '웃고' 북부권 '반발'",
+     "url": "https://www.yna.co.kr/view/AKR20261223110600064",
      "source": "연합뉴스"
     },
     {
-     "title": "남북하나재단, 한전산업개발과 탈북 위기가구 지원",
-     "url": "https://www.newspim.com/news/view/20261222001015",
-     "source": "뉴스핌"
+     "title": "충남에 공공기관 12곳 이전…환경·가족친화·국방 기능 배치",
+     "url": "https://www.ekn.kr/web/view.php?key=20261223021217303",
+     "source": "에너지경제신문"
     },
     {
-     "title": "정동영 퇴임하자 ‘북향민’도 퇴장?…하루 만에 사라진 이름",
-     "url": "https://www.mk.co.kr/news/politics/12240708",
-     "source": "매일경제"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 4,
-   "keyword": "계약직",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "down",
-   "delta": -2,
-   "news": [
-    {
-     "title": "공공기관 무기계약직 ‘복지3종’ 총인건비서 빠진다",
-     "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238377",
-     "source": "매일노동뉴스"
-    },
-    {
-     "title": "내년부터 공공기관 경영평가 때 `지방이전 노력` 들여다본다",
-     "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261223.99099007656&kid=0200",
-     "source": "국제신문"
-    },
-    {
-     "title": "내년 공공기관 총인건비 3.9%↑…통폐합 직원 최대 480만원 수당",
-     "url": "https://www.yna.co.kr/view/AKR20261223040000002",
-     "source": "연합뉴스"
+     "title": "\"올것이 왔구나\"…식약처 산하 4곳 결국 '지방행'[공공기관 이전]",
+     "url": "https://www.newsis.com/view/NISX20261223_0003921486",
+     "source": "뉴시스"
     }
    ],
    "safe": true
   },
   {
    "rank": 5,
-   "keyword": "성리",
+   "keyword": "강동윤",
    "traffic": "500+",
    "label": "약 500회 이상",
    "cat": "연예·방송",
    "emo": "🎬",
-   "move": "up",
-   "delta": 2,
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "아이돌에서 '무명전설' 정상까지…성리, 팡스타에 '새 둥지'",
-     "url": "https://www.etnews.com/20261222000401",
-     "source": "전자신문"
+     "title": "강동윤·오유진 9단 백년가약…바둑 '세계 챔피언' 부부 탄생",
+     "url": "https://www.yna.co.kr/view/AKR20261223094200007",
+     "source": "연합뉴스"
     },
     {
-     "title": "아이돌에서 트로트 왕좌까지…성리, 팡스타엔터와 손잡았다",
-     "url": "https://www.mk.co.kr/news/hot-issues/12240438",
-     "source": "매일경제"
+     "title": "바둑계 '세계 챔피언 부부' 탄생…강동윤·오유진, 내년 2월 결혼",
+     "url": "https://www.news1.kr/sports/general-sport/6396417",
+     "source": "뉴스1"
     },
     {
-     "title": "성리, 팡스타엔터테인먼트와 전속계약 체결",
-     "url": "https://www.newsis.com/view/NISX20261222_0003919777",
-     "source": "뉴시스"
+     "title": "바둑이 이어준 4년 사랑…강동윤 9단과 오유진 9단, 내년 2월 백년가약",
+     "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437074",
+     "source": "데일리스포츠한국"
     }
    ],
    "safe": true
   },
   {
    "rank": 6,
-   "keyword": "페어차일드",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "프로야구 한화, WBC 대만 대표 외야수 페어차일드 영입",
-     "url": "https://www.yna.co.kr/view/AKR20261223077600007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "20홈런 페라자도 결국 떠났다…한화의 마지막 퍼즐, 새 외국인 타자는 대체 누구?",
-     "url": "https://biz.chosun.com/sports/baseball/2026/12/23/GMYGKZTGMZRTAOJZMFTDEYJUMM/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "한화, ’대만 국가대표’ 스튜어트 페어차일드 영입",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR2026122310491734E",
-     "source": "연합뉴스TV"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 7,
-   "keyword": "헌법",
+   "keyword": "이부진",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "사회·정치",
@@ -181,103 +153,87 @@
    "delta": 0,
    "news": [
     {
-     "title": "조희대 측 \"한 나라의 최고 법관, 법정에서 공개 신문...그 자체로 부적절\"",
-     "url": "https://www.chosun.com/national/court_law/2026/12/23/24UXIDFLF5CBZDY2A5QDCYZAH4/",
-     "source": "조선일보"
+     "title": "[단독] 성년 뒤 어머니 성씨 택한 이부진 아들, 홍라희 관장이 손자에게 보낸 자필 편지 공개",
+     "url": "https://woman.chosun.com/news/articleView.html?idxno=127033",
+     "source": "여성조선"
     },
     {
-     "title": "탄핵심판 '입증계획' 제출‥'법관 증인채택' 충돌",
-     "url": "https://imnews.imbc.com/replay/2026/nw930/article/10002572_36996.html",
-     "source": "MBC 뉴스"
+     "title": "문체부, '2027 코리아그랜드세일' 개막…1천800개 기업 참여",
+     "url": "https://stock.mk.co.kr/news/view/1222396",
+     "source": "매일경제 마켓"
     },
     {
-     "title": "조희대측, 재판관 기피 고심…이해충돌 vs 심리지연 딜레마",
-     "url": "https://www.yna.co.kr/view/AKR20261223062500004",
-     "source": "연합뉴스"
+     "title": "국민의례 하는 강유정 장관과 이부진 위원장",
+     "url": "https://www.newsis.com/view/NISI20261223_0002328250",
+     "source": "뉴시스"
     }
    ],
    "safe": false
   },
   {
-   "rank": 8,
-   "keyword": "박유천",
-   "traffic": "200+",
-   "label": "약 200회 이상",
+   "rank": 7,
+   "keyword": "이찬진",
+   "traffic": "100+",
+   "label": "약 100회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
+   "news": [],
+   "safe": true
+  },
+  {
+   "rank": 8,
+   "keyword": "닛케이 평균주가",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "경제·재테크",
+   "emo": "💰",
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "'국내 활동 중단' 박유천, 얼굴 좋아졌네…일본서 근황 전해",
-     "url": "https://www.newsis.com/view/NISX20261222_0003918670",
+     "title": "日 증시, 반도체주 약세에 일제히 하락…닛케이 1.34%↓",
+     "url": "https://www.newsis.com/view/NISX20261223_0003921500",
      "source": "뉴시스"
     },
     {
-     "title": "한국어만 쏙 뺐다..박유천, 기모노 입고 日활동하더니 영어·일본어로 인사",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/22/GE3DSYLDGQZTOZTFGNRTIYRYGQ/",
-     "source": "Chosunbiz"
+     "title": "대만 3%대 급락·홍콩 2%대 급등…엇갈린 亞 증시[Asia오전]",
+     "url": "https://www.mt.co.kr/world/2026/12/23/2026122311343195102",
+     "source": "머니투데이"
     },
     {
-     "title": "박유천, 유덕화는 알아보려나? 16년 전 장발 때도 이마는 훤했네",
-     "url": "https://www.mk.co.kr/news/entertain/12240195",
-     "source": "매일경제"
+     "title": "아시아증시, 반도체 규제 후폭풍 탓 혼조⋯日 닛케이 1.3%↓",
+     "url": "https://www.etoday.co.kr/news/view/2664737",
+     "source": "이투데이"
     }
    ],
    "safe": true
   },
   {
    "rank": 9,
-   "keyword": "청년미래적금",
-   "traffic": "200+",
-   "label": "약 200회 이상",
+   "keyword": "입원",
+   "traffic": "100+",
+   "label": "약 100회 이상",
    "cat": "사회·정치",
    "emo": "📰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "청년미래적금, 내년부터 모든 청년 가입…기여금도 더 준다 [2027 경제정책]",
-     "url": "https://biz.sbs.co.kr/article/20000354290",
-     "source": "SBS Biz"
+     "title": "'징역 20년' 홍콩 반중인사 지미 라이 입원…美·英 \"석방해야\"(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261223117652083",
+     "source": "연합뉴스"
     },
     {
-     "title": "[2027 경제정책] 조선업 AI 전환에 1.4조 투입…제조업 혁신만이 살길",
-     "url": "https://www.newspim.com/news/view/20261221000949",
-     "source": "뉴스핌"
+     "title": "홍콩 반중 언론인 지미 라이 병원 이송…영국 정부 “조속히 석방해야”",
+     "url": "https://www.khan.co.kr/article/202612231552001",
+     "source": "경향신문"
     },
     {
-     "title": "[2027년 경제정책] 청년적금 소득 문턱 없애고 아이 자립자금에 年 120만원 보탠다",
-     "url": "https://www.viva100.com/article/20261222500319",
-     "source": "브릿지경제"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 10,
-   "keyword": "케이크",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "down",
-   "delta": -4,
-   "news": [
-    {
-     "title": "세븐일레븐, 1~2인 가구 겨냥 소용량 크리스마스 케이크 판매 실시",
-     "url": "https://www.etnews.com/20261223000059",
-     "source": "전자신문"
-    },
-    {
-     "title": "만년설 딸기로 쌓은 트리… 달콤한 연말 보내요",
-     "url": "https://www.chosun.com/special/special_section/2026/12/23/2QJ7ZAW2MJF67L3JF7UA5UR6HQ/",
-     "source": "조선일보"
-    },
-    {
-     "title": "‘1만원 미만 vs 11만원대’… 성탄절 케이크도 양극화",
-     "url": "https://www.donga.com/news/Economy/article/all/20261221/135241628/2",
-     "source": "동아일보"
+     "title": "美, 지미 라이 '인도적 가석방' 촉구…中 \"수감자 동등 대우\"(종합)",
+     "url": "https://www.news1.kr/world/northeast-asia/6396965",
+     "source": "뉴스1"
     }
    ],
    "safe": true
