@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-25T00:46:00+09:00",
- "prev_updated": "2026-12-24T19:05:00+09:00",
+ "updated": "2026-12-25T02:12:00+09:00",
+ "prev_updated": "2026-12-25T00:46:00+09:00",
  "items": [
   {
    "rank": 1,
    "keyword": "이상민",
    "traffic": "10000+",
    "label": "약 1만 회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "new",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -18,9 +18,9 @@
      "source": "주간경향"
     },
     {
-     "title": "이상민, 이혜영과의 40억 논란 종결 선언…\"지난 20년 부정당할 수 없어\"",
-     "url": "https://www.newsis.com/view/NISX20261224_0003923706",
-     "source": "뉴시스"
+     "title": "이상민, 채권자들 직접 만났다⋯이혜영 40억 대위변제 주장에 \"그런 사실 없다\"",
+     "url": "https://www.etoday.co.kr/news/view/2665300",
+     "source": "이투데이"
     },
     {
      "title": "'이상민 빚 대위변제' 이헤영, 외통수 제대로 걸렸다..증명 또는 시청자 기만 '갈림길' [핫피플]",
@@ -28,16 +28,16 @@
      "source": "미주중앙일보"
     }
    ],
-   "safe": false
+   "safe": true
   },
   {
    "rank": 2,
    "keyword": "서장훈",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -60,53 +60,13 @@
   },
   {
    "rank": 3,
-   "keyword": "단발",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [],
-   "safe": true
-  },
-  {
-   "rank": 4,
-   "keyword": "유럽 중앙은행",
+   "keyword": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
    "traffic": "500+",
    "label": "약 500회 이상",
-   "cat": "IT·테크",
-   "emo": "💻",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "“현금 챙겨두세요” 잇단 권고…AI 개발자들은 땅속으로? [핫클립]",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8747594",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "AI 해킹에 현금 챙기라는 유럽 … '지갑 없는 한국'의 금융망은 안전한가",
-     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450198.html",
-     "source": "뉴데일리 경제"
-    },
-    {
-     "title": "캐나다 정부가 시민들에게 '현금 보유' 당부하는 이유",
-     "url": "https://www.bbc.com/korean/articles/crvggldj382po",
-     "source": "BBC"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 5,
-   "keyword": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
-   "traffic": "200+",
-   "label": "약 200회 이상",
    "cat": "연예·방송",
    "emo": "🎬",
-   "move": "new",
-   "delta": 0,
+   "move": "up",
+   "delta": 2,
    "news": [
     {
      "title": "[잇슈 컬처] 성시경, 오늘 발라드 신곡 발표…팬들 “크리스마스 선물”",
@@ -127,36 +87,92 @@
    "safe": true
   },
   {
-   "rank": 6,
-   "keyword": "나홀로집에2",
+   "rank": 4,
+   "keyword": "유럽 중앙은행",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "경제·재테크",
+   "emo": "💰",
+   "move": "same",
+   "delta": 0,
+   "news": [
+    {
+     "title": "“현금 챙겨두세요” 잇단 권고…AI 개발자들은 땅속으로? [핫클립]",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8747594",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "해킹에 금융망 마비될라…캐나다 ATM서 소액권 인출 늘어",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02109046645681800",
+     "source": "마켓인"
+    },
+    {
+     "title": "세계 곳곳 사이버 공격에 은행·마트 마비… \"집에 비상용 현금 보관하라\"",
+     "url": "https://www.chosun.com/international/international_general/2026/12/23/NJN64DUKLFGURONGSEOKQOEPLI/",
+     "source": "조선일보"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 5,
+   "keyword": "fc온라인",
    "traffic": "200+",
    "label": "약 200회 이상",
+   "cat": "스포츠",
+   "emo": "⚾",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "FC온라인, 서비스 종료 우려에 운영진까지 나섰으나... 차가운 시선은 계속",
+     "url": "https://www.ggilbo.com/news/articleView.html?idxno=1200731",
+     "source": "금강일보"
+    },
+    {
+     "title": "넥슨, 대한축구협회와 공식 파트너십 2030년까지 연장… 국가대표팀 라이선스 확보",
+     "url": "https://www.osen.co.kr/article/G1112927098",
+     "source": "OSEN"
+    },
+    {
+     "title": "넥슨ㆍ대한축구협회 동행 이어간다⋯국가대표팀 IP 2030년까지 활용",
+     "url": "https://www.etoday.co.kr/news/view/2663961",
+     "source": "이투데이"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 6,
+   "keyword": "천천히 강렬하게 파트3",
+   "traffic": "100+",
+   "label": "약 100회 이상",
    "cat": "연예·방송",
    "emo": "🎬",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "크리스마스는 ‘나홀로 집에’... 36년째 함께하는 케빈",
-     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/24/Q3IJJUMMSBFH3AEUSPIIIISX54/",
-     "source": "조선일보"
+     "title": "‘천천히 강렬하게’, 이 시대는 강한 이야기가 필요한 시대인가",
+     "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339307",
+     "source": "미디어오늘"
     },
     {
-     "title": "크리스마스 영화 편성표…‘나 홀로 집에’ OCN 방송",
-     "url": "https://www.jejutwn.com/news/article.html?no=465882",
-     "source": "제주교통복지신문"
+     "title": "송혜교♥공유, 첫 키스신 비하인드 직접 보니..박력 포옹 일사천리(넷플릭스 코리아)",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/23/GA2DOYZXMQ4GCYLDGIZWEMBQME/",
+     "source": "Chosunbiz"
     },
     {
-     "title": "‘나 홀로 집에’ 케빈 털모자, 경매가1억3000만 원 낙찰",
-     "url": "https://sports.donga.com/ent/article/all/20261223/135254316/1",
-     "source": "스포츠동아"
+     "title": "'천천히 강렬하게', 공개 2주차에도 2위…시청자 빨아 당기지 못했다",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906668",
+     "source": "SBS 뉴스"
     }
    ],
    "safe": true
   },
   {
    "rank": 7,
-   "keyword": "소방",
+   "keyword": "에어버스 a321neo",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "기타",
@@ -165,32 +181,60 @@
    "delta": 0,
    "news": [
     {
-     "title": "\"국민 생명·재산 지킨다\"…전남광주시 새내기 소방관 155명 졸업식 - 보도자료 | 기사",
-     "url": "https://news.tf.co.kr/read/releasecopy/2405511.htm",
-     "source": "더팩트"
+     "title": "Magnifica Air: Luxury Airline Plans, Fleet and Launch Date",
+     "url": "https://migflug.com/afterburner/de/magnifica-air-luxury-airline-airbus-a220-a321neo-launch-2027-2028-private-class/",
+     "source": "MiGFlug"
     },
     {
-     "title": "전남광주통합특별시 소방학교, 신임 소방관 155명 배출",
-     "url": "https://www.thepowernews.co.kr/view.php?ud=202612241705308683caa2b7671d_7",
-     "source": "m.thepowernews.co.kr"
+     "title": "United Airlines to debut luxe new 'Coastliner' plane just after the holidays",
+     "url": "https://thepointsguy.com/news/united-airlines-airbus-a321-coastliner-plane-debut-set",
+     "source": "The Points Guy"
     },
     {
-     "title": "전남광주 새내기 소방관 155명 \"시민 생명 지킨다\" 엄숙 선서",
-     "url": "https://www.news1.kr/local/gwangju-jeonnam/6398492",
-     "source": "뉴스1"
+     "title": "United Unveils New Coastliner Plane With Lie Flat Seats Bigger Screens And Self Serve Bar",
+     "url": "https://newjersey.news12.com/2026/12/18/united-unveils-new-coastliner-plane-with-lie-flat-seats-bigger-screens-and-self-serve-bar/42jT8wy2rAcBDchr5Jym7I",
+     "source": "News12 | New Jersey"
     }
    ],
    "safe": true
   },
   {
    "rank": 8,
+   "keyword": "소방",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "down",
+   "delta": -1,
+   "news": [
+    {
+     "title": "세종 소방관 2명, 특별성과 포상금 1천만원 공동모금회에 기부",
+     "url": "https://www.yna.co.kr/view/AKR20261224121200063",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "세종소방관 2명, 포상금 전액 기부…취약계층 화재 예방",
+     "url": "https://www.newspim.com/news/view/20261224000952",
+     "source": "뉴스핌"
+    },
+    {
+     "title": "세종소방, 취약계층 안전 강화에 특별성과 포상금 기부 ‘훈훈’",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3460530",
+     "source": "천지일보"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 9,
    "keyword": "중소벤처기업진흥공단",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "사회·정치",
    "emo": "📰",
-   "move": "new",
-   "delta": 0,
+   "move": "down",
+   "delta": -1,
    "news": [],
    "safe": true
   }
