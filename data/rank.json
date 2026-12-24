@@ -1,236 +1,68 @@
 {
- "updated": "2026-12-24T19:05:00+09:00",
- "prev_updated": "2026-12-24T11:49:00+09:00",
+ "updated": "2026-12-25T00:46:00+09:00",
+ "prev_updated": "2026-12-24T19:05:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "경찰",
-   "traffic": "5000+",
-   "label": "약 5,000회 이상",
+   "keyword": "이상민",
+   "traffic": "10000+",
+   "label": "약 1만 회 이상",
    "cat": "사회·정치",
    "emo": "📰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "경찰, 故조석래 회장 사망 연관 서울대병원 의사 살인 혐의 수사",
-     "url": "https://www.yna.co.kr/view/AKR20261224098000004",
-     "source": "연합뉴스"
+     "title": "이상민 “채권자들에 확인, 7~8년 누군가 묵묵히 저의 채무 대위변제한 사실 없어”",
+     "url": "https://weekly.khan.co.kr/article/202612241944001",
+     "source": "주간경향"
     },
     {
-     "title": "'숙환 별세'조석래 효성 명예회장 살해 의혹",
-     "url": "https://www.fnnews.com/news/202612241837577328",
-     "source": "파이낸셜뉴스"
+     "title": "이상민, 이혜영과의 40억 논란 종결 선언…\"지난 20년 부정당할 수 없어\"",
+     "url": "https://www.newsis.com/view/NISX20261224_0003923706",
+     "source": "뉴시스"
     },
     {
-     "title": "서울대병원 의료진, 효성그룹 조석래 명예회장 살인 혐의 입건",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10002969_36918.html",
-     "source": "MBC 뉴스"
+     "title": "'이상민 빚 대위변제' 이헤영, 외통수 제대로 걸렸다..증명 또는 시청자 기만 '갈림길' [핫피플]",
+     "url": "https://www.koreadaily.com/article/20261224031307577",
+     "source": "미주중앙일보"
     }
    ],
    "safe": false
   },
   {
    "rank": 2,
-   "keyword": "나솔",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
-   "cat": "연예·방송",
-   "emo": "🎬",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "[속보] '나솔' 32기 옥순♥광수, 오늘(24일) 재혼..\"또 실패할 순 없기에\"",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/24/MMZDGZRTGIYTMYJXGJRDENBSGE/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "[엔터, 지금 뉴시스]결혼·임신·대수술…크리스마스이브 달군 스타들",
-     "url": "https://www.newsis.com/view/NISX20261224_0003923510",
-     "source": "뉴시스"
-    },
-    {
-     "title": "\"실패를 또 할 수는 없기에\"…'나는 솔로' 32기 옥순♥광수 결혼 발표",
-     "url": "https://www.ajunews.com/view/20261224143949284",
-     "source": "아주경제"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 3,
-   "keyword": "가비",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
-   "cat": "연예·방송",
-   "emo": "🎬",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
-     "url": "https://www.yna.co.kr/view/AKR20261224161700005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "가비, 3세 연하 가수 로브와 결혼 발표…2세 임신까지 겹경사",
-     "url": "https://www.donga.com/news/Entertainment/article/all/20261224/135264385/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "'3살 연하♥' 가비, 크리스마스 전날 깜짝 임신 발표 \"제가 아기가 생겼어요\"",
-     "url": "https://biz.chosun.com/entertainment/tv/2026/12/24/MFSDQYZYGEYGKZJTMMZWIMDBGM/",
-     "source": "Chosunbiz"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 4,
-   "keyword": "시위",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "‘출근길 서강대교 고공 시위’ 50대 남성 구속",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747524",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "'출근길 서강대교 고공 시위' 50대 남성 구속영장",
-     "url": "https://www.yna.co.kr/view/AKR20261223175000004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "\"윤석열 복귀\" 서강대교 고공시위자 경찰 이송…5시간 만에 차량통제 해제",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261221135907KZG",
-     "source": "연합뉴스TV"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 5,
-   "keyword": "kf-21 보라매",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "IT·테크",
-   "emo": "💻",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "KF-21 전투기, ‘미국산 심장’에 발목 잡히나…트럼프가 수출 반대할 가능성 [밀리터리+]",
-     "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261223601020",
-     "source": "나우뉴스"
-    },
-    {
-     "title": "KAI, 내년 동남아·중동 수출 집중..KF-21 해외진출 시험대",
-     "url": "https://www.fnnews.com/news/202612231456135626",
-     "source": "파이낸셜뉴스"
-    },
-    {
-     "title": "스텔스 못 만들어도 괜찮다?…드론 시대, 한국 전투기엔 기회 [Focus 인사이드]",
-     "url": "https://www.koreadaily.com/article/20261223120051639",
-     "source": "미주중앙일보"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 6,
-   "keyword": "옌스 카스트로프",
-   "traffic": "500+",
-   "label": "약 500회 이상",
+   "keyword": "서장훈",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "독일에 옌스 이어 또 한 명 '韓계 유망주' 있었다! 뮌헨 19세 공격수, 네덜란드 진출 추진…위트레흐트 입단 테스트→리버풀전 풀타임",
-     "url": "https://sports.news.nate.com/view/20261223n20102",
-     "source": "네이트"
+     "title": "출산 당일에도 외도 상대 찾은 남편…서장훈 분노 (이숙캠)",
+     "url": "https://sports.donga.com/ent/article/all/20261224/135260512/1",
+     "source": "스포츠동아"
     },
     {
-     "title": "‘접기의 달인’으로 돌아온 황희찬의 부활 찬가",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8744619",
-     "source": "KBS 뉴스"
+     "title": "'이혼숙려캠프' 규칙 부부, 임신 중 외도에 만취 폭행까지",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3792589",
+     "source": "국제뉴스"
     },
     {
-     "title": "‘황소’가 살아났다",
-     "url": "https://www.donga.com/news/Sports/article/all/20261222/135242372/2",
-     "source": "동아일보"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 7,
-   "keyword": "고경표",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "연예·방송",
-   "emo": "🎬",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "공소청, 음주운전하다 청소차 들이받은 배우 고경표 약식기소",
-     "url": "https://www.yna.co.kr/view/AKR20261224117300004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "공소청, ’만취운전’ 고경표 약식기소…벌금형 청구",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261224184633G68",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "공소청, ‘만취 운전’ 고경표 약식기소…사고 한 달 만",
-     "url": "https://www.mk.co.kr/news/hot-issues/12242360",
-     "source": "매일경제"
+     "title": "아내 출산일에 외도한 남편 난동 \"너 때문에 그녀랑 연락 안 돼\" ('이혼숙려캠프')",
+     "url": "https://www.koreadaily.com/article/20261223160629022",
+     "source": "미주중앙일보"
     }
    ],
    "safe": false
   },
   {
-   "rank": 8,
-   "keyword": "고등법원 판사",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "‘전국 최대’ 서울중앙지법 “탄핵 유감”…고법 판사 첫 사직",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746765",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "법원장·고법판사 잇단 사의…'曺 탄핵' 속 재판 업무 부담 가중 우려",
-     "url": "https://www.newspim.com/news/view/20261224000903",
-     "source": "뉴스핌"
-    },
-    {
-     "title": "국회 증인 지목 부장판사도 사직서 제출… 재판연구관 출신 3명 사의",
-     "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231654",
-     "source": "법률신문"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 9,
-   "keyword": "대한민국의 전시작전권 전환",
-   "traffic": "200+",
-   "label": "약 200회 이상",
+   "rank": 3,
+   "keyword": "단발",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
@@ -239,8 +71,92 @@
    "safe": true
   },
   {
-   "rank": 10,
-   "keyword": "당진시",
+   "rank": 4,
+   "keyword": "유럽 중앙은행",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "IT·테크",
+   "emo": "💻",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "“현금 챙겨두세요” 잇단 권고…AI 개발자들은 땅속으로? [핫클립]",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8747594",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "AI 해킹에 현금 챙기라는 유럽 … '지갑 없는 한국'의 금융망은 안전한가",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450198.html",
+     "source": "뉴데일리 경제"
+    },
+    {
+     "title": "캐나다 정부가 시민들에게 '현금 보유' 당부하는 이유",
+     "url": "https://www.bbc.com/korean/articles/crvggldj382po",
+     "source": "BBC"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 5,
+   "keyword": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "연예·방송",
+   "emo": "🎬",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "[잇슈 컬처] 성시경, 오늘 발라드 신곡 발표…팬들 “크리스마스 선물”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8747069",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "성시경, 겨울 감성 발라드 발매…싱어송라이터 적재 작곡 참여",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907607",
+     "source": "SBS 뉴스"
+    },
+    {
+     "title": "성시경, 24일 감성 발라드로 컴백…발라드 황태자의 귀환",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261223/135252824/1",
+     "source": "동아일보"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 6,
+   "keyword": "나홀로집에2",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "연예·방송",
+   "emo": "🎬",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "크리스마스는 ‘나홀로 집에’... 36년째 함께하는 케빈",
+     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/24/Q3IJJUMMSBFH3AEUSPIIIISX54/",
+     "source": "조선일보"
+    },
+    {
+     "title": "크리스마스 영화 편성표…‘나 홀로 집에’ OCN 방송",
+     "url": "https://www.jejutwn.com/news/article.html?no=465882",
+     "source": "제주교통복지신문"
+    },
+    {
+     "title": "‘나 홀로 집에’ 케빈 털모자, 경매가1억3000만 원 낙찰",
+     "url": "https://sports.donga.com/ent/article/all/20261223/135254316/1",
+     "source": "스포츠동아"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 7,
+   "keyword": "소방",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "기타",
@@ -249,21 +165,33 @@
    "delta": 0,
    "news": [
     {
-     "title": "당진시의회, 제132회 제2차 정례회 마무리…내년 본예산 1조 5,555억 원 확정",
-     "url": "https://www.anewsa.com/detail.php?number=3231910",
-     "source": "아시아뉴스통신"
+     "title": "\"국민 생명·재산 지킨다\"…전남광주시 새내기 소방관 155명 졸업식 - 보도자료 | 기사",
+     "url": "https://news.tf.co.kr/read/releasecopy/2405511.htm",
+     "source": "더팩트"
     },
     {
-     "title": "'원칙'이냐 '민심'이냐....지원금 30만원 표결 앞둔 국힘의 딜레마",
-     "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2456975",
-     "source": "충청일보"
+     "title": "전남광주통합특별시 소방학교, 신임 소방관 155명 배출",
+     "url": "https://www.thepowernews.co.kr/view.php?ud=202612241705308683caa2b7671d_7",
+     "source": "m.thepowernews.co.kr"
     },
     {
-     "title": "경제회복지원금에 발목 잡힌 당진시 본예산안, 24일 결론날까?",
-     "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=458162",
-     "source": "굿모닝충청"
+     "title": "전남광주 새내기 소방관 155명 \"시민 생명 지킨다\" 엄숙 선서",
+     "url": "https://www.news1.kr/local/gwangju-jeonnam/6398492",
+     "source": "뉴스1"
     }
    ],
+   "safe": true
+  },
+  {
+   "rank": 8,
+   "keyword": "중소벤처기업진흥공단",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
+   "news": [],
    "safe": true
   }
  ]
