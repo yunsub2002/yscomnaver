@@ -1,61 +1,45 @@
 {
- "updated": "2026-12-26T00:48:00+09:00",
- "prev_updated": "2026-12-25T19:12:00+09:00",
+ "updated": "2026-12-26T02:37:00+09:00",
+ "prev_updated": "2026-12-26T00:48:00+09:00",
  "items": [
   {
    "rank": 1,
    "keyword": "시가총액",
-   "traffic": "500+",
-   "label": "약 500회 이상",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
    "cat": "경제·재테크",
    "emo": "💰",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
-     "title": "2026년 격동의 코스피…작년 주도주 '조방원' 지고, 금융주는 버텼다",
-     "url": "https://www.hankyung.com/article/202612102543i",
-     "source": "한국경제"
+     "title": "앤트로픽 상장후 최고가…스페이스X 시총 턱밑 추격",
+     "url": "https://www.yna.co.kr/view/AKR20261225005300009",
+     "source": "연합뉴스"
     },
     {
-     "title": "반년새 3145兆 증발… 개미들 웃다 울었다",
-     "url": "https://www.chosun.com/economy/stock-finance/2026/12/26/Y7IDY3FZKVE2TPXTG5FHXJZ5Y4/",
-     "source": "조선일보"
+     "title": "앤트로픽 상장 후 최고가…21일 나스닥100 지수 편입 뒤 변동성 확대",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8748080",
+     "source": "KBS 뉴스"
     },
     {
-     "title": "[2026 리와인드] 금투(증권·운용·가상자산)업계 10대뉴스",
-     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318269",
-     "source": "스트레이트뉴스"
+     "title": "앤스로픽, 개장 전 상승…'재귀적 자기개선'의 역량 확대 '긍정적'",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=05149606645681800",
+     "source": "마켓인"
     }
    ],
    "safe": true
   },
   {
    "rank": 2,
-   "keyword": "성심당",
-   "traffic": "500+",
-   "label": "약 500회 이상",
+   "keyword": "대한민국",
+   "traffic": "200+",
+   "label": "약 200회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
-   "news": [
-    {
-     "title": "“큰돈 마다치 않는 한국인들”…성심당 ‘딸기시루 대란’ [잇슈 키워드]",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8747070",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "\"추워도 이건 꼭 사야죠\"…크리스마스 새벽 2시부터 '북새통'",
-     "url": "https://www.hankyung.com/article/2026122522267",
-     "source": "한국경제"
-    },
-    {
-     "title": "\"대전의 엔비디아, 성심당\" 4만9000원짜리 케이크에 20만원 요구…대만도 주목",
-     "url": "https://www.fnnews.com/news/202612231917249393",
-     "source": "파이낸셜뉴스"
-    }
-   ],
+   "news": [],
    "safe": true
   },
   {
@@ -65,7 +49,7 @@
    "label": "약 200회 이상",
    "cat": "연예·방송",
    "emo": "🎬",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -88,28 +72,28 @@
   },
   {
    "rank": 4,
-   "keyword": "천천히 강렬 하게",
+   "keyword": "배준호",
    "traffic": "200+",
    "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
+   "cat": "스포츠",
+   "emo": "⚾",
+   "move": "up",
+   "delta": 5,
    "news": [
     {
-     "title": "시대극 싫어해도 빠지게 된다 ‘천천히 강렬하게’, “제목다운 작품”",
-     "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339339",
-     "source": "미디어오늘"
+     "title": "EPL, 5대 축구 리그 중 유일하게 크리스마스에도 쉬지 않는다?",
+     "url": "https://www.donga.com/news/Inter/article/all/20261225/135266433/1",
+     "source": "동아일보"
     },
     {
-     "title": "“갈데까지 가보자”…‘천강’으로 부활한 공유의 힘",
-     "url": "https://www.munhwa.com/article/11641202",
-     "source": "문화일보"
+     "title": "'성탄절 연휴' 축구 파티…배준호·백승호·엄지성, 英 박싱데이 출격[주목! 이 종목]",
+     "url": "https://www.newsis.com/view/NISX20261224_0003923399",
+     "source": "뉴시스"
     },
     {
-     "title": "공유, 송혜교 진짜 여친처럼 챙기네..추울까봐 난로도 샀다 '스윗' [핫피플]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/23/GE4TGY3DMIZWMYRUGNSTKMTEGA/",
-     "source": "Chosunbiz"
+     "title": "\"계약 1년 반 남았는데 빨리 붙잡아라\" 英 BBC, 엄지성 재계약 촉구… '126G 경쟁자' 밀어낸 24세의 반란",
+     "url": "https://www.fnnews.com/news/202612240558555611",
+     "source": "파이낸셜뉴스"
     }
    ],
    "safe": true
@@ -121,7 +105,7 @@
    "label": "약 200회 이상",
    "cat": "연예·방송",
    "emo": "🎬",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -149,22 +133,22 @@
    "label": "약 200회 이상",
    "cat": "연예·방송",
    "emo": "🎬",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
-     "title": "성시경 - 사랑이 눈에 보이는 것보다 가까이 있음 | KBS 261225 방송",
-     "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026206997-01-000_MFSC17&program_code=T2022-1011&program_id=PS-2026206997-01-000&section_code=04&broadcast_complete_yn=N&section_id=16480",
+     "title": "신승훈 X 성시경 - Silver Bells | KBS 261225 방송",
+     "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026206997-01-000_MFSC16&program_code=T2022-1011&program_id=PS-2026206997-01-000&section_code=04&broadcast_complete_yn=N&section_id=16480",
      "source": "대한민국 대표 공영미디어 KBS"
     },
     {
-     "title": "'59세' 신승훈, 솔로탈출? \"자기야, 보고있지?\" 카메라 향해 깜짝 영상편지 '반전'",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/GI4DOOJXMQZDMNJXGI2GKOBWHE/",
+     "title": "\"꼴보기 싫어\" 로이킴, 장발→'미사' 소지섭 충격 변신..규현도 졌다? ('고막남친')",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/MMZDGMJWMI4DMMZQGEYGKZTFHA/",
      "source": "Chosunbiz"
     },
     {
-     "title": "'충격 장발' 로이킴, 이번엔 파격 시스루..성시경 “남자 흉부 가까이 처음” (고막남친)",
-     "url": "https://www.koreadaily.com/article/20261225060134589",
+     "title": "'59세' 신승훈, 솔로탈출? \"자기야, 보고있지?\" 카메라 향해 깜짝 영상편지 '반전'",
+     "url": "https://www.koreadaily.com/article/20261225063437448",
      "source": "미주중앙일보"
     }
    ],
@@ -177,7 +161,7 @@
    "label": "약 200회 이상",
    "cat": "스포츠",
    "emo": "⚾",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -200,56 +184,56 @@
   },
   {
    "rank": 8,
-   "keyword": "유로",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "날씨·생활",
-   "emo": "🌤",
+   "keyword": "삼성전기",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "경제·재테크",
+   "emo": "💰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
-     "url": "https://www.yna.co.kr/view/AKR20261225016900009",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "美달러화 올해 8% 넘게 상승…4년 만에 최대 강세",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04273846645681800",
-     "source": "마켓인"
-    },
-    {
-     "title": "\"유로·엔화도 맥 못 췄는데\"…달러 강세 속 원화의 반전",
-     "url": "https://www.hankyung.com/article/2026122518987",
+     "title": "[단독] 삼성전기, 부산 MLCC 공장에 8000억 투자…AI·전장 수요 대응",
+     "url": "https://www.hankyung.com/article/202612251927i",
      "source": "한국경제"
+    },
+    {
+     "title": "[마감분석] 삼성전기 1.18% 상승한 94만원에 거래 마감",
+     "url": "https://news.jkn.co.kr/post/1193146",
+     "source": "재경일보"
+    },
+    {
+     "title": "\"삼전 2배·하닉 4배 오를 때 삼성전기는 8~9배\"…대형주 1픽 꼽힌 이유는",
+     "url": "https://www.newsis.com/view/NISX20261216_0003911398",
+     "source": "뉴시스"
     }
    ],
    "safe": true
   },
   {
    "rank": 9,
-   "keyword": "배준호",
+   "keyword": "이선민",
    "traffic": "100+",
    "label": "약 100회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
+   "cat": "기타",
+   "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "EPL, 5대 축구 리그 중 유일하게 크리스마스에도 쉬지 않는다?",
-     "url": "https://www.donga.com/news/Inter/article/all/20261225/135266433/1",
-     "source": "동아일보"
+     "title": "\"모발 이식 5일차\" 이선민, 모자 탈출→구성환도 타투 고백",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/MM3GMNBSGZTDQMTEMZRWIOBUGQ/",
+     "source": "Chosunbiz"
     },
     {
-     "title": "'성탄절 연휴' 축구 파티…배준호·백승호·엄지성, 英 박싱데이 출격[주목! 이 종목]",
-     "url": "https://www.newsis.com/view/NISX20261224_0003923399",
-     "source": "뉴시스"
+     "title": "\"고기보다 해물♥\" 구성환, 반전 고백에 기안84 황당 ('나혼산')",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/GNSTGM3CME2TGMZWMMZWGY3EHE/",
+     "source": "Chosunbiz"
     },
     {
-     "title": "\"계약 1년 반 남았는데 빨리 붙잡아라\" 英 BBC, 엄지성 재계약 촉구… '126G 경쟁자' 밀어낸 24세의 반란",
-     "url": "https://www.fnnews.com/news/202612240558555611",
-     "source": "파이낸셜뉴스"
+     "title": "‘나 혼자 산다’ 구성환·김신영·이선민 재회…성탄절에 펼쳐진 역대급 먹방",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=855076",
+     "source": "제민일보"
     }
    ],
    "safe": true
@@ -261,7 +245,7 @@
    "label": "약 100회 이상",
    "cat": "사회·정치",
    "emo": "📰",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
