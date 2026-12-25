@@ -1,72 +1,16 @@
 {
- "updated": "2026-12-25T11:40:00+09:00",
- "prev_updated": "2026-12-25T07:44:00+09:00",
+ "updated": "2026-12-25T11:59:00+09:00",
+ "prev_updated": "2026-12-25T11:40:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "탁구",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "94세에 세계 탁구 준우승… 그런데 요즘 더 좋은 건 ‘신혼생활’",
-     "url": "https://www.chosun.com/sports/sports_general/2026/12/25/UOEXNDAQHVF7JCXI446XN5MV24/",
-     "source": "조선일보"
-    },
-    {
-     "title": "신유빈·임종훈, 종합탁구선수권 출격…혼합복식 2연패 도전",
-     "url": "https://www.etoday.co.kr/news/view/2664449",
-     "source": "이투데이"
-    },
-    {
-     "title": "대한민국 탁구 최강자를 가린다…제80회 전국종합탁구선수권 23일 개막",
-     "url": "https://www.youthassembly.kr/news/1079573",
-     "source": "유스연합"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 2,
-   "keyword": "이규한",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
-   "cat": "연예·방송",
-   "emo": "🎬",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "이규한 “난 루틴 정확한 사람”…솔비와 극과 극 아침",
-     "url": "https://www.donga.com/news/Entertainment/article/all/20261224/135264939/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "46세 이규한♥42세 솔비, 결혼 전부터 양가 2세 압박… “벌써 기도 들어가셔”",
-     "url": "https://www.sedaily.com/article/20130846",
-     "source": "서울경제"
-    },
-    {
-     "title": "'끼리끼리2' 솔비·이규한, 양가 어머니와 이시가키 여행 시작",
-     "url": "https://enter.etoday.co.kr/news/view/307140",
-     "source": "비즈엔터"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 3,
    "keyword": "주거",
-   "traffic": "500+",
-   "label": "약 500회 이상",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
    "cat": "사회·정치",
    "emo": "📰",
-   "move": "new",
-   "delta": 0,
+   "move": "up",
+   "delta": 2,
    "news": [
     {
      "title": "인천시·iH 광역주거복지센터, 주거복지 발전 공로 국토부 장관 표창",
@@ -87,14 +31,42 @@
    "safe": false
   },
   {
-   "rank": 4,
+   "rank": 2,
+   "keyword": "탁구",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "스포츠",
+   "emo": "⚾",
+   "move": "down",
+   "delta": -1,
+   "news": [
+    {
+     "title": "94세에 세계 탁구 준우승… 그런데 요즘 더 좋은 건 ‘신혼생활’",
+     "url": "https://www.chosun.com/sports/sports_general/2026/12/25/UOEXNDAQHVF7JCXI446XN5MV24/",
+     "source": "조선일보"
+    },
+    {
+     "title": "94세 차윤 전 교수 세계 탁구 준우승…소통과 나눔 실천",
+     "url": "https://news.jkn.co.kr/post/1195455",
+     "source": "재경일보"
+    },
+    {
+     "title": "신유빈·임종훈, 종합탁구선수권 출격…혼합복식 2연패 도전",
+     "url": "https://www.etoday.co.kr/news/view/2664449",
+     "source": "이투데이"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 3,
    "keyword": "해군 부사관",
    "traffic": "500+",
    "label": "약 500회 이상",
    "cat": "날씨·생활",
    "emo": "🌤",
-   "move": "new",
-   "delta": 0,
+   "move": "up",
+   "delta": 1,
    "news": [
     {
      "title": "해군 부사관 124명 임관…쌍둥이 자매 동반입대·재입대자 눈길",
@@ -102,42 +74,70 @@
      "source": "연합뉴스"
     },
     {
-     "title": "[포토뉴스] “해군의 숭고한 사명을 가슴 깊이 새긴다”",
-     "url": "https://mobile.busan.com/view/busan/view.php?code=2026122415454078606",
-     "source": "부산일보"
-    },
-    {
      "title": "[포토뉴스]쌍둥이 자매, 나란히 해군 부사관 임관",
      "url": "https://www.khan.co.kr/article/20261224211200A",
      "source": "경향신문"
+    },
+    {
+     "title": "[포토뉴스] “해군의 숭고한 사명을 가슴 깊이 새긴다”",
+     "url": "https://mobile.busan.com/view/busan/view.php?code=2026122415454078606",
+     "source": "부산일보"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 4,
+   "keyword": "차승원",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "연예·방송",
+   "emo": "🎬",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "설현도 보고 입틀막! 차승원의 [1등 제육볶음]👍 고추장 없이 양념 20겹 입힌 극한의 레이어드 | KBS 261224 방송",
+     "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026232547-01-000_MFSC2&program_code=T2019-0286&program_id=PS-2026232547-01-000&section_code=04&broadcast_complete_yn=N&section_id=10742",
+     "source": "대한민국 대표 공영미디어 KBS"
+    },
+    {
+     "title": "'뒤태미인' 설현, 공유와 '매일' 만나는 사이였다..\"그 헬스장 어디야\"",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/GA4WCYLGMU2TQYZSMZRTANRSMQ/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "송혜교도 차승원도 놀랐다…설현, ‘천천히 강렬하게’ 연기 호평 봇물",
+     "url": "https://www.mk.co.kr/news/hot-issues/12242744",
+     "source": "매일경제"
     }
    ],
    "safe": true
   },
   {
    "rank": 5,
-   "keyword": "한국교직원공제회",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "날씨·생활",
-   "emo": "🌤",
+   "keyword": "마산해양신도시",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "기타",
+   "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "147대1 뚫고 합격한 예보 신입 6명…출근 직전 “안갈랍니다” 통보",
-     "url": "https://www.mk.co.kr/news/economy/12242691",
-     "source": "매일경제"
+     "title": "마산해양신도시, 돝섬·어시장 묶어 새 판 짠다",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261223.22006007564",
+     "source": "국제신문"
     },
     {
-     "title": "공공기관 이전 반발 지속...성탄 연휴 직후 본격화",
-     "url": "https://www.ytn.co.kr/_cs/_ln_0102_202612251059184509_005.html",
-     "source": "YTN"
+     "title": "해양신도시 ‘백지 재검토’…직접 개발도 열어둬",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8745531",
+     "source": "KBS 뉴스"
     },
     {
-     "title": "세종 이전 대상 오른 예보 노조, 예보위 찾아 \"철회 촉구\"‥이틀째 결의대회",
-     "url": "https://imnews.imbc.com/news/2026/econo/article/10003024_36932.html",
-     "source": "MBC 뉴스"
+     "title": "창원시 '마산해양신도시' 개발 전략 새로 짠다",
+     "url": "https://www.gnmaeil.com/news/articleView.html?idxno=601544",
+     "source": "경남매일"
     }
    ],
    "safe": true
@@ -149,7 +149,7 @@
    "label": "약 100회 이상",
    "cat": "사회·정치",
    "emo": "📰",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -177,7 +177,7 @@
    "label": "약 100회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -205,7 +205,7 @@
    "label": "약 100회 이상",
    "cat": "사회·정치",
    "emo": "📰",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -233,7 +233,7 @@
    "label": "약 100회 이상",
    "cat": "사회·정치",
    "emo": "📰",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
