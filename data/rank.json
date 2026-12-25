@@ -1,66 +1,94 @@
 {
- "updated": "2026-12-25T07:44:00+09:00",
- "prev_updated": "2026-12-25T02:12:00+09:00",
+ "updated": "2026-12-25T11:40:00+09:00",
+ "prev_updated": "2026-12-25T07:44:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "피파",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
+   "keyword": "탁구",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
    "cat": "스포츠",
    "emo": "⚾",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "FC온라인, 서비스 종료 우려에 운영진까지 나섰으나... 차가운 시선은 계속",
-     "url": "https://www.ggilbo.com/news/articleView.html?idxno=1200731",
-     "source": "금강일보"
+     "title": "94세에 세계 탁구 준우승… 그런데 요즘 더 좋은 건 ‘신혼생활’",
+     "url": "https://www.chosun.com/sports/sports_general/2026/12/25/UOEXNDAQHVF7JCXI446XN5MV24/",
+     "source": "조선일보"
     },
     {
-     "title": "넥슨, 대한축구협회와 공식 파트너십 2030년까지 연장… 국가대표팀 라이선스 확보",
-     "url": "https://www.osen.co.kr/article/G1112927098",
-     "source": "OSEN"
-    },
-    {
-     "title": "넥슨ㆍ대한축구협회 동행 이어간다⋯국가대표팀 IP 2030년까지 활용",
-     "url": "https://www.etoday.co.kr/news/view/2663961",
+     "title": "신유빈·임종훈, 종합탁구선수권 출격…혼합복식 2연패 도전",
+     "url": "https://www.etoday.co.kr/news/view/2664449",
      "source": "이투데이"
+    },
+    {
+     "title": "대한민국 탁구 최강자를 가린다…제80회 전국종합탁구선수권 23일 개막",
+     "url": "https://www.youthassembly.kr/news/1079573",
+     "source": "유스연합"
     }
    ],
    "safe": true
   },
   {
    "rank": 2,
-   "keyword": "키움 히어로즈",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
+   "keyword": "이규한",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "연예·방송",
+   "emo": "🎬",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "[무등의 아침] “키움으로 떠난 김호령…KIA의 새 중견수는 박재현?”",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8745197",
-     "source": "KBS 뉴스"
+     "title": "이규한 “난 루틴 정확한 사람”…솔비와 극과 극 아침",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261224/135264939/1",
+     "source": "동아일보"
     },
     {
-     "title": "300억은 아니지만, 55억도 우리에겐 그만큼 큰 돈이다...그래서, 탈꼴찌 가능할까",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/25/GM2WCYTGMM3DKN3FGYYTAY3EMI/",
-     "source": "조선일보"
+     "title": "46세 이규한♥42세 솔비, 결혼 전부터 양가 2세 압박… “벌써 기도 들어가셔”",
+     "url": "https://www.sedaily.com/article/20130846",
+     "source": "서울경제"
     },
     {
-     "title": "포기하지 않으면 기회 잡는다…김호령·홍창기·최지훈 대졸 FA 대박 사례",
-     "url": "https://sports.donga.com/sports/article/all/20261224/135264068/1",
-     "source": "스포츠동아"
+     "title": "'끼리끼리2' 솔비·이규한, 양가 어머니와 이시가키 여행 시작",
+     "url": "https://enter.etoday.co.kr/news/view/307140",
+     "source": "비즈엔터"
     }
    ],
    "safe": true
   },
   {
    "rank": 3,
-   "keyword": "이마트",
+   "keyword": "주거",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "인천시·iH 광역주거복지센터, 주거복지 발전 공로 국토부 장관 표창",
+     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=726750",
+     "source": "뉴스타운"
+    },
+    {
+     "title": "인천도시공사(iH), 6년간 363가구 집수리...국토부 장관 표창",
+     "url": "https://www.ajunews.com/view/20261224141055176",
+     "source": "아주경제"
+    },
+    {
+     "title": "전남광주통합특별시 북구, 주거복지 우수 기관 선정…국토교통부 장관상 수상",
+     "url": "https://www.yna.co.kr/view/RPR20261223004700353",
+     "source": "연합뉴스"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 4,
+   "keyword": "해군 부사관",
    "traffic": "500+",
    "label": "약 500회 이상",
    "cat": "날씨·생활",
@@ -69,82 +97,82 @@
    "delta": 0,
    "news": [
     {
-     "title": "대형마트·이커머스, 연말 홈파티 먹거리전…\"최대 50% 할인\"",
-     "url": "https://www.yna.co.kr/view/AKR20261223144400030",
+     "title": "해군 부사관 124명 임관…쌍둥이 자매 동반입대·재입대자 눈길",
+     "url": "https://www.yna.co.kr/view/AKR20261224120000052",
      "source": "연합뉴스"
     },
     {
-     "title": "“크리스마스·연말 홈파티 식탁 어디서 준비할까”",
-     "url": "https://www.khan.co.kr/article/202612241527001",
+     "title": "[포토뉴스] “해군의 숭고한 사명을 가슴 깊이 새긴다”",
+     "url": "https://mobile.busan.com/view/busan/view.php?code=2026122415454078606",
+     "source": "부산일보"
+    },
+    {
+     "title": "[포토뉴스]쌍둥이 자매, 나란히 해군 부사관 임관",
+     "url": "https://www.khan.co.kr/article/20261224211200A",
      "source": "경향신문"
-    },
-    {
-     "title": "SSG닷컴, 24~30일 쓱7클럽 위크…CJ제일제당 상품 적립 2배",
-     "url": "https://www.lawissue.co.kr/view.php?ud=202612232033256763204ead0791_12",
-     "source": "로이슈"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 4,
-   "keyword": "표승주",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "흥국생명, ‘최하위’ SOOP 꺾고 2연패 탈출…5위 도약",
-     "url": "https://www.donga.com/news/Sports/article/all/20261224/135265182/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "‘킨델란 27점·서채현 교체 적중’ 흥국생명, SOOP 3-1 제압…2연패 탈출·5위 도약",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=855012",
-     "source": "제민일보"
-    },
-    {
-     "title": "[사진]아쉬운 김세진 감독",
-     "url": "https://www.chosun.com/sports/sports_photo/2026/12/24/MU3TCY3BGJTDQY3GGFTDMM3DHE/",
-     "source": "조선일보"
     }
    ],
    "safe": true
   },
   {
    "rank": 5,
-   "keyword": "스페이스x 주가",
-   "traffic": "100+",
-   "label": "약 100회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
+   "keyword": "한국교직원공제회",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "날씨·생활",
+   "emo": "🌤",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "“반도체 334조원어치 살게요”…젠슨황 진짜 깐부의 통큰 결제",
-     "url": "https://www.mk.co.kr/news/it/12242503",
+     "title": "147대1 뚫고 합격한 예보 신입 6명…출근 직전 “안갈랍니다” 통보",
+     "url": "https://www.mk.co.kr/news/economy/12242691",
      "source": "매일경제"
     },
     {
-     "title": "NYT \"스페이스X, 내년 엔비디아 칩 334조 원어치 구매\"",
-     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612241106130468",
-     "source": "YTN 사이언스"
+     "title": "공공기관 이전 반발 지속...성탄 연휴 직후 본격화",
+     "url": "https://www.ytn.co.kr/_cs/_ln_0102_202612251059184509_005.html",
+     "source": "YTN"
     },
     {
-     "title": "[특징주] 스페이스X 관련주 강세⋯아주IB 18%·미래에셋벤처 6%↑",
-     "url": "https://www.etoday.co.kr/news/view/2665019",
-     "source": "이투데이"
+     "title": "세종 이전 대상 오른 예보 노조, 예보위 찾아 \"철회 촉구\"‥이틀째 결의대회",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/10003024_36932.html",
+     "source": "MBC 뉴스"
     }
    ],
    "safe": true
   },
   {
    "rank": 6,
-   "keyword": "엘레나 리바키나",
+   "keyword": "세종경찰청",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "부하 직원 추행 의혹 세종 경찰관 대기발령",
+     "url": "https://www.yna.co.kr/view/AKR20261224171900063",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "회식자리서 부하 직원 추행 의혹...세종경찰 간부 대기발령",
+     "url": "https://www.chosun.com/national/regional/2026/12/24/TWF4UBGFEJCZZHBWXFFL5ZG4XE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "[단독]\"회식서 여경 성추행 의혹\"…세종 경찰 간부 업무 배제",
+     "url": "https://www.tjb.co.kr/news05/category/view/id/107656/version/1",
+     "source": "티제이비"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 7,
+   "keyword": "수수료",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "기타",
@@ -153,19 +181,75 @@
    "delta": 0,
    "news": [
     {
-     "title": "여자 테니스 최강자들 한국에… 설레는 크리스마스",
-     "url": "https://www.chosun.com/international/international_general/2026/12/25/CVHWTY4MNNBFFONKMYDSAPNKTY/",
-     "source": "조선일보"
+     "title": "보험설계사 수수료 4년 나눠 준다…가입 후 ‘나 몰라라’ 사라질까",
+     "url": "https://www.kukinews.com/article/view/kuk202612230193",
+     "source": "쿠키뉴스"
     },
     {
-     "title": "포즈 취한 아리나 사발렌카",
-     "url": "https://www.yna.co.kr/view/PYH20261224148000061",
+     "title": "수수료 개편 앞둔 보험사…영업통 전진 배치",
+     "url": "https://www.viva100.com/article/20261222500858",
+     "source": "브릿지경제"
+    },
+    {
+     "title": "새해 광고심의비 부담 가시권…커진 ‘유료화 가능성’에 영업현장 촉각",
+     "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34644",
+     "source": "보험저널"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 8,
+   "keyword": "독도 방어훈련",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "日 영유권 주장 나흘 뒤 우리 해군 ‘독도 방어훈련’ 실시…李정부 4번째",
+     "url": "https://www.donga.com/news/Politics/article/all/20261224/135264368/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "北 \"日, 악의 제국 美업고 재침 발판…실천적 대응조치 강구\"",
+     "url": "https://www.yna.co.kr/view/AKR20261224012100504",
      "source": "연합뉴스"
     },
     {
-     "title": "사발렌카-오사카… 세계 최정상 6명 인천서 격돌",
-     "url": "https://www.donga.com/news/Sports/article/all/20261225/135264723/2",
-     "source": "동아일보"
+     "title": "[단독] 일본 억지 나흘 만에 '독도 훈련'…해병대도 투입",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909130",
+     "source": "SBS 뉴스"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 9,
+   "keyword": "운석",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "하동군, 2026 매니페스토 문화정책 콘체르토 문화거버넌스구현 분야 최우수상 수상",
+     "url": "https://www.yna.co.kr/view/RPR20261224003900353",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "봉화군, 베트남과 800년 인연 살린 문화포용 정책 우수상",
+     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=726691",
+     "source": "뉴스타운"
+    },
+    {
+     "title": "[패트롤]안동시-영주시-의성군-예천군-봉화군-㈜영풍",
+     "url": "https://m.ekn.kr/view.php?key=20261224029167719",
+     "source": "에너지경제신문"
     }
    ],
    "safe": true
