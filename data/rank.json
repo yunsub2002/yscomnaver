@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T23:24:00+09:00",
- "prev_updated": "2026-12-27T16:00:00+09:00",
+ "updated": "2026-12-28T00:25:00+09:00",
+ "prev_updated": "2026-12-27T23:24:00+09:00",
  "items": [
   {
    "rank": 1,
@@ -9,7 +9,7 @@
    "label": "약 2,000회 이상",
    "cat": "IT·테크",
    "emo": "💻",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -32,28 +32,28 @@
   },
   {
    "rank": 2,
-   "keyword": "패트릭 위즈덤",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
+   "keyword": "청담동",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "경제·재테크",
+   "emo": "💰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "'전 KIA 거포' 위즈덤, 일본프로야구 한신 입단",
-     "url": "https://www.yna.co.kr/view/AKR20261227011900007",
-     "source": "연합뉴스"
+     "title": "‘65억→33억’ 김태희·비 살던 청담동 집도 세 번 유찰 [부동산360]",
+     "url": "https://biz.heraldcorp.com/article/10980818",
+     "source": "헤럴드경제"
     },
     {
-     "title": "’KIA 출신 거포’ 위즈덤, 한신 입단…일본서도 ’타이거스’ 유니폼",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261227093544qgs",
-     "source": "연합뉴스TV"
+     "title": "이정재·정우성 550억 청담 빌딩, 월 2800만원 적자",
+     "url": "https://www.newsis.com/view/NISX20261222_0003919347",
+     "source": "뉴시스"
     },
     {
-     "title": "KIA 떠났어도 잊지 않았다…35홈런 슬러거의 따뜻한 마음씨, 미국까지 날아온 옛 동료에게 훈련장 마련해줬다",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/27/HAYDGNBZHBRDSNDFGVSWKZBQGY/",
-     "source": "조선일보"
+     "title": "“배우인 줄만 알았는데 아파트를 지었다?” 이정재·정우성 삼성동 90억 집의 비밀 [초고가 주택 그들이 사는 세상]",
+     "url": "https://biz.heraldcorp.com/article/10974325",
+     "source": "헤럴드경제"
     }
    ],
    "safe": true
@@ -65,7 +65,7 @@
    "label": "약 1,000회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -78,41 +78,13 @@
   },
   {
    "rank": 4,
-   "keyword": "신유빈",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "세계 1위 임종훈-신유빈 무너졌다 ... 권혁-유한나 조, 대어 낚고 종합선수권 결승 行",
-     "url": "https://www.chosun.com/sports/sports_general/2026/12/27/OM3SSR4KJVFYBFDRWVIBCCLTIM/",
-     "source": "조선일보"
-    },
-    {
-     "title": "실업 입성한 '탁구 신동' 이승수 \"올림픽 금메달 두 개 따야죠\"",
-     "url": "https://www.yna.co.kr/view/AKR20261227042700007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "세계 1위 임종훈-신유빈, 탁구 종합선수권 4강 진출",
-     "url": "https://www.donga.com/news/Sports/article/all/20261226/135269279/1",
-     "source": "동아일보"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 5,
    "keyword": "기프트",
    "traffic": "500+",
    "label": "약 500회 이상",
    "cat": "스포츠",
    "emo": "⚾",
-   "move": "new",
-   "delta": 0,
+   "move": "up",
+   "delta": 1,
    "news": [
     {
      "title": "김우빈, 이번엔 박성현·김시온 숨은 재능 찾았다 (기프트)",
@@ -133,116 +105,100 @@
    "safe": true
   },
   {
-   "rank": 6,
-   "keyword": "허경환 나이",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "연예·방송",
-   "emo": "🎬",
+   "rank": 5,
+   "keyword": "원더독스",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "스포츠",
+   "emo": "⚾",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "허경환, ♥예비신부 공개…“배우 닮았다” 난리 (미우새)",
-     "url": "https://sports.donga.com/ent/article/all/20261227/135269635/1",
-     "source": "스포츠동아"
+     "title": "7점 차에도 포기 없었다…김연경 원더독스 악착 수비, 수퍼스전 끝까지 물고 늘어졌다",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=855601",
+     "source": "제민일보"
     },
     {
-     "title": "허경환,'♥예비신부' 정체는 피아니스트?..'중단발' 헤어스타일 눈길 ('미우새')",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/27/GYYWCM3FGE3DAODBGI4TIZBUMU/",
-     "source": "Chosunbiz"
+     "title": "오늘 밤 9시 마지막 승부…김연경 원더독스, 수퍼스 꺾고 기적 완성할까",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=855589",
+     "source": "제민일보"
     },
     {
-     "title": "미운 우리 새끼 : 허경환, 서장훈×김광규에게 미모의 ‘예비 신부’ 사진 공개",
-     "url": "https://programs.sbs.co.kr/enter/woori/clip/52019/OC485409639",
-     "source": "programs.sbs.co.kr"
+     "title": "황연주, 이대로 은퇴하나…'신인감독 김연경', 대망의 마지막 경기",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01518646645682128&mediaCodeNo=257",
+     "source": "이데일리"
     }
    ],
    "safe": true
   },
   {
-   "rank": 7,
-   "keyword": "새마을금고",
+   "rank": 6,
+   "keyword": "천위페이",
    "traffic": "200+",
    "label": "약 200회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
+   "cat": "기타",
+   "emo": "🔎",
    "move": "new",
    "delta": 0,
-   "news": [
-    {
-     "title": "새마을금고, 사기계좌 지급정지 요청 1년간 누락…정부 검사",
-     "url": "https://www.yna.co.kr/view/AKR20261226041200002",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "새마을금고 사기계좌 지급정지 1년여 누락…내년 초 정부 검사",
-     "url": "https://www.gokorea.kr/news/articleView.html?idxno=890623",
-     "source": "공감신문"
-    },
-    {
-     "title": "새마을금고 사기계좌 정지 1년 누락…정부 검사",
-     "url": "https://news.jkn.co.kr/post/1201125",
-     "source": "재경일보"
-    }
-   ],
-   "safe": false
+   "news": [],
+   "safe": true
   },
   {
-   "rank": 8,
-   "keyword": "한국남부발전",
-   "traffic": "100+",
-   "label": "약 100회 이상",
+   "rank": 7,
+   "keyword": "한국경제신문사",
+   "traffic": "200+",
+   "label": "약 200회 이상",
    "cat": "경제·재테크",
    "emo": "💰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "[단독] 대미투자 1호에 남부발전 직원보내 일감 챙긴다",
-     "url": "https://www.mk.co.kr/news/business/12243745",
-     "source": "매일경제"
+     "title": "나라 살리자고 돌반지까지 모았는데…30년 만에 벌어진 기적",
+     "url": "https://www.hankyung.com/article/2026122741631",
+     "source": "한국경제"
     },
     {
-     "title": "한-텍사스 전력 인프라 포럼 오스틴서 첫 개최(음성서비스)",
-     "url": "https://kjhou.com/%ED%95%9C-%ED%85%8D%EC%82%AC%EC%8A%A4-%EC%A0%84%EB%A0%A5-%EC%9D%B8%ED%94%84%EB%9D%BC-%ED%8F%AC%EB%9F%BC-%EC%98%A4%EC%8A%A4%ED%8B%B4%EC%84%9C-%EC%B2%AB-%EA%B0%9C%EC%B5%9C%EC%9D%8C%EC%84%B1%EC%84%9C/",
-     "source": "Korean Journal Houston"
+     "title": "[2027 경제전망] ③ 반도체 호황에도 청년 고용 한파…고금리 부담",
+     "url": "https://www.yna.co.kr/view/AKR20261226038900002",
+     "source": "연합뉴스"
     },
     {
-     "title": "대미투자 1호에 남부발전 파견 추진 … 韓기업 일감 챙긴다",
-     "url": "https://www.mk.co.kr/news/economy/12243614",
-     "source": "매일경제"
+     "title": "4.2%에서 2.9%까지...편차 큰 내년 성장 전망",
+     "url": "https://www.ytn.co.kr/_cs/_ln_0102_202612270522254935_005.html",
+     "source": "YTN"
     }
    ],
    "safe": true
   },
   {
-   "rank": 9,
-   "keyword": "제조업",
+   "rank": 8,
+   "keyword": "김지영",
    "traffic": "100+",
    "label": "약 100회 이상",
-   "cat": "IT·테크",
-   "emo": "💻",
+   "cat": "스포츠",
+   "emo": "⚾",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "내년 1분기 제조업 경기전망↓…10곳 중 7곳 \"수비·비상 경영\"",
-     "url": "https://www.yna.co.kr/view/AKR20261227024900003",
-     "source": "연합뉴스"
+     "title": "'여자농구 역사 썼다!' 사상 첫 자매 동반 올스타 탄생…변소정 \"끼는 동생이 더 많아\"→변하정 \"내가 생각해도 맞다\" [부산 인터뷰]",
+     "url": "https://www.xportsnews.com/article/2232718",
+     "source": "엑스포츠뉴스"
     },
     {
-     "title": "반도체·가전 ‘맑음’…자동차·부품 ‘흐림’",
-     "url": "https://www.khan.co.kr/article/202612271949015",
-     "source": "경향신문"
+     "title": "“뽑아죠” 한마디에 팬심 대폭발…올스타 1위 ‘벚꽃 열풍’ 女 농구판 흔든다",
+     "url": "https://eye.seoul.co.kr/news/newsView.php?id=20261225034002",
+     "source": "서울Eye"
     },
     {
-     "title": "내년 1분기 기업 전망도 암울…경영 ‘수비’에 무게",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=855518",
-     "source": "제민일보"
+     "title": "김지영 KB스타즈 경기서 12점·6어시스트",
+     "url": "https://news.jkn.co.kr/post/1201268",
+     "source": "재경일보"
     }
    ],
-   "safe": true
+   "safe": false
   }
  ]
 }
