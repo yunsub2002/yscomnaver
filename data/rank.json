@@ -1,122 +1,112 @@
 {
- "updated": "2026-12-27T16:00:00+09:00",
- "prev_updated": "2026-12-27T10:43:00+09:00",
+ "updated": "2026-12-27T23:24:00+09:00",
+ "prev_updated": "2026-12-27T16:00:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "최용수",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
-   "cat": "기타",
-   "emo": "🔎",
+   "keyword": "한경",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
+   "cat": "IT·테크",
+   "emo": "💻",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "25억 빌딩 매입해 신축한 최용수…가로수길 상권 폭발때 200억 폭등",
-     "url": "https://www.news1.kr/realestate/general/6399182",
-     "source": "뉴스1"
+     "title": "\"AI 투자 늘어도 줄어도 돈 번다\"…월가가 꼽은 내년 주도주",
+     "url": "https://www.hankyung.com/article/202612273876i",
+     "source": "한국경제"
     },
     {
-     "title": "최용수, 25억에 산 신사동 건물 225억 가치로 뛰었다",
-     "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=502719",
-     "source": "스페셜타임스"
+     "title": "엔비디아, 애플, 테슬라 가고 아마존, MS, 알파벳, 메타플랫폼스 뜬다",
+     "url": "https://www.fnnews.com/news/202612271615553652",
+     "source": "파이낸셜뉴스"
     },
     {
-     "title": "최용수, 가로수길 '잭팟'... 25억 빌딩 225억 뛰었다",
-     "url": "https://www.theonetv.kr/news/articleView.html?idxno=258466",
-     "source": "OBC 뉴스"
+     "title": "\"매그니피센트7은 잊어라\"…월가, 내년 AI 초대형 기술주 주목",
+     "url": "https://www.yna.co.kr/view/AKR20261227045700009",
+     "source": "연합뉴스"
     }
    ],
-   "safe": false
+   "safe": true
   },
   {
    "rank": 2,
-   "keyword": "크리스 페덱",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
+   "keyword": "패트릭 위즈덤",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
    "cat": "스포츠",
    "emo": "⚾",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "삼성에 12년 만의 우승 안긴 페덱, 일본에서도 우승 청부사 꿈꾼다…\"오래전부터 원했던 투수\" 사령탑도 반색",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/27/GUYTSYRUMMZDEMRWMRRWKN3DGM/",
+     "title": "'전 KIA 거포' 위즈덤, 일본프로야구 한신 입단",
+     "url": "https://www.yna.co.kr/view/AKR20261227011900007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "’KIA 출신 거포’ 위즈덤, 한신 입단…일본서도 ’타이거스’ 유니폼",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261227093544qgs",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "KIA 떠났어도 잊지 않았다…35홈런 슬러거의 따뜻한 마음씨, 미국까지 날아온 옛 동료에게 훈련장 마련해줬다",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/27/HAYDGNBZHBRDSNDFGVSWKZBQGY/",
      "source": "조선일보"
-    },
-    {
-     "title": "[NPB] '우승청부사' 페덱, 이번에는 日 롯데다…\"삼성 때처럼 우승으로 이끌어주길\"",
-     "url": "https://www.newspim.com/news/view/20261227000057",
-     "source": "뉴스핌"
-    },
-    {
-     "title": "페덱 합류에 기대 가득…일본 지바 롯데 감독 \"마침내 인연 닿았다\"",
-     "url": "https://www.newsis.com/view/NISX20261227_0003924687",
-     "source": "뉴시스"
     }
    ],
    "safe": true
   },
   {
    "rank": 3,
-   "keyword": "서울 sk 대 울산 현대모비스",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
+   "keyword": "이원석",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "기타",
+   "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "[사진]베즐리, 모두가 놀란 버저비터",
-     "url": "https://biz.chosun.com/sports/sports_photo/2026/12/27/MUZTOZBWGJRWEZDFMNRDENBZMY/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "[현장인터뷰]전희철 감독 \"힉스 허리 좋지 않아서 뛰지 못한다\" vs 양동근 감독 \"스펠맨 마지막 경기\"",
-     "url": "https://www.chosun.com/sports/basketball/2026/12/27/MEYGGNJVMZSGCZTGMJTDONLFMY/",
-     "source": "조선일보"
-    },
-    {
-     "title": "[AI프리뷰] 27일 KBL 잠실 SK-현대모비스전, '뒷심 부족' 현대모비스 2연패 탈출할까",
-     "url": "https://www.newspim.com/news/view/20261226000070",
-     "source": "뉴스핌"
+     "title": "Lee Won-seok Turns Out to Be the Fifth-Generation Eldest Grandson of a 'Golden Spoon' Family of Doctors and Lawyers... Cast Stunned by Impressive Family Tree ('My Little Old Boy')",
+     "url": "https://www.sportschosun.com/en/celebrity/2026-12-27/202612270100157480011818",
+     "source": "스포츠조선"
     }
    ],
    "safe": true
   },
   {
    "rank": 4,
-   "keyword": "장흥군",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
+   "keyword": "신유빈",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "스포츠",
+   "emo": "⚾",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "성탄절 선물 사러 간 사이 참변‥\"숟가락으로 출입문 고정\"",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003310_37004.html",
-     "source": "MBC 뉴스"
+     "title": "세계 1위 임종훈-신유빈 무너졌다 ... 권혁-유한나 조, 대어 낚고 종합선수권 결승 行",
+     "url": "https://www.chosun.com/sports/sports_general/2026/12/27/OM3SSR4KJVFYBFDRWVIBCCLTIM/",
+     "source": "조선일보"
     },
     {
-     "title": "\"마지막 인사라도 해주고 싶어\"…세 남매 빈소에 애도 발길",
-     "url": "https://www.yna.co.kr/view/AKR20261227036000054",
+     "title": "실업 입성한 '탁구 신동' 이승수 \"올림픽 금메달 두 개 따야죠\"",
+     "url": "https://www.yna.co.kr/view/AKR20261227042700007",
      "source": "연합뉴스"
     },
     {
-     "title": "성탄절 선물 사러 간 사이 참변…삼남매 화재 합동감식",
-     "url": "https://news.jtbc.co.kr/article/NB12334940",
-     "source": "JTBC"
+     "title": "세계 1위 임종훈-신유빈, 탁구 종합선수권 4강 진출",
+     "url": "https://www.donga.com/news/Sports/article/all/20261226/135269279/1",
+     "source": "동아일보"
     }
    ],
-   "safe": false
+   "safe": true
   },
   {
    "rank": 5,
-   "keyword": "도루",
+   "keyword": "기프트",
    "traffic": "500+",
    "label": "약 500회 이상",
    "cat": "스포츠",
@@ -125,159 +115,131 @@
    "delta": 0,
    "news": [
     {
-     "title": "“도루·병살·사구…야구용어 바꾸자” 日고교야구 ‘폭언 방지 대책’에 갑론을박",
-     "url": "https://www.seoul.co.kr/news/international/japan/2026/12/27/20261227500012",
-     "source": "서울신문"
+     "title": "김우빈, 이번엔 박성현·김시온 숨은 재능 찾았다 (기프트)",
+     "url": "https://sports.donga.com/ent/article/all/20261227/135270631/1",
+     "source": "스포츠동아"
     },
     {
-     "title": "도루 용어 변경 추진…미야기 고교야구 ‘ST’ 검토",
-     "url": "https://news.jkn.co.kr/post/1200345",
-     "source": "재경일보"
+     "title": "‘기프트’ 한시현, 父 양동근에 결별 선언…3억 빚에도 야구 택했다",
+     "url": "https://www.mk.co.kr/news/entertain/12243765",
+     "source": "매일경제"
     },
     {
-     "title": "'과도한 말꼬리 잡기 vs 시대가 변했다' 日 고교야구계에 불붙은 야구 용어 논쟁",
-     "url": "https://isplus.com/article/view/isp202612210062",
-     "source": "일간스포츠"
+     "title": "야구선수 아이를 둔 아버지가 드라마 '기프트'를 보는 복잡한 마음",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297328",
+     "source": "OhmyNews"
     }
    ],
    "safe": true
   },
   {
    "rank": 6,
-   "keyword": "자녀",
+   "keyword": "허경환 나이",
    "traffic": "500+",
    "label": "약 500회 이상",
-   "cat": "기타",
-   "emo": "🔎",
+   "cat": "연예·방송",
+   "emo": "🎬",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "'5억' 들고 은퇴했는데…\"74세부터 잔고 0원\" 섬뜩한 경고",
-     "url": "https://www.hankyung.com/article/2026122740207",
-     "source": "한국경제"
+     "title": "허경환, ♥예비신부 공개…“배우 닮았다” 난리 (미우새)",
+     "url": "https://sports.donga.com/ent/article/all/20261227/135269635/1",
+     "source": "스포츠동아"
     },
     {
-     "title": "5억 있어도 74세에 빈털터리 된다?…\"자녀 지원에 선 그어야\"",
-     "url": "https://www.newsis.com/view/NISX20261226_0003924276",
-     "source": "뉴시스"
+     "title": "허경환,'♥예비신부' 정체는 피아니스트?..'중단발' 헤어스타일 눈길 ('미우새')",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/27/GYYWCM3FGE3DAODBGI4TIZBUMU/",
+     "source": "Chosunbiz"
     },
     {
-     "title": "돈 많은 스크루지가 은퇴자에게 던지는 질문",
-     "url": "https://www.koreatimes.com/article/11636820",
-     "source": "미주한국일보"
+     "title": "미운 우리 새끼 : 허경환, 서장훈×김광규에게 미모의 ‘예비 신부’ 사진 공개",
+     "url": "https://programs.sbs.co.kr/enter/woori/clip/52019/OC485409639",
+     "source": "programs.sbs.co.kr"
     }
    ],
    "safe": true
   },
   {
    "rank": 7,
-   "keyword": "고속철도",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "날씨·생활",
-   "emo": "🌤",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "수색~광명 고속철도 기본설계 착수 철도망 확충 ‘속도’",
-     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045245",
-     "source": "기호일보"
-    },
-    {
-     "title": "광명시 철도망 확충 가시화…GTX-D·광명시흥선 국가철도망",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793611",
-     "source": "국제뉴스"
-    },
-    {
-     "title": "서울~광명 KTX 10분 시대 눈앞…수색~광명 고속철도 설계 ‘돌입’",
-     "url": "http://www.joongboo.com/news/articleView.html?idxno=363746242",
-     "source": "중부일보"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 8,
-   "keyword": "박지훈 두산",
+   "keyword": "새마을금고",
    "traffic": "200+",
    "label": "약 200회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
+   "cat": "사회·정치",
+   "emo": "📰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "프로야구 LG, FA 박동원 보상선수로 내야수 박지훈 지명",
-     "url": "https://www.yna.co.kr/view/AKR20261227033800007",
+     "title": "새마을금고, 사기계좌 지급정지 요청 1년간 누락…정부 검사",
+     "url": "https://www.yna.co.kr/view/AKR20261226041200002",
      "source": "연합뉴스"
     },
     {
-     "title": "LG 트윈스, FA 박동원 보상선수로 두산 내야수 박지훈 지명",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261227145700Yrq",
-     "source": "연합뉴스TV"
+     "title": "새마을금고 사기계좌 지급정지 1년여 누락…내년 초 정부 검사",
+     "url": "https://www.gokorea.kr/news/articleView.html?idxno=890623",
+     "source": "공감신문"
     },
     {
-     "title": "2027 시즌은 모든 팀이 ‘윈나우’ 모드",
-     "url": "https://weekly.chosun.com/news/articleView.html?idxno=61081",
-     "source": "주간조선"
+     "title": "새마을금고 사기계좌 정지 1년 누락…정부 검사",
+     "url": "https://news.jkn.co.kr/post/1201125",
+     "source": "재경일보"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 8,
+   "keyword": "한국남부발전",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "경제·재테크",
+   "emo": "💰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "[단독] 대미투자 1호에 남부발전 직원보내 일감 챙긴다",
+     "url": "https://www.mk.co.kr/news/business/12243745",
+     "source": "매일경제"
+    },
+    {
+     "title": "한-텍사스 전력 인프라 포럼 오스틴서 첫 개최(음성서비스)",
+     "url": "https://kjhou.com/%ED%95%9C-%ED%85%8D%EC%82%AC%EC%8A%A4-%EC%A0%84%EB%A0%A5-%EC%9D%B8%ED%94%84%EB%9D%BC-%ED%8F%AC%EB%9F%BC-%EC%98%A4%EC%8A%A4%ED%8B%B4%EC%84%9C-%EC%B2%AB-%EA%B0%9C%EC%B5%9C%EC%9D%8C%EC%84%B1%EC%84%9C/",
+     "source": "Korean Journal Houston"
+    },
+    {
+     "title": "대미투자 1호에 남부발전 파견 추진 … 韓기업 일감 챙긴다",
+     "url": "https://www.mk.co.kr/news/economy/12243614",
+     "source": "매일경제"
     }
    ],
    "safe": true
   },
   {
    "rank": 9,
-   "keyword": "철도",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "철도화물 수송량 수년 만에 반등…올해 1856만t 전망",
-     "url": "https://www.electimes.com/news/articleView.html?idxno=376650",
-     "source": "전기신문"
-    },
-    {
-     "title": "코레일 “철도화물 수송량 장기 하락세 끊고 반등…올해 1856만t\"",
-     "url": "https://www.busan.com/view/busan/view.php?code=2026122712455483115",
-     "source": "부산일보"
-    },
-    {
-     "title": "코레일 \"철도화물 수송량 1천856만t, 감소 추세 끊고 반등\"",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911228",
-     "source": "SBS 뉴스"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 10,
-   "keyword": "사발렌카",
+   "keyword": "제조업",
    "traffic": "100+",
    "label": "약 100회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
+   "cat": "IT·테크",
+   "emo": "💻",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "‘19세’ 안드레예바, 세계 2위 사발렌카 꺾고 ‘더 식스’ 우승",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749034",
-     "source": "KBS 뉴스"
+     "title": "내년 1분기 제조업 경기전망↓…10곳 중 7곳 \"수비·비상 경영\"",
+     "url": "https://www.yna.co.kr/view/AKR20261227024900003",
+     "source": "연합뉴스"
     },
     {
-     "title": "[사진]'더 식스' 결승전 찾은 최태원 SK 회장",
-     "url": "https://biz.chosun.com/sports/sports_photo/2026/12/27/G5RDAOJTMU2WMZTFMI4TGMBYMM/",
-     "source": "Chosunbiz"
+     "title": "반도체·가전 ‘맑음’…자동차·부품 ‘흐림’",
+     "url": "https://www.khan.co.kr/article/202612271949015",
+     "source": "경향신문"
     },
     {
-     "title": "[포토] '네이버X현대카드 THE SIX' 찾은 권상우",
-     "url": "https://www.mt.co.kr/sports/2026/12/27/2026122713430950427",
-     "source": "머니투데이"
+     "title": "내년 1분기 기업 전망도 암울…경영 ‘수비’에 무게",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=855518",
+     "source": "제민일보"
     }
    ],
    "safe": true
