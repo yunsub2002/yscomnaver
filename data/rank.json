@@ -1,150 +1,122 @@
 {
- "updated": "2026-12-27T10:43:00+09:00",
- "prev_updated": "2026-12-27T09:33:00+09:00",
+ "updated": "2026-12-27T16:00:00+09:00",
+ "prev_updated": "2026-12-27T10:43:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "부동산",
-   "traffic": "5000+",
-   "label": "약 5,000회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
-   "move": "up",
-   "delta": 1,
-   "news": [
-    {
-     "title": "부동산 상위 1% 되려면 34억원 필요… 1년 만에 4억원↑",
-     "url": "https://biz.chosun.com/policy/policy_sub/2026/12/27/CQ6ZV565NBEWTHEEXHE3JOQAVM/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "부동산 자산 34억원은 있어야 `상위 1%`…1년새 4억원 상승",
-     "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261227.99099008646&kid=0240",
-     "source": "국제신문"
-    },
-    {
-     "title": "난 월세 사는데 친구는 “부모님이 집 해주셨어”…청년층 ‘자산 불평등’ 이 정도라니",
-     "url": "https://www.sedaily.com/article/20131132",
-     "source": "서울경제"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 2,
-   "keyword": "박정우",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "300억은 아니지만, 55억도 우리에겐 그만큼 큰 돈이다...그래서, 탈꼴찌 가능할까",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/25/GM2WCYTGMM3DKN3FGYYTAY3EMI/",
-     "source": "조선일보"
-    },
-    {
-     "title": "김호령 떠난 KIA 외야, 박정우가 중심 잡아야",
-     "url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003296920",
-     "source": "오마이스타"
-    },
-    {
-     "title": "포기하지 않으면 기회 잡는다…김호령·홍창기·최지훈 대졸 FA 대박 사례",
-     "url": "https://sports.donga.com/sports/article/all/20261224/135264068/1",
-     "source": "스포츠동아"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 3,
-   "keyword": "서희원",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
+   "keyword": "최용수",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "구준엽·故서희원 타이베이 신혼집, 매입가보다 약 8억원 낮게 매각",
-     "url": "https://www.newsis.com/view/NISX20261226_0003924500",
+     "title": "25억 빌딩 매입해 신축한 최용수…가로수길 상권 폭발때 200억 폭등",
+     "url": "https://www.news1.kr/realestate/general/6399182",
+     "source": "뉴스1"
+    },
+    {
+     "title": "최용수, 25억에 산 신사동 건물 225억 가치로 뛰었다",
+     "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=502719",
+     "source": "스페셜타임스"
+    },
+    {
+     "title": "최용수, 가로수길 '잭팟'... 25억 빌딩 225억 뛰었다",
+     "url": "https://www.theonetv.kr/news/articleView.html?idxno=258466",
+     "source": "OBC 뉴스"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 2,
+   "keyword": "크리스 페덱",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "스포츠",
+   "emo": "⚾",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "삼성에 12년 만의 우승 안긴 페덱, 일본에서도 우승 청부사 꿈꾼다…\"오래전부터 원했던 투수\" 사령탑도 반색",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/27/GUYTSYRUMMZDEMRWMRRWKN3DGM/",
+     "source": "조선일보"
+    },
+    {
+     "title": "[NPB] '우승청부사' 페덱, 이번에는 日 롯데다…\"삼성 때처럼 우승으로 이끌어주길\"",
+     "url": "https://www.newspim.com/news/view/20261227000057",
+     "source": "뉴스핌"
+    },
+    {
+     "title": "페덱 합류에 기대 가득…일본 지바 롯데 감독 \"마침내 인연 닿았다\"",
+     "url": "https://www.newsis.com/view/NISX20261227_0003924687",
      "source": "뉴시스"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 3,
+   "keyword": "서울 sk 대 울산 현대모비스",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "스포츠",
+   "emo": "⚾",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "[사진]베즐리, 모두가 놀란 버저비터",
+     "url": "https://biz.chosun.com/sports/sports_photo/2026/12/27/MUZTOZBWGJRWEZDFMNRDENBZMY/",
+     "source": "Chosunbiz"
     },
     {
-     "title": "구준엽·故서희원 신혼집, 138억에 팔렸다…매입가보다 8억 낮아",
-     "url": "https://www.mk.co.kr/news/world/12243456",
-     "source": "매일경제"
+     "title": "[현장인터뷰]전희철 감독 \"힉스 허리 좋지 않아서 뛰지 못한다\" vs 양동근 감독 \"스펠맨 마지막 경기\"",
+     "url": "https://www.chosun.com/sports/basketball/2026/12/27/MEYGGNJVMZSGCZTGMJTDONLFMY/",
+     "source": "조선일보"
     },
     {
-     "title": "구준엽, 월4400만원 못버텨 신혼집 팔았다고?…대만 등기 ‘뜻밖의 반전’",
-     "url": "https://www.sportsseoul.com/news/read/1658862",
-     "source": "스포츠서울"
+     "title": "[AI프리뷰] 27일 KBL 잠실 SK-현대모비스전, '뒷심 부족' 현대모비스 2연패 탈출할까",
+     "url": "https://www.newspim.com/news/view/20261226000070",
+     "source": "뉴스핌"
     }
    ],
    "safe": true
   },
   {
    "rank": 4,
-   "keyword": "kia 타이거즈",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
-   "move": "same",
-   "delta": 0,
-   "news": [
-    {
-     "title": "'전 KIA 거포' 위즈덤, 일본프로야구 한신 입단",
-     "url": "https://www.yna.co.kr/view/AKR20261227011900007",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "'또 타이거스행' KBO 35홈런 위즈덤 日 도전, 美도 조명...\"韓에서도 높은 삼진율, 마이너 계약만 제의 받았을 것\"",
-     "url": "https://www.chosun.com/sports/world-baseball/2026/12/27/GQ4DAYRWHFRDAMBSGIZTKNDFME/",
-     "source": "조선일보"
-    },
-    {
-     "title": "’KIA 출신 거포’ 위즈덤, 한신 입단…일본서도 ’타이거스’ 유니폼",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261227093544qgs",
-     "source": "연합뉴스TV"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 5,
-   "keyword": "이재명",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
+   "keyword": "장흥군",
+   "traffic": "500+",
+   "label": "약 500회 이상",
    "cat": "사회·정치",
    "emo": "📰",
-   "move": "same",
+   "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "李 “비난하고 반발해도 해야할 일은 꼭 해내야 한다”",
-     "url": "https://www.donga.com/news/Politics/article/all/20261227/135269749/2",
-     "source": "동아일보"
+     "title": "성탄절 선물 사러 간 사이 참변‥\"숟가락으로 출입문 고정\"",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003310_37004.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "李, X에 글 9개 \"기득권 반발은 따르기 마련\"...대학생 집회엔 침묵",
-     "url": "https://www.chosun.com/politics/politics_general/2026/12/27/PENIW7SB5JFATEP3JGFLQTOBMI/",
-     "source": "조선일보"
-    },
-    {
-     "title": "李대통령, 국힘에 '필버 철회' 요청…'한은 이전 반대' 비판도(종합2보)",
-     "url": "https://www.yna.co.kr/view/AKR20261226028452001",
+     "title": "\"마지막 인사라도 해주고 싶어\"…세 남매 빈소에 애도 발길",
+     "url": "https://www.yna.co.kr/view/AKR20261227036000054",
      "source": "연합뉴스"
+    },
+    {
+     "title": "성탄절 선물 사러 간 사이 참변…삼남매 화재 합동감식",
+     "url": "https://news.jtbc.co.kr/article/NB12334940",
+     "source": "JTBC"
     }
    ],
    "safe": false
   },
   {
-   "rank": 6,
-   "keyword": "박승규",
+   "rank": 5,
+   "keyword": "도루",
    "traffic": "500+",
    "label": "약 500회 이상",
    "cat": "스포츠",
@@ -153,54 +125,82 @@
    "delta": 0,
    "news": [
     {
-     "title": "\"적응하면 테임즈급 활약 기대\" SSG가 구자욱에 308억 베팅한 이유, '美 107홈런' 거포에게 있었다",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/26/MJTDENZVMIYGEZDBMU3TKOJYG4/",
-     "source": "조선일보"
+     "title": "“도루·병살·사구…야구용어 바꾸자” 日고교야구 ‘폭언 방지 대책’에 갑론을박",
+     "url": "https://www.seoul.co.kr/news/international/japan/2026/12/27/20261227500012",
+     "source": "서울신문"
     },
     {
-     "title": "'2군 출발→데뷔 첫 KS 우승' 삼성 안방마님 꿈꾸는 26살 포수, \"내년은 너야\" 강민호 한마디에 \"내가 보여줘야\"",
-     "url": "https://m.news.nate.com/view/20261224n03252",
-     "source": "네이트"
+     "title": "도루 용어 변경 추진…미야기 고교야구 ‘ST’ 검토",
+     "url": "https://news.jkn.co.kr/post/1200345",
+     "source": "재경일보"
     },
     {
-     "title": "308억 구자욱 떠난 자리, '계약금 3000만 원' 9라운더가 채울까… KS 타율 5할 박승규의 2027년",
-     "url": "https://www.fnnews.com/news/202612240644393595",
-     "source": "파이낸셜뉴스"
+     "title": "'과도한 말꼬리 잡기 vs 시대가 변했다' 日 고교야구계에 불붙은 야구 용어 논쟁",
+     "url": "https://isplus.com/article/view/isp202612210062",
+     "source": "일간스포츠"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 6,
+   "keyword": "자녀",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "'5억' 들고 은퇴했는데…\"74세부터 잔고 0원\" 섬뜩한 경고",
+     "url": "https://www.hankyung.com/article/2026122740207",
+     "source": "한국경제"
+    },
+    {
+     "title": "5억 있어도 74세에 빈털터리 된다?…\"자녀 지원에 선 그어야\"",
+     "url": "https://www.newsis.com/view/NISX20261226_0003924276",
+     "source": "뉴시스"
+    },
+    {
+     "title": "돈 많은 스크루지가 은퇴자에게 던지는 질문",
+     "url": "https://www.koreatimes.com/article/11636820",
+     "source": "미주한국일보"
     }
    ],
    "safe": true
   },
   {
    "rank": 7,
-   "keyword": "한화오션",
+   "keyword": "고속철도",
    "traffic": "500+",
    "label": "약 500회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
+   "cat": "날씨·생활",
+   "emo": "🌤",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "경남 거제 한화오션서 40대 근로자 추락해 숨져",
-     "url": "https://www.yna.co.kr/view/MYH20261226004100038",
-     "source": "연합뉴스"
+     "title": "수색~광명 고속철도 기본설계 착수 철도망 확충 ‘속도’",
+     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045245",
+     "source": "기호일보"
     },
     {
-     "title": "중장비 사고 예방 TF까지 꾸린 한화오션…성탄절에 또 사망사고",
-     "url": "https://www.greened.kr/news/articleView.html?idxno=358687",
-     "source": "녹색경제신문"
+     "title": "광명시 철도망 확충 가시화…GTX-D·광명시흥선 국가철도망",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793611",
+     "source": "국제뉴스"
     },
     {
-     "title": "성탄절에도 일하던 조선소 작업자 추락사…트레일러·고소차 충돌",
-     "url": "https://www.donga.com/news/Society/article/all/20261226/135268868/1",
-     "source": "동아일보"
+     "title": "서울~광명 KTX 10분 시대 눈앞…수색~광명 고속철도 설계 ‘돌입’",
+     "url": "http://www.joongboo.com/news/articleView.html?idxno=363746242",
+     "source": "중부일보"
     }
    ],
-   "safe": false
+   "safe": true
   },
   {
    "rank": 8,
-   "keyword": "조상우",
+   "keyword": "박지훈 두산",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "스포츠",
@@ -209,47 +209,75 @@
    "delta": 0,
    "news": [
     {
-     "title": "150억 나성범 마지막 해에 100억 홍창기가 왔다… 올봄 터지면 KIA '조기 다년계약' 버튼 누를수도",
-     "url": "https://www.fnnews.com/news/202612252237229940",
-     "source": "파이낸셜뉴스"
+     "title": "프로야구 LG, FA 박동원 보상선수로 내야수 박지훈 지명",
+     "url": "https://www.yna.co.kr/view/AKR20261227033800007",
+     "source": "연합뉴스"
     },
     {
-     "title": "KIA 이래서 15억 투자했나...'리그 1위' 이 선수 가치 더 올라갈까",
-     "url": "https://www.xportsnews.com/article/2232393",
-     "source": "엑스포츠뉴스"
+     "title": "LG 트윈스, FA 박동원 보상선수로 두산 내야수 박지훈 지명",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261227145700Yrq",
+     "source": "연합뉴스TV"
     },
     {
-     "title": "[인터뷰] 3할 31홈런, 건강 되찾은 나성범 “자존감 무너졌었다”",
-     "url": "https://www.ilyo.co.kr/?ac=article_view&entry_id=514245",
-     "source": "일요신문"
+     "title": "2027 시즌은 모든 팀이 ‘윈나우’ 모드",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=61081",
+     "source": "주간조선"
     }
    ],
    "safe": true
   },
   {
    "rank": 9,
-   "keyword": "lg이노텍",
+   "keyword": "철도",
    "traffic": "200+",
    "label": "약 200회 이상",
-   "cat": "IT·테크",
-   "emo": "💻",
+   "cat": "기타",
+   "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "삼성전기 MLCC 부산 8000억 투입, AI 서버 공급난에 2028년 양산",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=855277",
-     "source": "제민일보"
+     "title": "철도화물 수송량 수년 만에 반등…올해 1856만t 전망",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=376650",
+     "source": "전기신문"
     },
     {
-     "title": "질주하는 삼성전기, 반등하는 LG이노텍…AI 수요에 전망 `맑음`",
-     "url": "https://m.ddaily.co.kr/page/view/2026122417124306917",
-     "source": "디지털데일리"
+     "title": "코레일 “철도화물 수송량 장기 하락세 끊고 반등…올해 1856만t\"",
+     "url": "https://www.busan.com/view/busan/view.php?code=2026122712455483115",
+     "source": "부산일보"
     },
     {
-     "title": "[단독] 삼성전기, 부산 MLCC 공장에 8000억 투자…AI·전장 수요 대응",
-     "url": "https://www.hankyung.com/article/202612251927i",
-     "source": "한국경제"
+     "title": "코레일 \"철도화물 수송량 1천856만t, 감소 추세 끊고 반등\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911228",
+     "source": "SBS 뉴스"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 10,
+   "keyword": "사발렌카",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "스포츠",
+   "emo": "⚾",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "‘19세’ 안드레예바, 세계 2위 사발렌카 꺾고 ‘더 식스’ 우승",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749034",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "[사진]'더 식스' 결승전 찾은 최태원 SK 회장",
+     "url": "https://biz.chosun.com/sports/sports_photo/2026/12/27/G5RDAOJTMU2WMZTFMI4TGMBYMM/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "[포토] '네이버X현대카드 THE SIX' 찾은 권상우",
+     "url": "https://www.mt.co.kr/sports/2026/12/27/2026122713430950427",
+     "source": "머니투데이"
     }
    ],
    "safe": true
