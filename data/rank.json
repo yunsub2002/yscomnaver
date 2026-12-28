@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T01:16:00+09:00",
- "prev_updated": "2026-12-28T14:58:00+09:00",
+ "updated": "2026-12-29T04:12:00+09:00",
+ "prev_updated": "2026-12-29T01:16:00+09:00",
  "items": [
   {
    "rank": 1,
@@ -9,23 +9,23 @@
    "label": "약 2,000회 이상",
    "cat": "IT·테크",
    "emo": "💻",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
-     "title": "[단독] SK하이닉스, ‘3D 적층 디램’ 넥스트 HBM으로 낙점…삼성과 정면 승부",
-     "url": "https://www.hankyung.com/article/202612285925i",
-     "source": "한국경제"
-    },
-    {
-     "title": "삼전닉스, 7세대 AI메모리 ‘HBM4E’ 패권전쟁 본격화",
-     "url": "https://dbr.donga.com/kfocus/view/article_no/4244",
-     "source": "동아비즈니스리뷰"
-    },
-    {
-     "title": "中관영지, SK하이닉스 차세대 메모리 양산에 '한중 협력' 요구",
-     "url": "https://www.yna.co.kr/view/AKR20261228083200083",
+     "title": "삼성전자, 새해 첫날부터 세일 페스타…스마트폰도 행사 대상",
+     "url": "https://www.yna.co.kr/view/AKR20261228024500003",
      "source": "연합뉴스"
+    },
+    {
+     "title": "삼성전자, 스마트폰 더하고 소상공인 혜택 넓힌 ‘2027 삼성전자 세일 페스타’ 진행 - 삼성전자 뉴스룸",
+     "url": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0-%EB%8D%94%ED%95%98%EA%B3%A0-%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8-%ED%98%9C%ED%83%9D-%EB%84%93%ED%9E%8C-2027-%EC%82%BC",
+     "source": "samsung.com"
+    },
+    {
+     "title": "'삼세페'서 갤럭시Z폴드8도 세일한다...스마트폰 첫 포함",
+     "url": "https://www.fnnews.com/news/202612280931281636",
+     "source": "파이낸셜뉴스"
     }
    ],
    "safe": true
@@ -33,11 +33,11 @@
   {
    "rank": 2,
    "keyword": "옥주현",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
    "cat": "연예·방송",
    "emo": "🎬",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -51,50 +51,22 @@
      "source": "Chosunbiz"
     },
     {
-     "title": "핑클, KBS 설 특집 컴백쇼 ‘나우핑클’ 내년 2월 7일 공개 [공식]",
-     "url": "https://www.mk.co.kr/news/broadcasting-service/12244098",
-     "source": "매일경제"
+     "title": "핑클, 2월 설특집쇼 ‘나우핑클’ 선보인다",
+     "url": "https://www.munhwa.com/article/11641729",
+     "source": "문화일보"
     }
    ],
    "safe": true
   },
   {
    "rank": 3,
-   "keyword": "달 착륙",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "IT·테크",
-   "emo": "💻",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "달 착륙 영상은 조작됐을까…AI가 찾아낸 또 하나의 증거",
-     "url": "https://weekly.khan.co.kr/article/202612281611001",
-     "source": "주간경향"
-    },
-    {
-     "title": "발자국만 남겼던 달… 이젠 삶의 터전 일군다",
-     "url": "https://www.khan.co.kr/article/202612271922005",
-     "source": "경향신문"
-    },
-    {
-     "title": "NASA 달 기지에 군 보호 필요, 우주군 엄호 요청",
-     "url": "https://www.digitalfocus.news/news/articleView.html?idxno=26946",
-     "source": "디지털포커스"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 4,
    "keyword": "서울 이랜드 fc",
-   "traffic": "500+",
-   "label": "약 500회 이상",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
    "cat": "스포츠",
    "emo": "⚾",
-   "move": "new",
-   "delta": 0,
+   "move": "up",
+   "delta": 1,
    "news": [
     {
      "title": "[공식발표] \"목표는 오직 승격뿐!\" 서울E, 양발 풀백 김주성 품었다...'K리그2 베스트 11급' 수비수로 측면 보강 성공",
@@ -115,57 +87,85 @@
    "safe": true
   },
   {
+   "rank": 4,
+   "keyword": "달 착륙",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "IT·테크",
+   "emo": "💻",
+   "move": "down",
+   "delta": -1,
+   "news": [
+    {
+     "title": "달 착륙 영상은 조작됐을까…AI가 찾아낸 또 하나의 증거",
+     "url": "https://weekly.khan.co.kr/article/202612281611001",
+     "source": "주간경향"
+    },
+    {
+     "title": "달 착륙 조작설, AI가 54년 전 영상을 분석했더니…중력가속도 1.75의 의미는? > 뉴스",
+     "url": "https://www.xn--z92b13lg5f73m.com/bbs/board.php?bo_table=news&wr_id=3625",
+     "source": "진해신문"
+    },
+    {
+     "title": "달 착륙 조작설 반박할 새 단서…AI가 계산한 중력가속도",
+     "url": "https://dosyahaber.com/post/ko-c054af3a-17537384628869",
+     "source": "Dosya Haber"
+    }
+   ],
+   "safe": true
+  },
+  {
    "rank": 5,
    "keyword": "카카오",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "IT·테크",
    "emo": "💻",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
-     "title": "네이버클라우드 해킹에 공공 200여곳 영향…해커 형사고소 추진",
-     "url": "https://www.yna.co.kr/view/AKR20261227029200017",
+     "title": "카카오모빌리티, 서울시 자율주행 사업 연장…안전 기능 강화",
+     "url": "https://www.yna.co.kr/view/AKR20261228037900017",
      "source": "연합뉴스"
     },
     {
-     "title": "카카오클라우드 뚫렸다…관리자 계정 탈취에 개인정보 유출",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=03998326645683112&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "카카오T 텃밭 흔드는 티머니GO·셔클…강남 심야 자율주행택시 '3파전'",
+     "url": "https://v.daum.net/v/KO1fb7tWdM",
+     "source": "Daum"
     },
     {
-     "title": "카카오클라우드 뚫렸다…NHN·네이버 이어 클라우드 해킹 확산",
-     "url": "https://www.sedaily.com/article/20131851",
-     "source": "서울경제"
+     "title": "티머니모빌리티, 티머니GO서 서울 자율주행택시 호출 서비스 개시",
+     "url": "https://www.lawissue.co.kr/view.php?ud=202612281146597809204ead0791_12",
+     "source": "로이슈"
     }
    ],
-   "safe": false
+   "safe": true
   },
   {
    "rank": 6,
-   "keyword": "서울 경전철 서부선",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
+   "keyword": "전라남도",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "기타",
+   "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "[속보]서부선 민자투자사업자 재공고 불발···서울시 ‘재정사업’ 전환한다",
-     "url": "https://www.khan.co.kr/article/202612281828001",
-     "source": "경향신문"
+     "title": "대한전문건설협회 전라남도회, 5년 연속 미래인재 육성 힘 보태",
+     "url": "https://www.nocutnews.co.kr/news/6628040",
+     "source": "노컷뉴스"
     },
     {
-     "title": "서부선, 재공고에도 민자 유찰…재정사업으로 전환",
-     "url": "https://www.electimes.com/news/articleView.html?idxno=376713",
-     "source": "전기신문"
+     "title": "전남전문건설협, 꿈실현금1000만 원 기탁",
+     "url": "https://www.newsis.com/view/NISX20261228_0003925815",
+     "source": "뉴시스"
     },
     {
-     "title": "서울 서부선 민간사업자 모집 재공고에도 유찰…\"재정사업 전환\"",
-     "url": "https://www.yna.co.kr/view/AKR20261228155800004",
-     "source": "연합뉴스"
+     "title": "강원도회 철원군협의회, 철원군에 지역인재 육성 장학금 4100만원 전달",
+     "url": "https://www.koscaj.com/news/articleView.html?idxno=328228",
+     "source": "대한전문건설신문"
     }
    ],
    "safe": true
@@ -177,23 +177,23 @@
    "label": "약 100회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
-     "title": "롯데그룹, 김장·채용박람회·드림카페·워터파크… 계열사별 맞춤형 사회공헌",
-     "url": "https://www.busan.com/view/busan/view.php?code=2026122817333981766",
-     "source": "부산일보"
+     "title": "2027년 새해 카운트다운, 광화문·명동 전광판 16곳서 동시에",
+     "url": "https://www.yna.co.kr/view/AKR20261228050700004",
+     "source": "연합뉴스"
     },
     {
-     "title": "소화전·지팡이·창틀…동네 곳곳 묻어난다 기업의 '보이지 않는 손'",
-     "url": "https://www.hankyung.com/article/2026122849861",
-     "source": "한국경제"
+     "title": "새해 창립 60주년 롯데…‘롯데월드타워’ 카운트다운 빛으로 물든다",
+     "url": "https://www.khan.co.kr/article/202612281438001",
+     "source": "경향신문"
     },
     {
-     "title": "겨울을 따뜻하게 하는 ‘자이언츠의 나눔’…롯데 선후배 한 자리에! 지역사회 나눔 활동 진행",
-     "url": "https://www.sportsseoul.com/news/read/1657991",
-     "source": "스포츠서울"
+     "title": "[포토타임] 롯데월드타워서 2만8000발 불꽃쇼…‘붉은 양의 해’ 밝힌다",
+     "url": "https://www.koreadaily.com/article/20261227232318471",
+     "source": "미주중앙일보"
     }
    ],
    "safe": true
@@ -205,7 +205,7 @@
    "label": "약 100회 이상",
    "cat": "연예·방송",
    "emo": "🎬",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -231,28 +231,28 @@
    "keyword": "에이티즈",
    "traffic": "100+",
    "label": "약 100회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
+   "cat": "연예·방송",
+   "emo": "🎬",
+   "move": "same",
    "delta": 0,
    "news": [
     {
-     "title": "신동엽, '재산 400~500억설'에 입 열었다..\"대대로 잘 살았다\" (짠한형)",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/28/GM2TIZDEGY2DAMJZMU3GGOLFGE/",
-     "source": "Chosunbiz"
+     "title": "에이티즈 소속사, 멤버 열애설에 \"허위 사실 유포 법적 대응\"",
+     "url": "https://www.yna.co.kr/view/AKR20261228080400005",
+     "source": "연합뉴스"
     },
     {
-     "title": "“전세기가 더 싸다” 에이티즈 우영, 돈 많이 벌어서 타는 줄 알았는데…반전 이유",
-     "url": "https://www.sportsseoul.com/news/read/1659240",
-     "source": "스포츠서울"
+     "title": "인천 투어 앞둔 에이티즈, 악플 전쟁 돌입...소속사 \"악성게시물·루머에 선처 없다\"",
+     "url": "https://www.kyeonggi.com/article/20261228580524",
+     "source": "경기일보"
     },
     {
-     "title": "에이티즈 우영, 신동엽 삼킨 '불후' 성대모사…대폭소",
-     "url": "https://www.news1.kr/entertain/broadcast-tv/6400803",
-     "source": "뉴스1"
+     "title": "“에이티즈 산, 연인과 성탄절 식사” 의혹에…소속사 “법적 대응”",
+     "url": "https://www.koreadaily.com/article/20261228061611457",
+     "source": "미주중앙일보"
     }
    ],
-   "safe": true
+   "safe": false
   }
  ]
 }
