@@ -1,66 +1,122 @@
 {
- "updated": "2026-12-28T11:15:00+09:00",
- "prev_updated": "2026-12-28T08:41:00+09:00",
+ "updated": "2026-12-28T14:58:00+09:00",
+ "prev_updated": "2026-12-28T11:15:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "장례",
-   "traffic": "5000+",
-   "label": "약 5,000회 이상",
+   "keyword": "땅집고",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
+   "cat": "연예·방송",
+   "emo": "🎬",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "허경환, 9세 연하 예비신부에 애정…“저보다 훨씬 나은 분”",
+     "url": "https://www.mk.co.kr/news/hot-issues/12243896",
+     "source": "매일경제"
+    },
+    {
+     "title": "\"이세희 닮은, 9살 연하 마케팅女\" 허경환, AI 의심 속 '007작전' ♥story싹 공개 [종합]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/GM4TSMBXMY3WCZBUGM4TCZJRGQ/",
+     "source": "조선일보"
+    },
+    {
+     "title": "‘결혼’ 허경환, 서장훈에 축의금 5억 원 요구…김광규는 “30만 원 이상 안 해”",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261228/135274476/1",
+     "source": "동아일보"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 2,
+   "keyword": "병무청",
+   "traffic": "500+",
+   "label": "약 500회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "3일장 치르는데 1700만원… 유족들은 장례 영수증에 한숨",
-     "url": "https://www.chosun.com/national/welfare-medical/2026/12/28/FWYONVQ2MNBB5JXUXCNBQIKLVA/",
-     "source": "조선일보"
+     "title": "병무청, 제19기 청춘예찬기자단 공개 모집",
+     "url": "https://www.munhwa.com/article/11641574",
+     "source": "문화일보"
     },
     {
-     "title": "[장례식장의 경영학 1] 사망자 늘어도 장례식장 경영환경은 제각각",
-     "url": "http://www.sjnews.co.kr/news/articleView.html?idxno=76097",
-     "source": "상조장례뉴스"
+     "title": "병무청, 제19기 '청춘예찬기자단' 모집…영상기자 비중 확대",
+     "url": "https://www.news1.kr/diplomacy/defense-diplomacy/6399864",
+     "source": "뉴스1"
     },
     {
-     "title": "2026년 올해 상조·장례업계에 울린 가장 큰 경고음",
-     "url": "https://www.sjtv.co.kr/m/view.php?idx=1769",
-     "source": "장례인뉴스"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 2,
-   "keyword": "수출규제",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "IT·테크",
-   "emo": "💻",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "트럼프 \"대중 반도체 수출통제법 서명 않고 발효 허용\"",
-     "url": "https://imnews.imbc.com/news/2026/world/article/10003492_36925.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "코스피 소폭 하락 출발…외국인·기관, 장 초반 3500억 순매도",
-     "url": "https://stock.mk.co.kr/news/view/1224056",
-     "source": "매일경제 마켓"
-    },
-    {
-     "title": "[특징주] 삼전·닉스, 미중 반도체 전운에 장초반 1%대 약세",
-     "url": "https://www.yna.co.kr/view/AKR20261228034100008",
-     "source": "연합뉴스"
+     "title": "부산울산병무청, 내년 4월 입영 각 軍 현역병 모집",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3794336",
+     "source": "국제뉴스"
     }
    ],
    "safe": true
   },
   {
    "rank": 3,
-   "keyword": "연세대학교",
+   "keyword": "공군",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "백설공주 옷까지… 최정예 F-35 조종사들 분장시킨 비행단장",
+     "url": "https://www.chosun.com/politics/diplomacy-defense/2026/12/28/PE2VFLSXZJGSHMSA2WG3TDVEBQ/",
+     "source": "조선일보"
+    },
+    {
+     "title": "[단독] '부대장 가면' 쓰고 코스프레…\"자괴감\" 공군 발칵",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911428",
+     "source": "SBS 뉴스"
+    },
+    {
+     "title": "최정예 전투기 조종사에 백설공주 분장놀이 제안한 비행단장",
+     "url": "https://www.newsis.com/view/NISX20261228_0003925499",
+     "source": "뉴시스"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 4,
+   "keyword": "비료",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "농진청, 공익직불제 비료 기준 강화… 토양검사 3차->2차로 판정 끝낸다",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010543",
+     "source": "아시아투데이"
+    },
+    {
+     "title": "공익직불금 비료 사용기준 강화…토양검사 두 차례 부적합 땐 10% 감액",
+     "url": "https://www.metroseoul.co.kr/article/20261227500287",
+     "source": "메트로신문"
+    },
+    {
+     "title": "“3차 판정 폐지”…공익직불제 비료 검사, 2차서 감액 결정",
+     "url": "https://www.jeonmin.co.kr/news/articleView.html?idxno=452907",
+     "source": "전민일보"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 5,
+   "keyword": "한국경제신문",
    "traffic": "500+",
    "label": "약 500회 이상",
    "cat": "사회·정치",
@@ -69,110 +125,26 @@
    "delta": 0,
    "news": [
     {
-     "title": "교육부, 전국 대학에 '해외 IP 접속 제한' 등 보안 강화 권고",
-     "url": "https://imnews.imbc.com/news/2026/society/article/10003531_36918.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "연세대서 계좌번호 등 개인정보 유출…수사 의뢰",
-     "url": "https://www.yna.co.kr/view/MYH20261227008300038",
+     "title": "\"불법탄핵\"vs\"탄핵촉구\"…주말 도심 영하 한파속 찬반집회 맞서",
+     "url": "https://www.yna.co.kr/view/AKR20261226043000004",
      "source": "연합뉴스"
     },
     {
-     "title": "연세대 두달만에 또 개인정보 사고…주민번호·병역정보까지 유출",
-     "url": "https://www.khan.co.kr/article/202612271432001",
-     "source": "경향신문"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 4,
-   "keyword": "이효리",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "이상순, 미주신경 기능 저하 후유증 고백 “아직 괜찮지 않아”",
-     "url": "https://www.donga.com/news/Entertainment/article/all/20261227/135273349/1",
-     "source": "동아일보"
+     "title": "[국제칼럼] 사법권력은 절제됐는가",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261228.22023008853",
+     "source": "국제신문"
     },
     {
-     "title": "'이효리♥' 이상순, 미주신경기능저하 투병 후 안타까운 근황 \"아무것도 못하고 누워있어\"",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/27/MI2GKNTFGUZGIOBQGY4DCOJYGE/",
-     "source": "조선일보"
-    },
-    {
-     "title": "“이 집을 누가 샀는데”라던 이상순…건강 이상 겪은 남편에게 2층 작업실 내준 이효리",
-     "url": "https://www.mk.co.kr/news/entertain/12243864",
-     "source": "매일경제"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 5,
-   "keyword": "극우",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "김민석 친형 김민웅, 재계 총수 겨냥 ‘曺 탄핵반대 배후설’ 주장",
-     "url": "https://www.chosun.com/politics/assembly/2026/12/28/MDYERZSTBZANJO6S5X4ETBT3AM/",
-     "source": "조선일보"
-    },
-    {
-     "title": "박원석 “김어준, 대학생 시위 ‘배후 조종’ 빌드업…지금 그 방송 나가면 안 돼”",
-     "url": "https://www.khan.co.kr/article/202612261136001",
-     "source": "경향신문"
-    },
-    {
-     "title": "잇따라 민주당 흔드는 친여 스피커... 野 “절연 선언부터”",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01804006645682784&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "’사법개혁’부터 ’대법원장 탄핵’까지…사법부 혼돈",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261228054322NYc",
+     "source": "연합뉴스TV"
     }
    ],
    "safe": false
   },
   {
    "rank": 6,
-   "keyword": "정치",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "김민석, 이언주·곽상언 ‘조희대 탄핵소추 취소’ 주장에 “징계 갈 수도”",
-     "url": "https://www.khan.co.kr/article/202612280959001",
-     "source": "경향신문"
-    },
-    {
-     "title": "박지원 \"호남서 曺 탄핵 강하게 지지…인사문제는 걱정\"",
-     "url": "https://www.fnnews.com/news/202612280949021838",
-     "source": "파이낸셜뉴스"
-    },
-    {
-     "title": "김민석 ‘曺 탄핵 기각’ 질문에 “내 거취 연결할 사안 아냐”",
-     "url": "https://www.chosun.com/politics/assembly/2026/12/28/WNP5Q7YID5HJFAS4K66ZLU37YA/",
-     "source": "조선일보"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 7,
-   "keyword": "연말정산",
+   "keyword": "아폴로 8호",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "IT·테크",
@@ -181,82 +153,110 @@
    "delta": 0,
    "news": [
     {
-     "title": "李대통령 \"언제까지 무료 보장될지 누가 알겠나\"...연일 AI 자립 강조",
-     "url": "https://zdnet.co.kr/view/?no=20261227070602",
-     "source": "지디넷코리아"
+     "title": "아폴로 8호에 찍힌 中 핵실험…AI가 58년 만에 찾아냈다",
+     "url": "https://www.chosun.com/economy/science/2026/12/28/42KETXAVPJH6BNAAHKPPEMVUNU/",
+     "source": "조선일보"
     },
     {
-     "title": "靑 AI수석 \"AI 독자기술 유무, 핵무기 보유 여부만큼 차이\"",
-     "url": "https://www.yna.co.kr/view/AKR20261227032600001",
-     "source": "연합뉴스"
+     "title": "AI가 찾았다… 58년 전 아폴로 8호 사진 속 ‘中 핵실험 추정 섬광’",
+     "url": "https://www.segye.com/newsView/20261225504620",
+     "source": "세계일보"
     },
     {
-     "title": "[단독] ‘독자 모델’ 강조 ‘모두의 AI’, ‘미국 GPT’로 이미지 생성",
-     "url": "https://www.sisajournal.com/news/articleView.html?idxno=398849",
-     "source": "시사저널"
+     "title": "클로드, 58년 전 아폴로 사진 분석...\"중국 핵폭발 포착한 듯\"",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218880",
+     "source": "AI타임스"
     }
    ],
    "safe": false
   },
   {
-   "rank": 8,
-   "keyword": "지역화폐",
+   "rank": 7,
+   "keyword": "스테픈 커리",
    "traffic": "200+",
    "label": "약 200회 이상",
+   "cat": "스포츠",
+   "emo": "⚾",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "[골든스테이트 미네소타] 코디 윌리엄스, 긴팔로 쑥~",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3794355",
+     "source": "국제뉴스"
+    },
+    {
+     "title": "28점 11리바 더블더블…골든스테이트 3연패 끊은 신인 렌더보그",
+     "url": "https://www.kukinews.com/article/view/kuk202612280086",
+     "source": "쿠키뉴스"
+    },
+    {
+     "title": "오늘은 내가 해결사! '경기 막판 7연속 득점' 렌데보그→골든스테이트, 미네소타에 1점 차 역전승…커리, 23득점+3점포 5개 '지원사격'",
+     "url": "https://www.mydaily.co.kr/page/view/2026122813445069030",
+     "source": "마이데일리"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 8,
+   "keyword": "bnk부산은행",
+   "traffic": "100+",
+   "label": "약 100회 이상",
    "cat": "경제·재테크",
    "emo": "💰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "아산시, 아산페이 올해 추진시책 중 으뜸",
-     "url": "https://www.viva100.com/article/20261228500014",
-     "source": "브릿지경제"
+     "title": "해운금융 민간자본 참여 확대 모색… KMI·해운협회 포럼 개최",
+     "url": "https://www.asiae.co.kr/realtime/sokbo_viewNew.htm?idxno=2026122509285943964",
+     "source": "아시아경제"
     },
     {
-     "title": "천안·아산 시민 “지역화폐가 올해 최대뉴스”",
-     "url": "https://www.kukinews.com/article/view/kuk202612280019",
-     "source": "쿠키뉴스"
+     "title": "BNK부산은행, 운임채권 유동화 프로그램 운영",
+     "url": "https://www.ksg.co.kr/news/main_newsView.jsp?pNum=148819",
+     "source": "코리아쉬핑가제트"
     },
     {
-     "title": "아산시민이 뽑은 올해 최고 시책은 '아산페이'…반도체·삼성 투자 뒤이어",
-     "url": "https://news.tf.co.kr/read/national/2405883.htm",
-     "source": "더팩트"
+     "title": "국적선사 선박금융 32% 중국계 리스 의존…국내 민간금융 확대 시급",
+     "url": "http://www.haesanews.com/news/articleView.html?idxno=154094",
+     "source": "해사신문"
     }
    ],
    "safe": true
   },
   {
    "rank": 9,
-   "keyword": "중동",
+   "keyword": "온통대전",
    "traffic": "100+",
    "label": "약 100회 이상",
-   "cat": "기타",
-   "emo": "🔎",
+   "cat": "IT·테크",
+   "emo": "💻",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "美밴스·베선트, 이란에 직접협상 제안 서한‥이란은 무응답",
-     "url": "https://imnews.imbc.com/news/2026/world/article/10003537_36925.html",
-     "source": "MBC 뉴스"
+     "title": "대전서 50만원 쓰면 5만5000원 돌려받는다···온통대전 캐시백 ‘최대 16%’",
+     "url": "https://www.khan.co.kr/article/202612281023001",
+     "source": "경향신문"
     },
     {
-     "title": "[국제경제 10대 뉴스-①] 미·이란 전쟁과 워시號 출범",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451459",
-     "source": "연합인포맥스"
+     "title": "대전시, 내년 온통대전 충전 한도 50만원·캐시백 11%",
+     "url": "https://www.yna.co.kr/view/AKR20261228046500063",
+     "source": "연합뉴스"
     },
     {
-     "title": "미국 밴스·베센트, 이란에 직접협상 제안 서한…이란은 무응답",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8749253",
-     "source": "KBS 뉴스"
+     "title": "새해 온통대전 혜택 커진다… AI 서비스 도입 추진",
+     "url": "https://www.dtnews24.com/news/articleView.html?idxno=818994",
+     "source": "디트NEWS24"
     }
    ],
    "safe": true
   },
   {
    "rank": 10,
-   "keyword": "구제역",
+   "keyword": "스코티 셰플러",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "기타",
@@ -265,19 +265,19 @@
    "delta": 0,
    "news": [
     {
-     "title": "청주·충주 농장 5곳서 구제역 추가 발생…가축 151마리 처분",
-     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120071",
-     "source": "충청매일"
+     "title": "PGA 투어 평균 상금은 33억…3명 중 2명은 평균 이하",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01849926645682784&mediaCodeNo=257",
+     "source": "이데일리"
     },
     {
-     "title": "신용한 지사, 구제역 예방 특별지시 시군 시달…\"방역 강화\"",
-     "url": "https://www.newsis.com/view/NISX20261228_0003925488",
+     "title": "PGA 투어 총상금 7499억원 시대…김시우 137억원으로 전체 10위",
+     "url": "https://www.newsis.com/view/NISX20261228_0003925325",
      "source": "뉴시스"
     },
     {
-     "title": "충북도, 구제역 확산 방지 특별지시…추가 백신접종 나서",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3794077",
-     "source": "국제뉴스"
+     "title": "PGA 투어 역대 최고 돈잔치… 셰플러, 샷 한 번에 783만원",
+     "url": "https://www.seoul.co.kr/news/peoples/2026/12/28/20261228023002",
+     "source": "서울신문"
     }
    ],
    "safe": true
