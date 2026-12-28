@@ -1,86 +1,86 @@
 {
- "updated": "2026-12-28T08:41:00+09:00",
- "prev_updated": "2026-12-28T04:36:00+09:00",
+ "updated": "2026-12-28T11:15:00+09:00",
+ "prev_updated": "2026-12-28T08:41:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "조세",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
+   "keyword": "장례",
+   "traffic": "5000+",
+   "label": "약 5,000회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "다국적기업, 법정세율 하락했는데 실효세율은 상승 [글로벌 TAX]",
-     "url": "https://m.joseilbo.com/news/view.htm?newsid=582647",
-     "source": "조세일보"
+     "title": "3일장 치르는데 1700만원… 유족들은 장례 영수증에 한숨",
+     "url": "https://www.chosun.com/national/welfare-medical/2026/12/28/FWYONVQ2MNBB5JXUXCNBQIKLVA/",
+     "source": "조선일보"
     },
     {
-     "title": "세금에도 글로벌 국룰이 있다?! 디지털세와 글로벌 최저한세 15% - 영상 | 멀티미디어",
-     "url": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148978360",
-     "source": "대한민국 정책브리핑"
+     "title": "[장례식장의 경영학 1] 사망자 늘어도 장례식장 경영환경은 제각각",
+     "url": "http://www.sjnews.co.kr/news/articleView.html?idxno=76097",
+     "source": "상조장례뉴스"
     },
     {
-     "title": "글로벌 기업은 세금도 글로벌하게? - 영상 | 멀티미디어",
-     "url": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148978354",
-     "source": "대한민국 정책브리핑"
+     "title": "2026년 올해 상조·장례업계에 울린 가장 큰 경고음",
+     "url": "https://www.sjtv.co.kr/m/view.php?idx=1769",
+     "source": "장례인뉴스"
     }
    ],
    "safe": false
   },
   {
    "rank": 2,
-   "keyword": "머니투데이",
+   "keyword": "수출규제",
    "traffic": "500+",
    "label": "약 500회 이상",
-   "cat": "기타",
-   "emo": "🔎",
+   "cat": "IT·테크",
+   "emo": "💻",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "숙행, 상간 소송 패소 후 SNS 재개…\"용기 내서\"",
-     "url": "https://www.newsis.com/view/NISX20261227_0003925007",
-     "source": "뉴시스"
+     "title": "트럼프 \"대중 반도체 수출통제법 서명 않고 발효 허용\"",
+     "url": "https://imnews.imbc.com/news/2026/world/article/10003492_36925.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "'불륜 위자료 3000만원' 숙행, 1년 만에 SNS…\"용기 내서 올려\"",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/28/2026122806042231999",
-     "source": "머니투데이"
+     "title": "코스피 소폭 하락 출발…외국인·기관, 장 초반 3500억 순매도",
+     "url": "https://stock.mk.co.kr/news/view/1224056",
+     "source": "매일경제 마켓"
     },
     {
-     "title": "'상간소송 일부 패소' 숙행, 생활고 호소 3개월 만..신곡 발표 \"용기 내\"",
-     "url": "https://www.koreadaily.com/article/20261227031358711",
-     "source": "미주중앙일보"
+     "title": "[특징주] 삼전·닉스, 미중 반도체 전운에 장초반 1%대 약세",
+     "url": "https://www.yna.co.kr/view/AKR20261228034100008",
+     "source": "연합뉴스"
     }
    ],
    "safe": true
   },
   {
    "rank": 3,
-   "keyword": "캄보디아",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
+   "keyword": "연세대학교",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "계절근로자 데리러 간 경주시 공무원, 캄보디아서 '인신매매 혐의' 구금",
-     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003500_37012.html",
+     "title": "교육부, 전국 대학에 '해외 IP 접속 제한' 등 보안 강화 권고",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10003531_36918.html",
      "source": "MBC 뉴스"
     },
     {
-     "title": "[기획] 경주시, 농촌 일손 확보에만 급급했나…계절근로자 도입사업의 사각지대(중)",
-     "url": "https://m.ekn.kr/view.php?key=20261228022298544",
-     "source": "에너지경제신문"
+     "title": "연세대서 계좌번호 등 개인정보 유출…수사 의뢰",
+     "url": "https://www.yna.co.kr/view/MYH20261227008300038",
+     "source": "연합뉴스"
     },
     {
-     "title": "계절노동자 데리러 갔다가···경주시 공무원, 캄보디아서 인신매매 혐의로 구금",
-     "url": "https://www.khan.co.kr/article/202612271611001",
+     "title": "연세대 두달만에 또 개인정보 사고…주민번호·병역정보까지 유출",
+     "url": "https://www.khan.co.kr/article/202612271432001",
      "source": "경향신문"
     }
    ],
@@ -88,7 +88,7 @@
   },
   {
    "rank": 4,
-   "keyword": "대동",
+   "keyword": "이효리",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "기타",
@@ -97,18 +97,18 @@
    "delta": 0,
    "news": [
     {
-     "title": "`농슬라` 대동 몰락에 남품업체들 `날벼락`",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01525206645682784&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "이상순, 미주신경 기능 저하 후유증 고백 “아직 괜찮지 않아”",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261227/135273349/1",
+     "source": "동아일보"
     },
     {
-     "title": "[단독] 대동 M&A에 '세계 3위'印기업·美 PE 참전…ARS로 기사회생하나",
-     "url": "https://www.hankyung.com/article/202612241308r",
-     "source": "한국경제"
+     "title": "'이효리♥' 이상순, 미주신경기능저하 투병 후 안타까운 근황 \"아무것도 못하고 누워있어\"",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/27/MI2GKNTFGUZGIOBQGY4DCOJYGE/",
+     "source": "조선일보"
     },
     {
-     "title": "대동 인수전에···인도 타페·美 플래티넘 참여 저울질",
-     "url": "https://www.mk.co.kr/news/business/12243787",
+     "title": "“이 집을 누가 샀는데”라던 이상순…건강 이상 겪은 남편에게 2층 작업실 내준 이효리",
+     "url": "https://www.mk.co.kr/news/entertain/12243864",
      "source": "매일경제"
     }
    ],
@@ -116,7 +116,119 @@
   },
   {
    "rank": 5,
-   "keyword": "치프스 대 포티나이너스",
+   "keyword": "극우",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "김민석 친형 김민웅, 재계 총수 겨냥 ‘曺 탄핵반대 배후설’ 주장",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/28/MDYERZSTBZANJO6S5X4ETBT3AM/",
+     "source": "조선일보"
+    },
+    {
+     "title": "박원석 “김어준, 대학생 시위 ‘배후 조종’ 빌드업…지금 그 방송 나가면 안 돼”",
+     "url": "https://www.khan.co.kr/article/202612261136001",
+     "source": "경향신문"
+    },
+    {
+     "title": "잇따라 민주당 흔드는 친여 스피커... 野 “절연 선언부터”",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01804006645682784&mediaCodeNo=257",
+     "source": "이데일리"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 6,
+   "keyword": "정치",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "김민석, 이언주·곽상언 ‘조희대 탄핵소추 취소’ 주장에 “징계 갈 수도”",
+     "url": "https://www.khan.co.kr/article/202612280959001",
+     "source": "경향신문"
+    },
+    {
+     "title": "박지원 \"호남서 曺 탄핵 강하게 지지…인사문제는 걱정\"",
+     "url": "https://www.fnnews.com/news/202612280949021838",
+     "source": "파이낸셜뉴스"
+    },
+    {
+     "title": "김민석 ‘曺 탄핵 기각’ 질문에 “내 거취 연결할 사안 아냐”",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/28/WNP5Q7YID5HJFAS4K66ZLU37YA/",
+     "source": "조선일보"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 7,
+   "keyword": "연말정산",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "IT·테크",
+   "emo": "💻",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "李대통령 \"언제까지 무료 보장될지 누가 알겠나\"...연일 AI 자립 강조",
+     "url": "https://zdnet.co.kr/view/?no=20261227070602",
+     "source": "지디넷코리아"
+    },
+    {
+     "title": "靑 AI수석 \"AI 독자기술 유무, 핵무기 보유 여부만큼 차이\"",
+     "url": "https://www.yna.co.kr/view/AKR20261227032600001",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[단독] ‘독자 모델’ 강조 ‘모두의 AI’, ‘미국 GPT’로 이미지 생성",
+     "url": "https://www.sisajournal.com/news/articleView.html?idxno=398849",
+     "source": "시사저널"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 8,
+   "keyword": "지역화폐",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "경제·재테크",
+   "emo": "💰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "아산시, 아산페이 올해 추진시책 중 으뜸",
+     "url": "https://www.viva100.com/article/20261228500014",
+     "source": "브릿지경제"
+    },
+    {
+     "title": "천안·아산 시민 “지역화폐가 올해 최대뉴스”",
+     "url": "https://www.kukinews.com/article/view/kuk202612280019",
+     "source": "쿠키뉴스"
+    },
+    {
+     "title": "아산시민이 뽑은 올해 최고 시책은 '아산페이'…반도체·삼성 투자 뒤이어",
+     "url": "https://news.tf.co.kr/read/national/2405883.htm",
+     "source": "더팩트"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 9,
+   "keyword": "중동",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "기타",
@@ -125,19 +237,47 @@
    "delta": 0,
    "news": [
     {
-     "title": "49ers, Chiefs head to halftime tied 6-6",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-chiefs-head-to-halftime-tied-6-6",
-     "source": "NBC Sports"
+     "title": "美밴스·베선트, 이란에 직접협상 제안 서한‥이란은 무응답",
+     "url": "https://imnews.imbc.com/news/2026/world/article/10003537_36925.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "Fred Warner Picks Off Patrick Mahomes vs. the Kansas City Chiefs",
-     "url": "https://www.49ers.com/video/fred-warner-picks-off-patrick-mahomes-vs-the-kansas-city-chiefs",
-     "source": "San Francisco 49ers"
+     "title": "[국제경제 10대 뉴스-①] 미·이란 전쟁과 워시號 출범",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451459",
+     "source": "연합인포맥스"
     },
     {
-     "title": "NFL Week 16 live scores and updates: Latest from today’s games with Chiefs leading 49ers in fourth quarter",
-     "url": "https://www.nytimes.com/athletic/live-blogs/nfl-week-16-scores-live-updates-standings-playoff-picture/mrHNB3fmsHzB/",
-     "source": "The New York Times"
+     "title": "미국 밴스·베센트, 이란에 직접협상 제안 서한…이란은 무응답",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8749253",
+     "source": "KBS 뉴스"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 10,
+   "keyword": "구제역",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "청주·충주 농장 5곳서 구제역 추가 발생…가축 151마리 처분",
+     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120071",
+     "source": "충청매일"
+    },
+    {
+     "title": "신용한 지사, 구제역 예방 특별지시 시군 시달…\"방역 강화\"",
+     "url": "https://www.newsis.com/view/NISX20261228_0003925488",
+     "source": "뉴시스"
+    },
+    {
+     "title": "충북도, 구제역 확산 방지 특별지시…추가 백신접종 나서",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3794077",
+     "source": "국제뉴스"
     }
    ],
    "safe": true
