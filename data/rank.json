@@ -1,44 +1,16 @@
 {
- "updated": "2026-12-30T01:29:00+09:00",
- "prev_updated": "2026-12-29T17:06:00+09:00",
+ "updated": "2026-12-30T01:37:00+09:00",
+ "prev_updated": "2026-12-30T01:29:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "삼성전기",
-   "traffic": "10000+",
-   "label": "약 1만 회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "마이크론도 손잡았다…사상 초유 '2조 잭팟' 터진 한국 회사",
-     "url": "https://www.hankyung.com/article/2026122991751",
-     "source": "한국경제"
-    },
-    {
-     "title": "삼성전기 15조 투자 약속에도…부지 찾느라 하세월",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912409",
-     "source": "SBS 뉴스"
-    },
-    {
-     "title": "AI 기판 납품에만 1년…삼성전기·LG이노텍, 10조 투자 승부수",
-     "url": "https://www.metroseoul.co.kr/article/20261229500861",
-     "source": "메트로신문"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 2,
    "keyword": "감염",
    "traffic": "500+",
    "label": "약 500회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
-   "delta": 0,
+   "move": "up",
+   "delta": 1,
    "news": [
     {
      "title": "[단독] 초등학교 집단 감염‥노로바이러스 급속 확산",
@@ -59,14 +31,14 @@
    "safe": true
   },
   {
-   "rank": 3,
+   "rank": 2,
    "keyword": "방송",
    "traffic": "500+",
    "label": "약 500회 이상",
    "cat": "연예·방송",
    "emo": "🎬",
-   "move": "new",
-   "delta": 0,
+   "move": "up",
+   "delta": 1,
    "news": [
     {
      "title": "'우수상' 김신영, 故 전유성 언급에 눈물..하차한 '정오의 희망곡'도 외쳤다! [2026 MBC 연예대상]",
@@ -87,13 +59,41 @@
    "safe": true
   },
   {
+   "rank": 3,
+   "keyword": "설현",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "연예·방송",
+   "emo": "🎬",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "‘천천히 강렬하게’ 김설현, 화제성 1위…‘민희’로 음원 차트까지 점령",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261229/135287886/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "드라마 속 가수가 현실 차트 14위 터뜨렸다…설현 ‘민희 제1집’ 3곡 전곡 멜론 핫100 진입",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=855992",
+     "source": "제민일보"
+    },
+    {
+     "title": "'천천히 강렬하게' 설현의 OST…멜론 핫100 진입",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911598",
+     "source": "SBS 뉴스"
+    }
+   ],
+   "safe": true
+  },
+  {
    "rank": 4,
    "keyword": "종합 부동산 세",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "경제·재테크",
    "emo": "💰",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -121,7 +121,7 @@
    "label": "약 200회 이상",
    "cat": "스포츠",
    "emo": "⚾",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -149,7 +149,7 @@
    "label": "약 200회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -177,7 +177,7 @@
    "label": "약 100회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -205,7 +205,7 @@
    "label": "약 100회 이상",
    "cat": "사회·정치",
    "emo": "📰",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -233,7 +233,7 @@
    "label": "약 100회 이상",
    "cat": "연예·방송",
    "emo": "🎬",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
