@@ -1,258 +1,174 @@
 {
- "updated": "2026-12-30T01:37:00+09:00",
- "prev_updated": "2026-12-30T01:29:00+09:00",
+ "updated": "2026-12-30T07:41:00+09:00",
+ "prev_updated": "2026-12-30T01:37:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "감염",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "up",
-   "delta": 1,
+   "keyword": "kia 타이거즈",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
+   "cat": "스포츠",
+   "emo": "⚾",
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "[단독] 초등학교 집단 감염‥노로바이러스 급속 확산",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003723_37004.html",
-     "source": "MBC 뉴스"
+     "title": "5년 전 LG 필승조로 꽃피웠던 50홀드 좌완, 17년 선수 생활 마침표…\"돌아보면 좋은 기억이 훨씬 더 많다\"",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/30/MZQTCN3GGY2WGM3DGQ3TCY3DGA/",
+     "source": "조선일보"
     },
     {
-     "title": "노로바이러스 감염 7주 연속 증가세…경남 양산에서 집단 감염",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8750043",
-     "source": "KBS 뉴스"
+     "title": "[오피셜] 아! '전격 은퇴' 공식발표, KIA 유니폼 벗는다 '17년 현역 생활' 아듀!... \"팬 여러분 덕분에 여기까지 올 수 있었다\"",
+     "url": "https://www.mt.co.kr/sports/2026/12/30/2026123001443791153",
+     "source": "머니투데이"
     },
     {
-     "title": "노로바이러스 환자 7주째 증가세...봄까지 유행 전망",
-     "url": "https://m.science.ytn.co.kr/program/view.php?s_mcd=0082&key=202612281104126852",
-     "source": "YTN 사이언스"
+     "title": "전격 선언! '넥센→SK→KT→LG→KIA' 35살 투수, 충격 방출→결국 유니폼 벗는다…\"선수 김대유 시간 마무리되지만, 팬들 덕분에\"",
+     "url": "https://mydaily.co.kr/page/view/2026122923363067937",
+     "source": "마이데일리"
     }
    ],
    "safe": true
   },
   {
    "rank": 2,
-   "keyword": "방송",
+   "keyword": "최불암",
    "traffic": "500+",
    "label": "약 500회 이상",
-   "cat": "연예·방송",
-   "emo": "🎬",
-   "move": "up",
-   "delta": 1,
-   "news": [
-    {
-     "title": "'우수상' 김신영, 故 전유성 언급에 눈물..하차한 '정오의 희망곡'도 외쳤다! [2026 MBC 연예대상]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/MY3TONJWMM2TGMBXHEZTGZRVMI/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "유재석 10번째냐 김연경 첫 대상이냐…전현무 “2파전” 기안84 “연경이가 받을 것 같다”",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=856135",
-     "source": "제민일보"
-    },
-    {
-     "title": "유쾌한 '구해줘 홈즈'",
-     "url": "https://www.news1.kr/photos/8286803",
-     "source": "뉴스1"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 3,
-   "keyword": "설현",
-   "traffic": "200+",
-   "label": "약 200회 이상",
    "cat": "연예·방송",
    "emo": "🎬",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "‘천천히 강렬하게’ 김설현, 화제성 1위…‘민희’로 음원 차트까지 점령",
-     "url": "https://www.donga.com/news/Entertainment/article/all/20261229/135287886/1",
+     "title": "[2026 우리 곁을 떠난 사람들 : 문화]국민배우 안성기·최불암, 60년 연극 무대 지킨 이호재…‘행동하는 수행자’ 명진 스님",
+     "url": "https://www.khan.co.kr/article/202612292044005",
+     "source": "경향신문"
+    },
+    {
+     "title": "명성에 걸맞는 아름다운 죽음 : 국민에 대한 또 하나의 봉사이다[김학준 칼럼]",
+     "url": "https://news.unn.net/news/articleView.html?idxno=603154",
+     "source": "한국대학신문"
+    },
+    {
+     "title": "[2026 연예계 3대 뉴스] 안방극장 지킨 두 거목… 국민배우들의 마지막 인사",
+     "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548488",
+     "source": "OBS경인TV"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 3,
+   "keyword": "사고",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "[사설]‘붕괴 조짐 경시-무단 계획 변경’이 서소문 고가 참변 불렀다",
+     "url": "https://www.donga.com/news/Opinion/article/all/20261229/135287965/2",
      "source": "동아일보"
     },
     {
-     "title": "드라마 속 가수가 현실 차트 14위 터뜨렸다…설현 ‘민희 제1집’ 3곡 전곡 멜론 핫100 진입",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=855992",
-     "source": "제민일보"
+     "title": "서소문 고가 97% 부식‥\"사고 전 사실상 붕괴\"",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10004091_37012.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "'천천히 강렬하게' 설현의 OST…멜론 핫100 진입",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911598",
-     "source": "SBS 뉴스"
+     "title": "시설물 4곳 중 1곳꼴 30년 노후… 건설사 새 먹거리 ‘해체’",
+     "url": "https://m.ekn.kr/view.php?key=20261229028319168",
+     "source": "에너지경제신문"
     }
    ],
    "safe": true
   },
   {
    "rank": 4,
-   "keyword": "종합 부동산 세",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
-   "move": "same",
+   "keyword": "경제",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "2027년 넘기면 양도세 수억원 '껑충'…현직 세무사의 조언",
-     "url": "https://www.hankyung.com/article/202612086790i",
-     "source": "한국경제"
+     "title": "“월 1만 원씩 빚 갚으면 되네?”…내년 신설 정책대출 봤더니 [잇슈 머니]",
+     "url": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8749220",
+     "source": "KBS 뉴스"
     },
     {
-     "title": "[춘추세평] 집, 이제는 '얼마나 오래 살았나'로 세금 매겨진다",
-     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340423",
-     "source": "인천일보"
+     "title": "이억원, 전통시장서 민생대책 직접 소개…\"성장 온기 골목까지\"",
+     "url": "https://www.yna.co.kr/view/AKR20261229130900002",
+     "source": "연합뉴스"
     },
     {
-     "title": "“갭투자 차단, 실거주 유리”…내년 바뀌는 부동산 룰 ‘내 집 마련’ 전략은",
-     "url": "https://www.mk.co.kr/news/realestate/12245167",
-     "source": "매일경제"
+     "title": "[스트레이트뉴스 여론조사] 국민 과반, 내년 경제상황 “더 나빠질 것”…최우선 국정과제 ‘민생경제 활성화’",
+     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318827",
+     "source": "스트레이트뉴스"
     }
    ],
    "safe": true
   },
   {
    "rank": 5,
-   "keyword": "김진수",
+   "keyword": "의사",
    "traffic": "200+",
    "label": "약 200회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
-   "move": "same",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "동상이몽2_너는 내 운명 : 김정아, ‘장꾸’ 김진수의 깜짝 부상 소식 듣고 한달음에 출동!",
-     "url": "https://programs.sbs.co.kr/enter/dongsang2/clip/52007/OC485438097",
-     "source": "programs.sbs.co.kr"
+     "title": "대한의사협회 홈페이지 해킹...\"의사 면허·학력 유출\"",
+     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612291103166527",
+     "source": "YTN 사이언스"
     },
     {
-     "title": "3살 김진수子, 아빠 닮은 운동 DNA..“축구 시켜야 하나 고민” (‘동상이몽2’)",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/29/GU3TIZDFGMZTGYZQGJQWEMBSGM/",
-     "source": "Chosunbiz"
+     "title": "의료인 커뮤니티 플랫폼 ‘메디스태프’, 외부 공격으로 개인정보 유출",
+     "url": "https://www.boannews.com/news/articleView.html?idxno=148318",
+     "source": "보안뉴스"
     },
     {
-     "title": "K리그 우승 이끌고도 아내 앞에 무릎 꿇을 뻔…김진수·김정아 3년 만에 ‘너는 내 운명’ 폭발",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=856130",
-     "source": "제민일보"
+     "title": "의사 면허번호까지 털렸다…의협·메디스태프 잇단 해킹",
+     "url": "https://marketin.edaily.co.kr/News/Read?newsId=05434966645683440",
+     "source": "마켓인"
     }
    ],
-   "safe": false
+   "safe": true
   },
   {
    "rank": 6,
-   "keyword": "피싱",
+   "keyword": "세르비아",
    "traffic": "200+",
    "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "same",
-   "delta": 0,
-   "news": [
-    {
-     "title": "안랩, 보안 수칙 7가지 공개…\"출처 불분명한 링크 열람 자제\"",
-     "url": "https://www.yna.co.kr/view/AKR20261229029600017",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "연말정산·택배 배송 알림도 의심해야…안랩, 연말연시 피싱 주의보",
-     "url": "https://www.etnews.com/20261229000075",
-     "source": "전자신문"
-    },
-    {
-     "title": "'연말정산 환급금 받아가세요'...함부로 클릭하면 개인정보 털린다",
-     "url": "https://www.fnnews.com/news/202612290950113111",
-     "source": "파이낸셜뉴스"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 7,
-   "keyword": "우물",
-   "traffic": "100+",
-   "label": "약 100회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "same",
-   "delta": 0,
-   "news": [
-    {
-     "title": "김포서 주택 내 우물에 빠진 70대 남성 숨져",
-     "url": "https://www.yna.co.kr/view/AKR20261228016600065",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "김포서 70대 남성, 우물에 빠져 숨져…국과수 부검 의뢰",
-     "url": "https://www.kyeonggi.com/article/20261228580015",
-     "source": "경기일보"
-    },
-    {
-     "title": "\"집 우물에 사람 빠졌다\"…70대 거주자 숨진 채 발견",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911902",
-     "source": "SBS 뉴스"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 8,
-   "keyword": "영덕군청",
-   "traffic": "100+",
-   "label": "약 100회 이상",
    "cat": "사회·정치",
    "emo": "📰",
-   "move": "same",
+   "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "경찰, 영덕군청 압수수색…‘산불 위험목 제거 사업’ 비리 의혹 수사",
-     "url": "https://www.khan.co.kr/article/202612292037001",
-     "source": "경향신문"
+     "title": "대학생들이 나라 뒤집었다…'12년 집권' 대통령의 몰락",
+     "url": "https://www.hankyung.com/article/2026122865631",
+     "source": "한국경제"
     },
     {
-     "title": "경북경찰청 '산림사업 뇌물 혐의' 영덕군청 산림과 압수수색",
-     "url": "https://www.fnnews.com/news/202612292352195193",
-     "source": "파이낸셜뉴스"
+     "title": "세르비아 폭발 조사에 러 참여?…총리 지명자 \"가능성 배제 안해\"",
+     "url": "https://www.yna.co.kr/view/AKR20261230003700081",
+     "source": "연합뉴스"
     },
     {
-     "title": "소나무 재선충병 사업 뇌물 수수 혐의… 경찰, 영덕군청 압수수색",
-     "url": "https://www.chosun.com/national/regional/2026/12/29/52LKZWTN6BC2VAC4YWPCYFFVDY/",
-     "source": "조선일보"
+     "title": "[여명] 청년의 상식이 바꾼 2026년",
+     "url": "https://www.sedaily.com/article/20132385",
+     "source": "서울경제"
     }
    ],
    "safe": false
-  },
-  {
-   "rank": 9,
-   "keyword": "장동민",
-   "traffic": "100+",
-   "label": "약 100회 이상",
-   "cat": "연예·방송",
-   "emo": "🎬",
-   "move": "same",
-   "delta": 0,
-   "news": [
-    {
-     "title": "장동민, '2026 MBC 방송연예대상' 멀티플레이어상 수상",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3796081",
-     "source": "국제뉴스"
-    },
-    {
-     "title": "장동민, 멀티플레이어상 수상에 \"도전하는 MBC의 정신 감사\"",
-     "url": "https://enews.imbc.com/News/RetrieveNewsInfo/529838",
-     "source": "iMBC 연예"
-    },
-    {
-     "title": "\"여보 사랑해\" 장동민, 멀티플레이어상 수상 [MBC방송연예대상]",
-     "url": "https://www.news1.kr/entertain/broadcast-tv/6402254",
-     "source": "뉴스1"
-    }
-   ],
-   "safe": true
   }
  ]
 }
