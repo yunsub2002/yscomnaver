@@ -1,16 +1,44 @@
 {
- "updated": "2026-12-30T11:50:00+09:00",
- "prev_updated": "2026-12-30T07:41:00+09:00",
+ "updated": "2026-12-30T12:39:00+09:00",
+ "prev_updated": "2026-12-30T11:50:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "성과급",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
+   "keyword": "홈플러스",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
+   "cat": "기타",
+   "emo": "🔎",
    "move": "new",
    "delta": 0,
+   "news": [
+    {
+     "title": "홈플러스, 공소청 기소에 “깊은 유감…매각·경영 정상화 차질 없어야”",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=05169286645683440&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "홈플러스 피해자들 \"MBK 김병주 법정 세워달라\"…불기소에 항고(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261230035951004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "홈플러스, 공소청 기소에 \"사법절차서 사실관계 밝힐 것\"",
+     "url": "https://stock.mk.co.kr/news/view/1225088",
+     "source": "매일경제 마켓"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 2,
+   "keyword": "성과급",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
+   "cat": "경제·재테크",
+   "emo": "💰",
+   "move": "down",
+   "delta": -1,
    "news": [
     {
      "title": "신한은행 올해 성과급 350%+α…최대 520% 전망",
@@ -31,14 +59,14 @@
    "safe": true
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "국민건강보험공단",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
    "cat": "사회·정치",
    "emo": "📰",
-   "move": "new",
-   "delta": 0,
+   "move": "down",
+   "delta": -1,
    "news": [
     {
      "title": "\"건보공단, 5·6급을 4급으로 계산해 인건비 5천192억 과다집행\"",
@@ -52,43 +80,43 @@
     },
     {
      "title": "건보공단, 직원 월급 5192억원 초과 지급…적발되고도 성과급 72억원 더 지급",
-     "url": "https://m.medigatenews.com/news/4291188658",
+     "url": "https://www.medigatenews.com/news/4291188658",
      "source": "MEDI:GATE NEWS"
     }
    ],
    "safe": true
   },
   {
-   "rank": 3,
-   "keyword": "무기",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "기타",
-   "emo": "🔎",
+   "rank": 4,
+   "keyword": "인공지능",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "IT·테크",
+   "emo": "💻",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "방사청, 연구개발 기술평가 배점 80→90점…저가 경쟁 막는다",
-     "url": "https://www.yna.co.kr/view/AKR20261230046800504",
+     "title": "AI비서가 같은 민원 3회 반복하면 상담 종료…가이드라인 마련",
+     "url": "https://www.yna.co.kr/view/AKR20261230087600530",
      "source": "연합뉴스"
     },
     {
-     "title": "방산 입찰 '최저가 출혈경쟁' 제동, 낙찰하한율 올리고 기술 배점 90점으로 확대",
-     "url": "https://www.fnnews.com/news/202612301003069735",
-     "source": "파이낸셜뉴스"
+     "title": "공공분야 AI에이전트 전화 가이드라인 마련…상담사가 종료 판단",
+     "url": "https://www.etnews.com/20261230000092",
+     "source": "전자신문"
     },
     {
-     "title": "[기고] 방산업체 지정취소는 신중히, 입찰제한 제도는 개선을",
-     "url": "https://zdnet.co.kr/view/?no=20261229213248",
-     "source": "지디넷코리아"
+     "title": "(설명) 국민일보 \"청년 취업난 중병인데… 공공일자리만 늘리는 정부\" 기사 관련",
+     "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978881",
+     "source": "대한민국 정책브리핑"
     }
    ],
    "safe": true
   },
   {
-   "rank": 4,
-   "keyword": "제주대 총학생회 장",
+   "rank": 5,
+   "keyword": "전북경찰청",
    "traffic": "500+",
    "label": "약 500회 이상",
    "cat": "사회·정치",
@@ -97,59 +125,31 @@
    "delta": 0,
    "news": [
     {
-     "title": "제주대 총학생회장 사상 첫 탄핵…출석 579명 중 441명 찬성",
-     "url": "https://www.yna.co.kr/view/AKR20261230004800056",
-     "source": "연합뉴스"
+     "title": "전북경찰청, 도내 기술보유 기업 대상 '기술 유출 방지' 집체 교육",
+     "url": "https://www.news1.kr/local/jeonbuk/6402029",
+     "source": "뉴스1"
     },
     {
-     "title": "‘조희대 탄핵규탄 결의’ 갈등에···제주대 총학생회장 사상 첫 탄핵",
-     "url": "https://www.khan.co.kr/article/202612301000001",
-     "source": "경향신문"
+     "title": "공주경찰서, 산업기술 유출 사전 예방 현장 간담회 개최 ‘에버그린텍’ 방문,",
+     "url": "https://www.chungnamilbo.co.kr/news/articleView.html?idxno=928531",
+     "source": "충남일보"
     },
     {
-     "title": "曺탄핵 ‘규탄’ 뺀 제주대 총학회장, 학생들이 탄핵해 퇴진",
-     "url": "https://www.donga.com/news/Politics/article/all/20261230/135289067/1",
-     "source": "동아일보"
+     "title": "전북경찰, 산업기술보호 활동에 총력",
+     "url": "http://m.4ihjnews.com/view.php?idx=44986",
+     "source": "4차산업행정뉴스"
     }
    ],
    "safe": false
   },
   {
-   "rank": 5,
-   "keyword": "오윤아",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "오윤아, 버스 사고 후 뒤바뀐 인생…재벌가 며느리 됐다 (금지된 여자)",
-     "url": "https://sports.donga.com/ent/article/all/20261229/135287392/1",
-     "source": "스포츠동아"
-    },
-    {
-     "title": "오윤아·안솔빈, 칼 겨누는 모녀로…'금지된 여자' 첫 티저",
-     "url": "https://www.etnews.com/20261229000255",
-     "source": "전자신문"
-    },
-    {
-     "title": "오윤아vs정선경, 재벌가 노리는 두 야심가…딸까지 이용(‘금지된 여자’)",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/30/GY3WGZLGGY2TSZLGMFQTSOJWGM/",
-     "source": "조선일보"
-    }
-   ],
-   "safe": true
-  },
-  {
    "rank": 6,
    "keyword": "교수신문",
-   "traffic": "200+",
-   "label": "약 200회 이상",
+   "traffic": "500+",
+   "label": "약 500회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -172,13 +172,41 @@
   },
   {
    "rank": 7,
+   "keyword": "무기",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "down",
+   "delta": -4,
+   "news": [
+    {
+     "title": "방사청, 연구개발 기술평가 배점 80→90점…저가 경쟁 막는다",
+     "url": "https://www.yna.co.kr/view/AKR20261230046800504",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "방산 입찰 '최저가 출혈경쟁' 제동, 낙찰하한율 올리고 기술 배점 90점으로 확대",
+     "url": "https://www.fnnews.com/news/202612301003069735",
+     "source": "파이낸셜뉴스"
+    },
+    {
+     "title": "무기체계 개발사업 '가격보다 기술력'…기술평가 배점 80→90점",
+     "url": "https://www.news1.kr/diplomacy/defense-diplomacy/6402486",
+     "source": "뉴스1"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 8,
    "keyword": "엑소",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
-   "delta": 0,
+   "move": "down",
+   "delta": -1,
    "news": [
     {
      "title": "첸·백현·시우민 엑소 탈퇴…SM \"더 이상 멤버 아니다\"",
@@ -186,27 +214,27 @@
      "source": "연합뉴스"
     },
     {
-     "title": "SM, 첸백시 전속계약 종료 공식화…\"내년 1월 8일부터 엑소 멤버 아냐\"",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916008",
-     "source": "SBS 뉴스"
+     "title": "SM “첸백시, 내년 1월7일 계약 종료…엑소 명칭·음원 사용 불가”",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261230/135289302/1",
+     "source": "동아일보"
     },
     {
-     "title": "변백현·김종대·김민석, 더이상 엑소 멤버 아니다…SM \"전속계약 종료\"",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/GBQTMYRWMQ3DENTEMVQTGY3DME/",
-     "source": "Chosunbiz"
+     "title": "SM, 변백현·김종대·김민석 '완전 손절'…\"엑소 및 첸백시 모든 권리 사용X\"",
+     "url": "https://news.tf.co.kr/read/entertain/2407011.htm",
+     "source": "더팩트"
     }
    ],
    "safe": true
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "하이닉스 배당금",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "경제·재테크",
    "emo": "💰",
-   "move": "new",
-   "delta": 0,
+   "move": "down",
+   "delta": -1,
    "news": [
     {
      "title": "신한증권, '삼전·닉스' 목표가↓…\"메모리 현물 가격 하락\"",
@@ -227,57 +255,29 @@
    "safe": true
   },
   {
-   "rank": 9,
-   "keyword": "블레이크 스넬",
-   "traffic": "200+",
-   "label": "약 200회 이상",
+   "rank": 10,
+   "keyword": "이승엽",
+   "traffic": "100+",
+   "label": "약 100회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "Abdul El-Sayed 'sad' Tarik Skubal left Tigers, has MLB lockout idea",
-     "url": "https://www.freep.com/story/sports/mlb/tigers/2026/12/28/detroit-tigers-abdul-ey-sayed-tarik-skubal-mlb-lockout/93403144007/",
-     "source": "Detroit Free Press"
+     "title": "군인 밥값 몰래 계산한 이승엽 화제…\"입대한 아들 생각에\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261229220720cru",
+     "source": "연합뉴스TV"
     },
     {
-     "title": "Los Angeles Dodgers Star Blake Snell Sends Heartfelt Tarik Skubal Message",
-     "url": "https://sports.yahoo.com/mlb/articles/los-angeles-dodgers-star-blake-220509695.html",
-     "source": "Yahoo Sports"
+     "title": "'역시 국민타자' 군인 3명 밥값 대신 내고 후다닥…\"남의 아들 같지 않아서\"",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/30/MY4GKNRYME3TCNRVHEZTKODCG4/",
+     "source": "조선일보"
     },
     {
-     "title": "Blake Snell on Tarik Skubal’s $450 Million Mets Deal: ‘How Could I Be Upset?’",
-     "url": "https://dodgersbeat.com/blake-snell-tarik-skubal-mets-contract-reaction/",
-     "source": "DodgersBeat"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 10,
-   "keyword": "두나무",
-   "traffic": "100+",
-   "label": "약 100회 이상",
-   "cat": "IT·테크",
-   "emo": "💻",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "네이버·두나무 기업결합 '운명의 날'?…두나무 장외주가 18% 급락",
-     "url": "https://www.news1.kr/finance/general-stock/6402691",
-     "source": "뉴스1"
-    },
-    {
-     "title": "두나무 주주, 반대하면 장외가 세 배…소액주주 31%가 판 가른다",
-     "url": "https://www.greened.kr/news/articleView.html?idxno=358913",
-     "source": "녹색경제신문"
-    },
-    {
-     "title": "유진증권 \"네이버·두나무 결합, 내년 2분기 이후로 밀릴 듯\"",
-     "url": "https://www.yna.co.kr/view/AKR20261228026600008",
-     "source": "연합뉴스"
+     "title": "\"남의 아들 같지 않아\"…군인 3명 냉면값에 수육시켜주고 간 이승엽 \"민망해\" [따뜻했슈]",
+     "url": "https://www.fnnews.com/news/202612300919531279",
+     "source": "파이낸셜뉴스"
     }
    ],
    "safe": true
