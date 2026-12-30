@@ -1,283 +1,267 @@
 {
- "updated": "2026-12-30T12:39:00+09:00",
- "prev_updated": "2026-12-30T11:50:00+09:00",
+ "updated": "2026-12-30T20:45:00+09:00",
+ "prev_updated": "2026-12-30T12:39:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "홈플러스",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
-   "cat": "기타",
-   "emo": "🔎",
+   "keyword": "뉴스",
+   "traffic": "20000+",
+   "label": "약 2만 회 이상",
+   "cat": "연예·방송",
+   "emo": "🎬",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "홈플러스, 공소청 기소에 “깊은 유감…매각·경영 정상화 차질 없어야”",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=05169286645683440&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "'좌파방송' 의혹에 일사천리 진행된 YTN 민영화‥\"이제라도 비극 되돌려야\"",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004291_37004.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "홈플러스 피해자들 \"MBK 김병주 법정 세워달라\"…불기소에 항고(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261230035951004",
+     "title": "[속보] 방미통위, 윤석열 정부 YTN 민영화 의결 직권취소",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/30/TDFDVJBF35HHJGRI6DB2YVDTHY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "YTN '유진 체제' 2년10개월 만에 원점…지분 39.17% 어디로",
+     "url": "https://www.yna.co.kr/view/AKR20261230170300005",
      "source": "연합뉴스"
-    },
-    {
-     "title": "홈플러스, 공소청 기소에 \"사법절차서 사실관계 밝힐 것\"",
-     "url": "https://stock.mk.co.kr/news/view/1225088",
-     "source": "매일경제 마켓"
     }
    ],
    "safe": false
   },
   {
    "rank": 2,
-   "keyword": "성과급",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
-   "move": "down",
-   "delta": -1,
-   "news": [
-    {
-     "title": "신한은행 올해 성과급 350%+α…최대 520% 전망",
-     "url": "https://www.yna.co.kr/view/AKR20261229135800002",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "“성과급만 1인당 4천만원” 연봉 1억대 은행권 역대급 돈잔치",
-     "url": "https://www.kyeonggi.com/article/20261230580044",
-     "source": "경기일보"
-    },
-    {
-     "title": "신한은행, '520%+α' 역대급 성과급 받는다…노조도 찬성",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451725",
-     "source": "연합인포맥스"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 3,
-   "keyword": "국민건강보험공단",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "down",
-   "delta": -1,
-   "news": [
-    {
-     "title": "\"건보공단, 5·6급을 4급으로 계산해 인건비 5천192억 과다집행\"",
-     "url": "https://www.yna.co.kr/view/AKR20261229077800001",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "“내 건보료로 월급 올렸나”…5·6급을 4급으로 계산해 인건비 5192억 더 쓴 건보공단",
-     "url": "https://www.mk.co.kr/news/economy/12245155",
-     "source": "매일경제"
-    },
-    {
-     "title": "건보공단, 직원 월급 5192억원 초과 지급…적발되고도 성과급 72억원 더 지급",
-     "url": "https://www.medigatenews.com/news/4291188658",
-     "source": "MEDI:GATE NEWS"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 4,
-   "keyword": "인공지능",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
-   "cat": "IT·테크",
-   "emo": "💻",
+   "keyword": "미스터 트롯 4",
+   "traffic": "5000+",
+   "label": "약 5,000회 이상",
+   "cat": "날씨·생활",
+   "emo": "🌤",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "AI비서가 같은 민원 3회 반복하면 상담 종료…가이드라인 마련",
-     "url": "https://www.yna.co.kr/view/AKR20261230087600530",
-     "source": "연합뉴스"
+     "title": "'미스터트롯4' 진선미 누가 될까…김용빈 눈물 속 마스터 예심 대장정 마무리",
+     "url": "https://biz.chosun.com/entertainment/tv/2026/12/30/MM3DMYJRGFQWIZRTMRSDKNZQMU/",
+     "source": "Chosunbiz"
     },
     {
-     "title": "공공분야 AI에이전트 전화 가이드라인 마련…상담사가 종료 판단",
-     "url": "https://www.etnews.com/20261230000092",
-     "source": "전자신문"
+     "title": "김용빈 끝내 눈물 쏟았다…박지현까지 울컥 (미스터트롯4)",
+     "url": "https://sports.donga.com/ent/article/all/20261230/135288870/1",
+     "source": "스포츠동아"
     },
     {
-     "title": "(설명) 국민일보 \"청년 취업난 중병인데… 공공일자리만 늘리는 정부\" 기사 관련",
-     "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978881",
-     "source": "대한민국 정책브리핑"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 5,
-   "keyword": "전북경찰청",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "전북경찰청, 도내 기술보유 기업 대상 '기술 유출 방지' 집체 교육",
-     "url": "https://www.news1.kr/local/jeonbuk/6402029",
-     "source": "뉴스1"
-    },
-    {
-     "title": "공주경찰서, 산업기술 유출 사전 예방 현장 간담회 개최 ‘에버그린텍’ 방문,",
-     "url": "https://www.chungnamilbo.co.kr/news/articleView.html?idxno=928531",
-     "source": "충남일보"
-    },
-    {
-     "title": "전북경찰, 산업기술보호 활동에 총력",
-     "url": "http://m.4ihjnews.com/view.php?idx=44986",
-     "source": "4차산업행정뉴스"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 6,
-   "keyword": "교수신문",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "same",
-   "delta": 0,
-   "news": [
-    {
-     "title": "교수는 줄고 있는데 ‘논문·저술’은 늘었다… 연구비는 '상위 20곳’으로 더 쏠려",
-     "url": "https://www.kyosu.net/news/articleView.html?idxno=214245",
-     "source": "교수신문"
-    },
-    {
-     "title": "2025년 국내 대학 논문 수 7만 편 돌파 ...역대 최다",
-     "url": "https://m.science.ytn.co.kr/program/view.php?s_mcd=0082&key=202612281103375665",
-     "source": "YTN 사이언스"
-    },
-    {
-     "title": "국내 대학 논문 수, 10년만에 7만편 돌파…역대 최다",
-     "url": "https://stock.mk.co.kr/news/view/1223966",
-     "source": "매일경제 마켓"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 7,
-   "keyword": "무기",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "down",
-   "delta": -4,
-   "news": [
-    {
-     "title": "방사청, 연구개발 기술평가 배점 80→90점…저가 경쟁 막는다",
-     "url": "https://www.yna.co.kr/view/AKR20261230046800504",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "방산 입찰 '최저가 출혈경쟁' 제동, 낙찰하한율 올리고 기술 배점 90점으로 확대",
-     "url": "https://www.fnnews.com/news/202612301003069735",
-     "source": "파이낸셜뉴스"
-    },
-    {
-     "title": "무기체계 개발사업 '가격보다 기술력'…기술평가 배점 80→90점",
-     "url": "https://www.news1.kr/diplomacy/defense-diplomacy/6402486",
-     "source": "뉴스1"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 8,
-   "keyword": "엑소",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "down",
-   "delta": -1,
-   "news": [
-    {
-     "title": "첸·백현·시우민 엑소 탈퇴…SM \"더 이상 멤버 아니다\"",
-     "url": "https://www.yna.co.kr/view/AKR20261230067000005",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "SM “첸백시, 내년 1월7일 계약 종료…엑소 명칭·음원 사용 불가”",
-     "url": "https://www.donga.com/news/Entertainment/article/all/20261230/135289302/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "SM, 변백현·김종대·김민석 '완전 손절'…\"엑소 및 첸백시 모든 권리 사용X\"",
-     "url": "https://news.tf.co.kr/read/entertain/2407011.htm",
+     "title": "[강일홍의 클로즈업] \"오디션 넘치는데 한방이 없다\" 트로트 가요계 '역설'",
+     "url": "https://news.tf.co.kr/read/column/2405740.htm",
      "source": "더팩트"
     }
    ],
    "safe": true
   },
   {
-   "rank": 9,
-   "keyword": "하이닉스 배당금",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
-   "move": "down",
-   "delta": -1,
+   "rank": 3,
+   "keyword": "이정현 검찰 총장",
+   "traffic": "5000+",
+   "label": "약 5,000회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "신한증권, '삼전·닉스' 목표가↓…\"메모리 현물 가격 하락\"",
-     "url": "https://www.yna.co.kr/view/AKR20261230025500008",
+     "title": "이정현, '공소취소 포석' 논란에 \"국민 눈높이 맞게 판단할 것\"",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10004281_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "李대통령, 연말정국 '정면돌파' 기조 계속…檢총장 인선도 매듭",
+     "url": "https://www.yna.co.kr/view/AKR20261230154400001",
      "source": "연합뉴스"
     },
     {
-     "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
-     "url": "https://stock.mk.co.kr/news/view/1225382",
+     "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+     "url": "https://stock.mk.co.kr/news/view/1225907",
+     "source": "매일경제 마켓"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 4,
+   "keyword": "해돋이",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
+   "cat": "날씨·생활",
+   "emo": "🌤",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "새해 첫날 매서운 한파 밀려온다…체감온도 ‘영하 20도’",
+     "url": "https://www.khan.co.kr/article/202612301534001",
+     "source": "경향신문"
+    },
+    {
+     "title": "[내일날씨] 해넘이 보기 힘든 31일…강풍·높은 물결에 유의해야",
+     "url": "https://www.etoday.co.kr/news/view/2667120",
+     "source": "이투데이"
+    },
+    {
+     "title": "내일 전국 눈·비‥수도권 최대 5cm 쌓여",
+     "url": "https://imnews.imbc.com/replay/2026/nw1700/article/10004260_36981.html",
+     "source": "MBC 뉴스"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 5,
+   "keyword": "울산 현대모비스 대 대구 한국가스공사",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
+   "news": [],
+   "safe": true
+  },
+  {
+   "rank": 6,
+   "keyword": "주호영",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "‘장동혁 사퇴’ 주장한 주호영, 의원들 접촉…50명 동참시 집단행동도 가능",
+     "url": "https://www.donga.com/news/Politics/article/all/20261230/135290876/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "\"張 체제선 통합 대신 분열\"…국힘 내부서 잇단 '비대위' 요구(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261229072051001",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "개혁신당 비대위원장 “장동혁 끌어내리면 보수가 총선에서 이기느냐”",
+     "url": "https://weekly.khan.co.kr/article/202612300832001",
+     "source": "주간경향"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 7,
+   "keyword": "노무현",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "김상욱 \"노무현 대통령 만든 것은 국민, 이게 진짜 민주주의\"",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298416",
+     "source": "OhmyNews"
+    },
+    {
+     "title": "김상욱 울산시장, 봉하마을 참배",
+     "url": "https://ujnews.co.kr/news/newsview.php?ncode=1065592504654744",
+     "source": "울산종합일보"
+    },
+    {
+     "title": "'부끄러움을 알고 살겠습니다' 봉하마을서 김상욱이 정치권에 건넨 당부",
+     "url": "https://www.pressian.com/pages/articles/2026122916534265939",
+     "source": "프레시안"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 8,
+   "keyword": "반도체산업",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "IT·테크",
+   "emo": "💻",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "월가 \"메모리 가격 정점 온다\"…그래도 삼전닉스는 'HBM 방패'",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01656406645683440&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "[2027 신년기획] 차이나 기술 쇼크 … 5년뒤 반도체도 추월",
+     "url": "https://stock.mk.co.kr/news/view/1225898",
      "source": "매일경제 마켓"
     },
     {
-     "title": "SK하이닉스, 폐장일 111만 7,000원으로 밀려…장중 3.46% 하락",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=856229",
-     "source": "제민일보"
+     "title": "삼성·SK, 새해도 낸드 '전환투자' 집중…국내 팹 설비 도입 논의",
+     "url": "https://zdnet.co.kr/view/?no=20261229101708",
+     "source": "지디넷코리아"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 9,
+   "keyword": "노태문",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "IT·테크",
+   "emo": "💻",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "\"삼성전자 급락하자 6억어치 사더니\"...자사주 올해만 144억원어치 불어난 '갤럭시맨'",
+     "url": "https://www.fnnews.com/news/202612301032416450",
+     "source": "파이낸셜뉴스"
+    },
+    {
+     "title": "삼성 노태문 144억·SK 곽노정 91억…전문경영인 자사주 1·2위",
+     "url": "https://www.yna.co.kr/view/AKR20261229147000003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "‘부동의 1위’ 최태원 회장, 9440억어치 팔고도 6조…자사주 보유 경영인 순위는?",
+     "url": "https://www.munhwa.com/article/11642347",
+     "source": "문화일보"
     }
    ],
    "safe": true
   },
   {
    "rank": 10,
-   "keyword": "이승엽",
+   "keyword": "스포츠",
    "traffic": "100+",
    "label": "약 100회 이상",
-   "cat": "기타",
-   "emo": "🔎",
+   "cat": "스포츠",
+   "emo": "⚾",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "군인 밥값 몰래 계산한 이승엽 화제…\"입대한 아들 생각에\"",
-     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261229220720cru",
-     "source": "연합뉴스TV"
+     "title": "스포츠토토, '슛포베러' 기부금 4천만원 K리그어시스트에 전달",
+     "url": "https://www.yna.co.kr/view/AKR20261230085600007",
+     "source": "연합뉴스"
     },
     {
-     "title": "'역시 국민타자' 군인 3명 밥값 대신 내고 후다닥…\"남의 아들 같지 않아서\"",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/30/MY4GKNRYME3TCNRVHEZTKODCG4/",
+     "title": "'골로 이어지지않은 슈팅, 새로운 도전의 희망으로'…한국스포츠레저, 슛포베러 기부금 4000만원 전달",
+     "url": "https://www.chosun.com/sports/football/2026/12/30/ME4WINZUMQYGEMTFGBSTONZUMY/",
      "source": "조선일보"
     },
     {
-     "title": "\"남의 아들 같지 않아\"…군인 3명 냉면값에 수육시켜주고 간 이승엽 \"민망해\" [따뜻했슈]",
-     "url": "https://www.fnnews.com/news/202612300919531279",
-     "source": "파이낸셜뉴스"
+     "title": "빗나간 슈팅 5166번이 밤하늘의 별이 되다…한국스포츠레저, ‘슛포베러’로 4000만원 전달",
+     "url": "https://www.mk.co.kr/news/sports/12245923",
+     "source": "매일경제"
     }
    ],
    "safe": true
