@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-31T01:16:00+09:00",
- "prev_updated": "2026-12-30T20:45:00+09:00",
+ "updated": "2026-12-31T04:32:00+09:00",
+ "prev_updated": "2026-12-31T01:16:00+09:00",
  "items": [
   {
    "rank": 1,
    "keyword": "새해 전야",
-   "traffic": "10000+",
-   "label": "약 1만 회 이상",
+   "traffic": "20000+",
+   "label": "약 2만 회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -18,9 +18,9 @@
      "source": "Sortir à Paris"
     },
     {
-     "title": "르 콩투아르 제네랄에서 즐기는 열대풍 새해 전야@endsection",
-     "url": "https://www.sortiraparis.com/ko/palieseo-patihal-gos/articles/362543-comptoir-general-ui-yeoldaepung-saehae-jeon-ya-pati",
-     "source": "Sortir à Paris"
+     "title": "새해 전야 파리 보안검색·뉴질랜드 일부 폭죽 금지",
+     "url": "https://news.jkn.co.kr/post/1213313",
+     "source": "재경일보"
     },
     {
      "title": "이번 주말 놓칠 수 없는 파리의 파티!",
@@ -32,28 +32,28 @@
   },
   {
    "rank": 2,
-   "keyword": "혈당",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
+   "keyword": "김재명",
+   "traffic": "5000+",
+   "label": "약 5,000회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "임신성 당뇨 산모, 손끝 대신 팔 센서로 혈당 더 꾸준히 잰다",
-     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011447",
-     "source": "아시아투데이"
+     "title": "이병철 삼성 종잣돈 지켰다... 김재명 동서 명예회장 별세",
+     "url": "https://www.chosun.com/national/people/2026/12/30/646KQB53JFF2BDOHIM7PVOQF5M/",
+     "source": "조선일보"
     },
     {
-     "title": "임신성 당뇨 산모, 붙이는 혈당측정기 쓰니…측정 이행률 98%",
-     "url": "https://www.news1.kr/bio/welfare-medical/6402040",
-     "source": "뉴스1"
+     "title": "‘세계최초 커피믹스 개발’ 김재명 동서 명예회장 별세…향년 104세",
+     "url": "https://www.donga.com/news/People/article/all/20261230/135292418/1",
+     "source": "동아일보"
     },
     {
-     "title": "손끝 채혈 대신 센서 스캔…임신성 당뇨 산모 치료 만족도 높였다",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=03040566645683440&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "전쟁통에 지킨 '3억원'의 신의…호암 이병철의 재기 도운 '커피믹스의 신화'",
+     "url": "https://www.newsis.com/view/NISX20261230_0003930296",
+     "source": "뉴시스"
     }
    ],
    "safe": true
@@ -63,25 +63,25 @@
    "keyword": "올리브영",
    "traffic": "1000+",
    "label": "약 1,000회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
+   "cat": "IT·테크",
+   "emo": "💻",
+   "move": "same",
    "delta": 0,
    "news": [
     {
-     "title": "중남미 공략하는 K-소비재…산관학 포럼서 전략 공유",
-     "url": "https://www.yna.co.kr/view/AKR20261230033800003",
+     "title": "CJ올리브영, ‘해리포터’와 새해 첫 컬래버 진행",
+     "url": "https://corp.oliveyoung.com/ko/newsroom/press/429",
+     "source": "CJ올리브영"
+    },
+    {
+     "title": "아모레퍼시픽 일리윤, '패트로누스' 담은 해리포터 에디션 출시",
+     "url": "https://www.yna.co.kr/view/AKR20261230061000030",
      "source": "연합뉴스"
     },
     {
-     "title": "K뷰티 브랜드 쏟아질수록 웃는 ODM…덩치 커진 인디는 유통도 직접",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451863",
-     "source": "연합인포맥스"
-    },
-    {
-     "title": "수출만으로는 부족해…뷰티부터 외식까지 해외로 직진출 바람",
-     "url": "https://www.sedaily.com/article/20132351",
-     "source": "서울경제"
+     "title": "일리윤, 해리포터 패트로누스 디자인 적용한 보습 제품 3종 선봬",
+     "url": "https://www.lawissue.co.kr/view.php?ud=202612301404369795204ead0791_12",
+     "source": "로이슈"
     }
    ],
    "safe": true
@@ -93,7 +93,7 @@
    "label": "약 500회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -116,41 +116,69 @@
   },
   {
    "rank": 5,
-   "keyword": "공소청",
-   "traffic": "200+",
-   "label": "약 200회 이상",
+   "keyword": "문상민",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "연예·방송",
+   "emo": "🎬",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "[영상] “학생으로 위장한 형사 VS 형사같이 보이는 학생”…누가 진짜 학생일까, 영화 ‘고딩형사’",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752036",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "'고딩형사' 47세 윤경호·30세 김혜윤, 교복 입고 '코믹 액션' 첫 투톱",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=856358",
+     "source": "제민일보"
+    },
+    {
+     "title": "[사진]스크린에서 만나는 있지 류진, '아름다운 미소'",
+     "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/30/GQZWEYJSME4WKOBVMMZTSNRTGU/",
+     "source": "Chosunbiz"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 6,
+   "keyword": "의료",
+   "traffic": "100+",
+   "label": "약 100회 이상",
    "cat": "사회·정치",
    "emo": "📰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "공소청 수사 유예기간 오늘 만료…檢수사권 완전히 사라져",
-     "url": "https://www.yna.co.kr/view/AKR20261230167300004",
+     "title": "내년 2월부터 동네의원 10분 진료에 심층진료수가…13년 만에 의료질평가도 전면 개편",
+     "url": "https://www.medigatenews.com/news/3668738599",
+     "source": "MEDI:GATE NEWS"
+    },
+    {
+     "title": "상급종합병원·종합병원 평가 분리해 역할·기능 강화",
+     "url": "https://www.yna.co.kr/view/AKR20261230095700530",
      "source": "연합뉴스"
     },
     {
-     "title": "공소청 검사 수사권 사라져…‘노태우 비자금’ 등 중수청 이송",
-     "url": "https://www.donga.com/news/Society/article/all/20261230/135292186/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "검찰 직접수사 역사 속으로…중수청, 경찰 수사 역량 시선",
-     "url": "https://www.kyeonggi.com/article/20261230580451",
-     "source": "경기일보"
+     "title": "종합병원·의원 심층진료, 중환자실 재활치료 등 환자에게 필요한 의료서비스 강화 추진",
+     "url": "https://go.seoul.co.kr/news/prnewsView.php?id=465106",
+     "source": "서울Pn"
     }
    ],
    "safe": false
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "시그널",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "연예·방송",
    "emo": "🎬",
-   "move": "new",
-   "delta": 0,
+   "move": "down",
+   "delta": -1,
    "news": [
     {
      "title": "조진웅 은퇴작 된 '두번째 시그널'…7.4% 자체 최고 종영",
@@ -171,26 +199,26 @@
    "safe": false
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "한양증권",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
-   "delta": 0,
+   "move": "down",
+   "delta": -1,
    "news": [],
    "safe": true
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "고독사",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
-   "delta": 0,
+   "move": "down",
+   "delta": -1,
    "news": [
     {
      "title": "고독사 4000명 처음 넘어, 하루 11명꼴…5060男이 절반",
@@ -198,9 +226,9 @@
      "source": "동아일보"
     },
     {
-     "title": "[사설]연 4000명 넘어선 고독사, 국가와 공동체가 돌아봐야 할 세밑",
-     "url": "https://www.hankookilbo.com/news/article/A2026123014120005248",
-     "source": "한국일보"
+     "title": "[한국은 지금] 고독사 사망자 매년 증가. 50~60대가 절반 넘어",
+     "url": "https://www.voakorea.com/a/korea-lonely-death/8241872.html",
+     "source": "VOA 한국어 홈페이지"
     },
     {
      "title": "작년 고독사 4천명 넘어…70대 이상 노인 17% 이상 늘어",
@@ -208,35 +236,7 @@
      "source": "연합뉴스"
     }
    ],
-   "safe": true
-  },
-  {
-   "rank": 9,
-   "keyword": "비상식량",
-   "traffic": "100+",
-   "label": "약 100회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "청와대 “디지털 재난 대비 비상식량 비축 권고할 상황 아냐”",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8750922",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "'AI 둠스데이 온다'…생존가방 싸는 세계",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01846646645683768&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "카드도 인터넷도 먹통 된다면…월가가 주목한 주식들",
-     "url": "https://www.hankyung.com/article/202612302293i",
-     "source": "한국경제"
-    }
-   ],
-   "safe": true
+   "safe": false
   }
  ]
 }
