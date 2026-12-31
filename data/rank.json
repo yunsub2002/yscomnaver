@@ -1,134 +1,134 @@
 {
- "updated": "2027-01-01T01:30:00+09:00",
- "prev_updated": "2027-01-01T01:17:00+09:00",
+ "updated": "2027-01-01T07:37:00+09:00",
+ "prev_updated": "2027-01-01T01:30:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "네이버",
-   "traffic": "10000+",
-   "label": "약 1만 회 이상",
-   "cat": "IT·테크",
-   "emo": "💻",
-   "move": "same",
+   "keyword": "새해 첫날",
+   "traffic": "20000+",
+   "label": "약 2만 회 이상",
+   "cat": "날씨·생활",
+   "emo": "🌤",
+   "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "네이버 '버드' 소상공인 AI 비서로 변신…매장 관리 돕는다",
-     "url": "https://www.yna.co.kr/view/AKR20261231050700017",
+     "title": "새해 첫날 매서운 한파…충청·전라·제주에는 많은 눈",
+     "url": "https://www.yna.co.kr/view/AKR20270101008000034",
      "source": "연합뉴스"
     },
     {
-     "title": "네이버 AI ‘버드’, 소상공인 매장 관리까지…쿠폰·매출 분석 지원",
-     "url": "https://biz.chosun.com/it-science/ict/2026/12/31/ZDAY5JVDRBFS7CI27SBWAKMHTE/",
-     "source": "Chosunbiz"
+     "title": "[오늘 날씨] 낮에도 전국 영하권 추위…충남·전라 많은 눈",
+     "url": "https://www.mt.co.kr/society/2027/01/01/2026123117330612547",
+     "source": "머니투데이"
     },
     {
-     "title": "네이버 버드, 대화만으로 매장관리…이음큐브는 KTX 예매 지원",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452066",
-     "source": "연합인포맥스"
+     "title": "[뉴스7 헤드라인]",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8753201",
+     "source": "KBS 뉴스"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 2,
+   "keyword": "주가",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
+   "cat": "IT·테크",
+   "emo": "💻",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "\"스페이스X, 앤트로픽 AI 도용했다가 적발\"",
+     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612311101405958",
+     "source": "YTN 사이언스"
+    },
+    {
+     "title": "中만 그런 줄 알았더니… 머스크도 ‘AI 무단 증류’ 논란",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/31/IZZMGVXQS5AEHKOPJXCLFYVPCE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "스페이스X, 램리서치, 크라우드스트라이크 外",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01823686645684096",
+     "source": "마켓인"
     }
    ],
    "safe": false
   },
   {
-   "rank": 2,
-   "keyword": "유튜브",
-   "traffic": "5000+",
-   "label": "약 5,000회 이상",
-   "cat": "연예·방송",
-   "emo": "🎬",
-   "move": "same",
-   "delta": 0,
-   "news": [
-    {
-     "title": "에일리·최시훈, 웨딩화보 내렸다…유튜브 이어 SNS도 ‘깔끔’",
-     "url": "https://www.sportsseoul.com/news/read/1659767",
-     "source": "스포츠서울"
-    },
-    {
-     "title": "에일리·최시훈 파경에 현직 변호사 \"에일리 씨 경솔한 결혼 했다\" 주장",
-     "url": "https://www.fnnews.com/news/202612301525518780",
-     "source": "파이낸셜뉴스"
-    },
-    {
-     "title": "에일리·최시훈, 이혼 1주일만에 '럽스타' 삭제..부부 유튜브 채널도 '세탁'[핫피플]",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/GE3TMYLGGRSTEZBVMVSGEMZZGM/",
-     "source": "Chosunbiz"
-    }
-   ],
-   "safe": true
-  },
-  {
    "rank": 3,
-   "keyword": "황정음",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "same",
-   "delta": 0,
-   "news": [
-    {
-     "title": "황정음, ‘리프팅 시술’ 부작용 여전…“옛날엔 웃으면 엄청 예뻤는데 아직 어색해”",
-     "url": "https://www.sedaily.com/article/20133108",
-     "source": "서울경제"
-    },
-    {
-     "title": "황정음, '예쁜 후배들' 속출에 위기감 \"내가 제일 예쁜줄..연기로 승부해야\"",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/HFSGEMZZGQ3WIY3GHA4TANJVMQ/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "황정음, 두 아들 키우다 빠진 살…그 두 아들과 네 끼 먹고 다시 찌웠다",
-     "url": "https://www.mk.co.kr/news/entertain/12246625",
-     "source": "매일경제"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 4,
    "keyword": "이상미",
    "traffic": "1000+",
    "label": "약 1,000회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
-   "delta": 0,
+   "move": "up",
+   "delta": 1,
    "news": [],
    "safe": true
   },
   {
-   "rank": 5,
-   "keyword": "디스패치",
+   "rank": 4,
+   "keyword": "원자력 잠수함",
    "traffic": "500+",
    "label": "약 500회 이상",
-   "cat": "연예·방송",
-   "emo": "🎬",
-   "move": "same",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "뷔·장원영, 새해 앞두고 불거진 열애설…SNS서 추측 확산",
-     "url": "https://www.mk.co.kr/news/entertain/12246832",
-     "source": "매일경제"
+     "title": "한국이 핵잠 연료 구할 방법도 모른다고?…우크라 매체가 ‘빼먹은 사실’ [밀리터리+]",
+     "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261231601010",
+     "source": "나우뉴스"
     },
     {
-     "title": "2027년 1월 1일 디스패치 첫 열애설 주인공은? 역대 커플·보도 시간 보니",
-     "url": "https://www.ajunews.com/view/20261229151851100",
+     "title": "李 “원잠 건조” 발언 이틀만에… 정부, ‘우라늄 덩어리’ 도입 추진",
+     "url": "https://www.chosun.com/politics/diplomacy-defense/2026/12/30/7KS7ZILQQRELXHFPQCRFGL5D5A/",
+     "source": "조선일보"
+    },
+    {
+     "title": "정부 \"핵잠 연료 도입, 한미 별도협정 필요…美와 신속 협의\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261229098451504",
+     "source": "연합뉴스"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 5,
+   "keyword": "국가유공자",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "속초시, 국가유공자 보훈수당 월 5만 원 인상…새해부터 지급",
+     "url": "https://www.g-enews.com/article/Society/2026/12/20261230090542813020ae620e86_1",
+     "source": "글로벌이코노믹"
+    },
+    {
+     "title": "속초시, 보훈수당 3종 월 5만원 인상…유공자 예우 강화",
+     "url": "https://www.yna.co.kr/view/AKR20261230073700062",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "속초시 보훈수당 3종 월 5만원 인상… 내년 1월부터",
+     "url": "https://www.ajunews.com/view/20261230214551546",
      "source": "아주경제"
-    },
-    {
-     "title": "디스패치 2027년 신년 열애 보도, 공식 예고 없어",
-     "url": "https://www.jejutwn.com/news/article.html?no=466252",
-     "source": "제주교통복지신문"
     }
    ],
    "safe": true
   },
   {
    "rank": 6,
-   "keyword": "이찬원",
+   "keyword": "이데일리",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "기타",
@@ -137,131 +137,103 @@
    "delta": 0,
    "news": [
     {
-     "title": "미스터트롯4 마스터 예심 眞 권태하...\"어머니한테 효도하고 파\"",
-     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/31/BRFKYP5WA5AVFDDN7UTPP7OLQU/",
+     "title": "[오늘의 운세/1월 1일]",
+     "url": "https://www.donga.com/news/Culture/article/all/20270101/135300662/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "[오늘의 운세] 2027년 1월 1일 띠별 운세",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01538326648593456&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일 庚辰)",
+     "url": "https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/",
      "source": "조선일보"
-    },
-    {
-     "title": "‘미스터트롯4’ 최초 삼인전 도입…장윤정 “큰일 났다”",
-     "url": "https://www.etoday.co.kr/news/view/2667350",
-     "source": "이투데이"
-    },
-    {
-     "title": "‘네 번째 도전’ 임찬, 예심 善 등극 “본선 활약 기대” (미스터트롯4)",
-     "url": "https://enews.imbc.com/News/RetrieveNewsInfo/530193",
-     "source": "iMBC 연예"
     }
    ],
    "safe": true
   },
   {
    "rank": 7,
-   "keyword": "설날",
+   "keyword": "장은실",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "same",
+   "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "2027년 뗏 명절: 베트남 설날의 전통과 축하 장소",
-     "url": "https://www.sortiraparis.com/ko/sosig/gujeong/articles/287894-2027nyeon-ttes-chugje-beteunam-seolnal-ui-jeontong-gwa-jeulgil-gos",
-     "source": "Sortir à Paris"
+     "title": "[사진]이현이-홍성기 부부, '시상식 멋지게'",
+     "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/30/GBRTAMTDMI2GEOBSGBSTKZRTME/",
+     "source": "Chosunbiz"
     },
     {
-     "title": "사자춤 북소리로 여는 새해…시애틀 아시아미술관, 1월 30일 무료 설 잔치",
-     "url": "http://www.seattlekdaily.com/news/articleView.html?idxno=24305",
-     "source": "시애틀코리안데일리"
+     "title": "\"일상 공개 달갑지 않았는데..\" 린, 리얼리티 우수상 쾌거 [2026 SBS 연예대상]",
+     "url": "https://www.koreadaily.com/article/20261230103023932",
+     "source": "미주중앙일보"
     },
     {
-     "title": "한적한 해안 지역에서 옛 테트(베트남 음력 설)의 맛을 다시 느껴보세요.",
-     "url": "https://www.vietnam.vn/ko/tim-lai-huong-vi-tet-xua-giua-mien-bien-biet-lap",
-     "source": "Vietnam.vn"
+     "title": "'골때녀' 장은실의 근육 퍼포먼스",
+     "url": "https://www.news1.kr/photos/8288876",
+     "source": "뉴스1"
     }
    ],
    "safe": true
   },
   {
    "rank": 8,
-   "keyword": "1월 1일",
+   "keyword": "멜론",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "up",
-   "delta": 1,
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "[오늘의 운세] 1월 1일 띠별-별자리 운세",
-     "url": "https://www.namdonews.com/news/articleView.html?idxno=933500",
-     "source": "남도일보"
+     "title": "음원 차트 돌풍 ‘천강’ 김설현 “아직도 민희에서 벗어나지 못해” 종영 소감",
+     "url": "https://www.mk.co.kr/news/hot-issues/12246671",
+     "source": "매일경제"
     },
     {
-     "title": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일) 띠별 운세",
-     "url": "https://www.kyeonggi.com/article/20261224580109",
-     "source": "경기일보"
+     "title": "'천천히 강렬하게' 설현, '별이 떨어지네' 라이브 공개…화제성 1위 등극",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856149",
+     "source": "제민일보"
     },
     {
-     "title": "[부산일보 오늘의 운세]2027년 1월 2일(음 11월 25일)",
-     "url": "https://www.busan.com/view/busan/view.php?code=2026123113313135957",
-     "source": "부산일보"
+     "title": "김설현 \"아직도 민희에서 벗어나지 못해\"..명장면은 '군부대 공연신'",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/MYYDGYJZGUZWMYJRMJTGGMLBME/",
+     "source": "조선일보"
     }
    ],
    "safe": true
   },
   {
    "rank": 9,
-   "keyword": "이도현",
-   "traffic": "100+",
-   "label": "약 100회 이상",
-   "cat": "연예·방송",
-   "emo": "🎬",
-   "move": "up",
-   "delta": 1,
-   "news": [
-    {
-     "title": "이병헌·이동욱·고윤정·이도현 초호화 라인업 완성…영화 '남벌' 크랭크인",
-     "url": "https://www.ytn.co.kr/_sn/0117_202612291048505961",
-     "source": "YTN"
-    },
-    {
-     "title": "'기생충' 조여정 아들 이렇게 컸어?..정현준, '남벌' 고윤정 남동생 된다 [공식]",
-     "url": "https://www.chosun.com/entertainments/movie/2026/12/31/MY4WMMDCMNRGIMZRMVSTAZJQMQ/",
-     "source": "조선일보"
-    },
-    {
-     "title": "고우진, 영화 ‘남벌’ 합류… 조승연과 형제 호흡",
-     "url": "https://sports.donga.com/ent/article/all/20261229/135287503/1",
-     "source": "스포츠동아"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 10,
-   "keyword": "타종",
+   "keyword": "넥슨",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "IT·테크",
    "emo": "💻",
-   "move": "down",
-   "delta": -6,
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "횡성군, 32개 부서별 친절시책 추진…AI 활용 확대",
-     "url": "https://stock.mk.co.kr/news/view/1226137",
-     "source": "매일경제 마켓"
+     "title": "넥슨·엔씨 새 판 짜는데…게임업계 전문경영인 체제 향배는?",
+     "url": "https://m.ddaily.co.kr/page/view/2026123108150889218",
+     "source": "디지털데일리"
     },
     {
-     "title": "[신년사] 장신상 횡성군수 \"관광 500만 시대 열겠다\"",
-     "url": "https://www.yna.co.kr/view/AKR20261230126700062",
-     "source": "연합뉴스"
+     "title": "[2027 it피플] 강대현 ‘던파’ 살리기, 이승면 투자 재편… 시험대 오른 넥슨 투톱",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004270",
+     "source": "IT조선"
     },
     {
-     "title": "[신년사] 장신상 횡성군수 \"관광으로 횡성 경제구조 다시 세우겠다\"",
-     "url": "https://www.news1.kr/local/kangwon/6404682",
-     "source": "뉴스1"
+     "title": "[기자25시] 게임업체 대표 교체의 영향력은?",
+     "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408866",
+     "source": "더게임스"
     }
    ],
    "safe": true

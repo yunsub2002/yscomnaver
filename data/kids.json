@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T01:17:00+09:00",
+"updated": "2027-01-01T07:37:00+09:00",
 "has_tour": false,
 "has_naver": false,
 "trends": [
@@ -8,7 +8,7 @@
 "kind": "trend",
 "name": "학교가",
 "count": 1,
-"score": 11.71,
+"score": 11.45,
 "pub": "2026-12-31T18:20:59+09:00",
 "region": "",
 "arts": [
@@ -19,14 +19,14 @@
 "pub": "2026-12-31T18:20:59+09:00"
 }
 ],
-"new": true
+"new": false
 },
 {
 "id": "t539d419ce0",
 "kind": "trend",
 "name": "5000만원",
 "count": 1,
-"score": 9.4,
+"score": 9.14,
 "pub": "2026-12-29T10:53:00+09:00",
 "region": "",
 "arts": [
@@ -71,7 +71,7 @@
 "kind": "trend",
 "name": "신나는 크리스마스",
 "count": 1,
-"score": 5.77,
+"score": 5.51,
 "pub": "2026-12-25T19:45:49+09:00",
 "region": "",
 "arts": [
@@ -124,7 +124,7 @@
 "pub": "2026-12-28T15:35:00+09:00"
 }
 ],
-"new": true
+"new": false
 }
 ],
 "range": {
@@ -149,7 +149,7 @@
 "key": "kidscafe",
 "name": "키즈카페",
 "emo": "🧸",
-"count": 12
+"count": 13
 },
 {
 "key": "food",
@@ -227,7 +227,7 @@
 "pub": "2026-12-28T15:35:00+09:00"
 }
 ],
-"new": true
+"new": false
 },
 {
 "id": "e471fe5dd32",
@@ -323,35 +323,6 @@
 "new": false
 },
 {
-"id": "e574abb5ba2",
-"title": "아동 뮤지컬 얼음공주의 겨울 왕국",
-"period": "기사에서 확인",
-"addr": "공주",
-"region": "공주",
-"city": "",
-"img": "",
-"tel": "",
-"kid": 2,
-"count": 1,
-"status": "기사 1건",
-"tip": "방수 장갑과 여벌 양말·옷은 필수예요. 젖으면 금방 추워져요.",
-"map": "https://map.naver.com/p/search/%EC%95%84%EB%8F%99%20%EB%AE%A4%EC%A7%80%EC%BB%AC%20%EC%96%BC%EC%9D%8C%EA%B3%B5%EC%A3%BC%EC%9D%98%20%EA%B2%A8%EC%9A%B8%20%EC%99%95%EA%B5%AD",
-"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16VnVXSjRabS1mRTdRY2lSOU5NWW10UnBQZ01NemNyRjg3YVg3NjhMaVZnX0ZEcXdHM2psbTZPLVFDdWJWUDBHY2huSDhReDYxdVVlMHh2Mnk?oc=5",
-"source": "경북신문",
-"src_title": "한울본부, '아동 뮤지컬 얼음공주의 겨울 왕국' 공연 개최",
-"pub": "2026-12-30T14:26:06+09:00",
-"from": "news",
-"arts": [
-{
-"title": "한울본부, '아동 뮤지컬 얼음공주의 겨울 왕국' 공연 개최",
-"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16VnVXSjRabS1mRTdRY2lSOU5NWW10UnBQZ01NemNyRjg3YVg3NjhMaVZnX0ZEcXdHM2psbTZPLVFDdWJWUDBHY2huSDhReDYxdVVlMHh2Mnk?oc=5",
-"source": "경북신문",
-"pub": "2026-12-30T14:26:06+09:00"
-}
-],
-"new": false
-},
-{
 "id": "e523d3f215c",
 "title": "단풍잎 놀이터",
 "period": "기사에서 확인",
@@ -365,17 +336,17 @@
 "status": "기사 1건",
 "tip": "행사장 주차가 붐빌 수 있어요. 대중교통이나 오전 일찍 방문을 추천해요.",
 "map": "https://map.naver.com/p/search/%EB%8B%A8%ED%92%8D%EC%9E%8E%20%EB%86%80%EC%9D%B4%ED%84%B0",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwUjNmb2FMcnNGal9JQUN2OGxSVGtnbHNuU0JMQlFUWTNtMkFBcUxOSWI1NFZiamVFRUFUUzdSblhDd1JMTmRTaHpjYW1wSGxFdndCcXhMbWoyMWpoQjZZ?oc=5",
-"source": "뉴스1",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Xc1h6UVBDSUVnZUhKUzVibHFkQTJGRE9LYV9UVWRrT3E2MnU0Tzd2ZEpiZWVQbnJ0V3FSZjNfOFVwUTBYM3FCSDBqWVRMbzhGZk5KRXpQX1dsUQ?oc=5",
+"source": "파이낸셜뉴스",
 "src_title": "대구에 비수도권 첫 '단풍잎 놀이터'…넥슨재단, 9억 들여 조성",
-"pub": "2026-12-26T13:10:01+09:00",
+"pub": "2026-12-26T13:10:34+09:00",
 "from": "news",
 "arts": [
 {
 "title": "대구에 비수도권 첫 '단풍잎 놀이터'…넥슨재단, 9억 들여 조성",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwUjNmb2FMcnNGal9JQUN2OGxSVGtnbHNuU0JMQlFUWTNtMkFBcUxOSWI1NFZiamVFRUFUUzdSblhDd1JMTmRTaHpjYW1wSGxFdndCcXhMbWoyMWpoQjZZ?oc=5",
-"source": "뉴스1",
-"pub": "2026-12-26T13:10:01+09:00"
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Xc1h6UVBDSUVnZUhKUzVibHFkQTJGRE9LYV9UVWRrT3E2MnU0Tzd2ZEpiZWVQbnJ0V3FSZjNfOFVwUTBYM3FCSDBqWVRMbzhGZk5KRXpQX1dsUQ?oc=5",
+"source": "파이낸셜뉴스",
+"pub": "2026-12-26T13:10:34+09:00"
 }
 ],
 "new": false
@@ -523,7 +494,7 @@
 "pub": "2026-12-29T16:30:00+09:00"
 }
 ],
-"new": true
+"new": false
 },
 {
 "id": "e28447aeee4",
@@ -644,6 +615,18 @@
 ],
 "news": [
 {
+"cat": "festival",
+"title": "안동평생학습축제, 4월 8~9일 개최 `체험거리 풍성`",
+"source": "경북뉴스",
+"url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPR3dzUHNROUJyMktkSU83Wnhac2NkZU1Nbi1PYk9icURmUlA4YTEwNGZ0R0k0a0VRbm82dUt5ckZUSlNBUU83Nk81QU94c0tiZFB3YmNEenBqTU9kdW9kSWlwVnpsVHktTk4xckZpOFhKY3VpNVFYUTU2RzctR3V0RW0weDBWaW5SdGdGcm5HTXhzQUM4MGdQdGU5TjFlVjV6RGZrdkJPX281Y0VrYnhHRjBxT0doQ1lPV0MtTEJCODFBd2s2bVI1SzVoY1BtZ1hZVk4tN3JObkk3SzE5Q1RnZkgtV21sOHN4X2pPM19DQXZkSUw0ekgzYmFabmRMRzNNelFMVW9NYnJPaG80dWFDR1ZobXRQbmlhckZfM0h5NlQ4UDlhMElocnpUdkI5UWlkTjgxUQ?oc=5",
+"pub": "2027-01-01T01:01:06+09:00",
+"region": "안동",
+"period": "4/8~4/9",
+"score": 9.73,
+"id": "nb76a7a1eac",
+"new": true
+},
+{
 "cat": "show",
 "title": "한울본부, 체육특기생에 장학금 전달…다채로운 어린이 특별공연 개최",
 "source": "세계일보",
@@ -651,32 +634,44 @@
 "pub": "2026-12-31T23:00:00+09:00",
 "region": "",
 "period": "",
-"score": 4.9,
+"score": 4.64,
 "id": "nbadef8c0d8",
-"new": true
+"new": false
 },
 {
 "cat": "show",
-"title": "어린이합창단 불러놓고 '공연 외면'…미추홀구체육회 사과",
-"source": "연합뉴스",
-"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BMnJnVWpsVjBRR3JGZm9vTmJBR2otTmkwQk9vaDFzVUtNQjFDS2hoWl8yc0hKbzl1MzBkM2RRdV9hbUluZFJtVXhSSGVtYWRSR0ZuRlI4QU4xd2RzTUdnVNIBYEFVX3lxTE1BMnJnVWpsVjBRR3JGZm9vTmJBR2otTmkwQk9vaDFzVUtNQjFDS2hoWl8yc0hKbzl1MzBkM2RRdV9hbUluZFJtVXhSSGVtYWRSR0ZuRlI4QU4xd2RzTUdnVA?oc=5",
-"pub": "2026-12-31T21:19:37+09:00",
+"title": "어린이합창단 불러 놓고 술잔 `짠`…미추홀구체육회 결국 사과",
+"source": "매일신문",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45TXlBOFRsTDhWMk42bzljb3Bwa1M4ci01cERaSEFtUVhsZzQ3eUpkbjdNc0g3cE84NGJnZldBLU9hLXBTRTI4OWJ0OGpOcDlSNmduMXYzZkVhM2ZJaE9FbkN3?oc=5",
+"pub": "2026-12-31T22:45:20+09:00",
 "region": "",
 "period": "",
-"score": 1.84,
-"id": "n9920165f31",
+"score": 1.63,
+"id": "n7b2fb251ae",
+"new": true
+},
+{
+"cat": "festival",
+"title": "서울시, 겨울축제 20일간 1천만 명…새해 광화문서 전통놀이",
+"source": "뉴스미터",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41V2o4X2tReVpLOFBnS0VkSUxGN09Sd2hlWkJnTV93TDduSkNPczRta1RnVklzVVh4dnNZemtKa2Z2SmctdGMyMDRTUnhzWFF6?oc=5",
+"pub": "2026-12-31T21:30:14+09:00",
+"region": "서울",
+"period": "",
+"score": 3.58,
+"id": "n784071f056",
 "new": true
 },
 {
 "cat": "show",
-"title": "어린이 합창단 노래하는데 술잔에 건배…빈 객석 앞 2시간 반 대기까지",
+"title": "어린이 합창단 노래하는데 술판…빈 객석 앞 2시간 반 대기까지",
 "source": "경기일보",
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xSUh0OGxDNmpKLUtkUE5hR1BZS21xamN4RVdUaUlNU3hpLURLUzlqVUlBbFFRLTRlN3JVcHl6TTBKSUJWaGNQTmhiM0REV0RBdnZDT0tTWUxjREk?oc=5",
 "pub": "2026-12-31T21:15:29+09:00",
 "region": "",
 "period": "",
-"score": 1.83,
-"id": "n021931df03",
+"score": 1.57,
+"id": "nff48dd959a",
 "new": true
 },
 {
@@ -687,9 +682,9 @@
 "pub": "2026-12-31T21:09:46+09:00",
 "region": "대전",
 "period": "",
-"score": 8.83,
+"score": 8.56,
 "id": "n2d9a9e65e9",
-"new": true
+"new": false
 },
 {
 "cat": "show",
@@ -699,9 +694,9 @@
 "pub": "2026-12-31T21:02:40+09:00",
 "region": "서울",
 "period": "",
-"score": 3.82,
+"score": 3.56,
 "id": "nd5ee0598a1",
-"new": true
+"new": false
 },
 {
 "cat": "show",
@@ -711,9 +706,9 @@
 "pub": "2026-12-31T19:49:42+09:00",
 "region": "",
 "period": "",
-"score": 1.77,
+"score": 1.51,
 "id": "nfba61bf0a1",
-"new": true
+"new": false
 },
 {
 "cat": "trend",
@@ -723,9 +718,9 @@
 "pub": "2026-12-31T18:20:59+09:00",
 "region": "",
 "period": "",
-"score": 1.71,
+"score": 1.45,
 "id": "n1795fe2de9",
-"new": true
+"new": false
 },
 {
 "cat": "place",
@@ -735,9 +730,9 @@
 "pub": "2026-12-31T18:07:55+09:00",
 "region": "양산",
 "period": "",
-"score": 8.7,
+"score": 8.44,
 "id": "nc58883b821",
-"new": true
+"new": false
 },
 {
 "cat": "festival",
@@ -747,8 +742,20 @@
 "pub": "2026-12-31T18:02:58+09:00",
 "region": "",
 "period": "",
-"score": 4.7,
+"score": 4.43,
 "id": "nb249379a7f",
+"new": false
+},
+{
+"cat": "festival",
+"title": "경상남도, 겨울 체험·축제·먹거리 ‘1월 경남픽’ 5선 선정",
+"source": "경남저널",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wbWpOQy1QNjZ1c0hLc0hrSTFYelNlSHpBUmNXRUdzNmxuN0wzcFZoZHZKZnlnaGYtMDlXckF2TmJYcWRSaVl4blhwVnJ3S3dHOGdvc1JfbnBPVW1remluOTItUGEzYll1VV9Z0gFvQVVfeXFMUFhobGxuU2VuM3FBOTBXSGVTRXV0WEx5UE1PYzJGZkJGd1IyMEpDUGI2bEdGSUxvY0VUdVlSNWM0ZlA4NHZkaEVfRnkyVzQ4VlJtWmkyWUhuNjJPTkQ5NWpYUzgtZzlhUWNhV1hIamc0?oc=5",
+"pub": "2026-12-31T17:05:00+09:00",
+"region": "경남",
+"period": "",
+"score": 3.39,
+"id": "nb8cd366559",
 "new": true
 },
 {
@@ -759,9 +766,9 @@
 "pub": "2026-12-31T16:14:18+09:00",
 "region": "파주",
 "period": "",
-"score": 3.62,
+"score": 3.36,
 "id": "naca80d8fba",
-"new": true
+"new": false
 },
 {
 "cat": "place",
@@ -771,7 +778,7 @@
 "pub": "2026-12-31T16:13:30+09:00",
 "region": "대전",
 "period": "~24일",
-"score": 11.62,
+"score": 11.36,
 "id": "n01f7c70061",
 "new": false
 },
@@ -783,9 +790,9 @@
 "pub": "2026-12-31T15:48:39+09:00",
 "region": "부산",
 "period": "",
-"score": 3.61,
+"score": 3.34,
 "id": "nc27e698239",
-"new": true
+"new": false
 },
 {
 "cat": "festival",
@@ -795,7 +802,7 @@
 "pub": "2026-12-31T14:30:27+09:00",
 "region": "",
 "period": "",
-"score": 3.55,
+"score": 3.29,
 "id": "nd78884799a",
 "new": false
 },
@@ -807,9 +814,21 @@
 "pub": "2026-12-31T14:15:00+09:00",
 "region": "부산",
 "period": "",
-"score": 8.54,
+"score": 8.28,
 "id": "naf1b39a5fe",
 "new": false
+},
+{
+"cat": "show",
+"title": "다시 쓰고, 다시 순환하고, 다시 연결하는 자원순환 놀이터 '노원새활용센터'",
+"source": "서울특별시",
+"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPVFFHTmlIMVFRTzQ3YkZ1UDZCcVZ0UFptMXlSYnlUczhhNmJxZnkxNnpKTFMtbkUwLW1KbWNXM0JISks1Ym5zZ2dkRDBOR0ctdURSZU43SS0?oc=5",
+"pub": "2026-12-31T13:55:00+09:00",
+"region": "",
+"period": "",
+"score": 1.26,
+"id": "n8ee77ce4c8",
+"new": true
 },
 {
 "cat": "show",
@@ -819,20 +838,8 @@
 "pub": "2026-12-31T13:06:26+09:00",
 "region": "대구",
 "period": "",
-"score": 3.49,
+"score": 3.23,
 "id": "n1addfd8488",
-"new": false
-},
-{
-"cat": "festival",
-"title": "수원역 대형 전광판 수놓는다… 어린이 불조심 포스터 우수작 11명 시상",
-"source": "안전정보",
-"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PanZYSVhONXBKM180ME5YWERKVlk1NTdteVg3Xy10SlFxdWhEQTh6OUpSLWUydWRVdVVhVXZ5U0w0VWJRbHFvVEgwMVRRTlN1VHVKa1dyMHFtVGRDVlJ4enJvTUNJS25tbXVNcQ?oc=5",
-"pub": "2026-12-31T11:40:47+09:00",
-"region": "수원",
-"period": "",
-"score": 3.43,
-"id": "ne68107909d",
 "new": false
 },
 {
@@ -843,7 +850,7 @@
 "pub": "2026-12-31T11:39:00+09:00",
 "region": "",
 "period": "",
-"score": 4.43,
+"score": 4.17,
 "id": "ne9a1d2035b",
 "new": false
 },
@@ -855,9 +862,9 @@
 "pub": "2026-12-31T11:26:59+09:00",
 "region": "",
 "period": "",
-"score": 4.42,
+"score": 4.16,
 "id": "n840547e65e",
-"new": true
+"new": false
 },
 {
 "cat": "show",
@@ -867,7 +874,7 @@
 "pub": "2026-12-31T11:15:19+09:00",
 "region": "광주",
 "period": "",
-"score": 3.42,
+"score": 3.15,
 "id": "ndd6bd76aae",
 "new": false
 },
@@ -879,9 +886,9 @@
 "pub": "2026-12-31T11:00:00+09:00",
 "region": "",
 "period": "",
-"score": 3.4,
+"score": 3.14,
 "id": "ncbb1bee886",
-"new": true
+"new": false
 },
 {
 "cat": "festival",
@@ -891,7 +898,7 @@
 "pub": "2026-12-31T10:07:00+09:00",
 "region": "",
 "period": "",
-"score": 6.37,
+"score": 6.1,
 "id": "na8994b6dc3",
 "new": false
 },
@@ -903,20 +910,8 @@
 "pub": "2026-12-31T09:57:59+09:00",
 "region": "",
 "period": "",
-"score": 4.36,
+"score": 4.1,
 "id": "n51dd7f30b4",
-"new": false
-},
-{
-"cat": "show",
-"title": "독도체험관, 겨울방학 맞아 무료 교육·체험…유아부터 청소년까지 160명 대상",
-"source": "뉴스1",
-"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6dkJzd1Q5dHJNaFF5bEt3YzNTLUdJSV9fcWtiNHFiLXVCcFdMRjBGblRBdGp2RVppUWhUeGlFQ19NWE10SHJIdmQ5Ty1MeGFpMVlnN1o0b0F5NVhvT2pfV084MTJSZzVY?oc=5",
-"pub": "2026-12-31T09:52:41+09:00",
-"region": "",
-"period": "",
-"score": 7.36,
-"id": "n0257ea2fd1",
 "new": false
 },
 {
@@ -927,7 +922,7 @@
 "pub": "2026-12-31T09:38:49+09:00",
 "region": "",
 "period": "",
-"score": 4.35,
+"score": 4.08,
 "id": "n044e6a9d8b",
 "new": false
 },
@@ -939,7 +934,7 @@
 "pub": "2026-12-31T09:35:00+09:00",
 "region": "수원",
 "period": "",
-"score": 6.35,
+"score": 6.08,
 "id": "nbb5d17bdd1",
 "new": false
 },
@@ -951,7 +946,7 @@
 "pub": "2026-12-31T09:00:00+09:00",
 "region": "평택",
 "period": "",
-"score": 6.32,
+"score": 6.06,
 "id": "n1913aaf4cd",
 "new": false
 },
@@ -963,9 +958,21 @@
 "pub": "2026-12-31T08:07:57+09:00",
 "region": "서울",
 "period": "",
-"score": 5.29,
+"score": 5.02,
 "id": "nf810e1b7fd",
 "new": false
+},
+{
+"cat": "place",
+"title": "[전북의 창] “지리산 설경 속 겨울 낭만”…바래봉 눈썰매장 개장",
+"source": "KBS 뉴스",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TYWVFSnBWUzdZQUM1NjdOeE40Y1hGdlJnYldSZGtfQUlKSllRcVBQNzZldE16dHByVFUwdExINEx2VzN6c3dLcW5fQWZFckdob2diMmtLOEVEMEE?oc=5",
+"pub": "2026-12-31T07:46:00+09:00",
+"region": "전북",
+"period": "",
+"score": 6.01,
+"id": "n82d8ae8d00",
+"new": true
 },
 {
 "cat": "kidscafe",
@@ -975,9 +982,9 @@
 "pub": "2026-12-30T21:45:55+09:00",
 "region": "",
 "period": "",
-"score": 3.85,
+"score": 3.59,
 "id": "ne1c1c6b054",
-"new": true
+"new": false
 },
 {
 "cat": "kidscafe",
@@ -987,7 +994,7 @@
 "pub": "2026-12-30T19:00:00+09:00",
 "region": "",
 "period": "",
-"score": 2.74,
+"score": 2.47,
 "id": "n32fe77f907",
 "new": false
 },
@@ -999,9 +1006,9 @@
 "pub": "2026-12-30T18:11:32+09:00",
 "region": "광주",
 "period": "1/1~1/3",
-"score": 8.7,
+"score": 8.44,
 "id": "nab2a14a4e3",
-"new": true
+"new": false
 },
 {
 "cat": "show",
@@ -1011,7 +1018,7 @@
 "pub": "2026-12-30T15:51:04+09:00",
 "region": "",
 "period": "",
-"score": 2.61,
+"score": 2.34,
 "id": "ne03afe6efc",
 "new": false
 },
@@ -1023,7 +1030,7 @@
 "pub": "2026-12-30T15:45:43+09:00",
 "region": "",
 "period": "",
-"score": 5.6,
+"score": 5.34,
 "id": "n86ea38b8ad",
 "new": false
 },
@@ -1035,7 +1042,7 @@
 "pub": "2026-12-30T14:37:59+09:00",
 "region": "충주",
 "period": "",
-"score": 6.56,
+"score": 6.29,
 "id": "n26d4b1f091",
 "new": false
 },
@@ -1047,20 +1054,8 @@
 "pub": "2026-12-30T14:31:40+09:00",
 "region": "부산",
 "period": "",
-"score": 4.55,
+"score": 4.29,
 "id": "na8c53f0702",
-"new": false
-},
-{
-"cat": "show",
-"title": "한울본부, '아동 뮤지컬 얼음공주의 겨울 왕국' 공연 개최",
-"source": "경북신문",
-"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16VnVXSjRabS1mRTdRY2lSOU5NWW10UnBQZ01NemNyRjg3YVg3NjhMaVZnX0ZEcXdHM2psbTZPLVFDdWJWUDBHY2huSDhReDYxdVVlMHh2Mnk?oc=5",
-"pub": "2026-12-30T14:26:06+09:00",
-"region": "공주",
-"period": "",
-"score": 5.55,
-"id": "na4db03774b",
 "new": false
 },
 {
@@ -1071,20 +1066,8 @@
 "pub": "2026-12-30T13:52:50+09:00",
 "region": "안양",
 "period": "",
-"score": 7.52,
+"score": 7.26,
 "id": "nbd13185f31",
-"new": false
-},
-{
-"cat": "festival",
-"title": "강진군, 새해 첫 연휴 ‘강진만 겨울놀이터’ 사흘간 운영",
-"source": "더페어",
-"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLQTN4N2dLZ1RWWDE5bFpmb0hBSG9LbVFsVU5nN3B4OU5GYVpDOWtCUGRZbDE4QnZoUnItQUlYRFkzWTRVV2xOU0hUeXVUTDhZdFNtMk52OElaaTlFUC1yX2ZuWG0wb19OUlVEOGlqbGXSAXRBVV95cUxQcWt4TlNtUXg2VklMNjd5cGpjMkl4S2tDOG5DbFZ0aGVmWjBpRlhBM2dFTEtzVFd6cWpoV2htQWZWV1ctanVscFIteUhzVG1LazBaVUhpV3FKcE56RmJQWi1najdoNWIxWWhmYXIxYVRFVl8tcQ?oc=5",
-"pub": "2026-12-30T13:49:19+09:00",
-"region": "",
-"period": "",
-"score": 3.52,
-"id": "nbcb833947c",
 "new": false
 },
 {
@@ -1095,7 +1078,7 @@
 "pub": "2026-12-30T11:57:30+09:00",
 "region": "",
 "period": "",
-"score": 9.44,
+"score": 9.18,
 "id": "n7d73ed4ceb",
 "new": false
 },
@@ -1107,9 +1090,21 @@
 "pub": "2026-12-30T11:56:37+09:00",
 "region": "",
 "period": "",
-"score": 7.44,
+"score": 7.18,
 "id": "n33c6c1b52b",
 "new": false
+},
+{
+"cat": "place",
+"title": "서울 용산구, 공영주차장 보행 안전 강화…중랑구, 어린이 눈썰매장 개장",
+"source": "여성종합뉴스",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14UTJjcFVyWm5KOHJBSWlnd1RaSUxEZGgyZ21OWTcwTDBib09JcmZMZl9wU1BOM2I3WHpQXzVSenBqUDhnYUpPTVJabWxLNkhZMHVLNEFvRlFXYmVtYXRKaDZqQzRwOHhuWjZBS05fYw?oc=5",
+"pub": "2026-12-30T11:54:31+09:00",
+"region": "서울",
+"period": "",
+"score": 7.18,
+"id": "n5e00da3d1c",
+"new": true
 },
 {
 "cat": "festival",
@@ -1119,7 +1114,7 @@
 "pub": "2026-12-30T11:28:06+09:00",
 "region": "",
 "period": "",
-"score": 5.42,
+"score": 5.16,
 "id": "n6588e46712",
 "new": false
 },
@@ -1131,7 +1126,7 @@
 "pub": "2026-12-30T11:13:00+09:00",
 "region": "용인",
 "period": "",
-"score": 2.41,
+"score": 2.15,
 "id": "n0cbe4e537a",
 "new": false
 },
@@ -1143,7 +1138,7 @@
 "pub": "2026-12-30T10:36:00+09:00",
 "region": "경기",
 "period": "",
-"score": 2.39,
+"score": 2.12,
 "id": "n98eb08beb1",
 "new": false
 },
@@ -1155,20 +1150,8 @@
 "pub": "2026-12-30T10:15:30+09:00",
 "region": "",
 "period": "",
-"score": 4.37,
+"score": 4.11,
 "id": "n7cd728348c",
-"new": false
-},
-{
-"cat": "show",
-"title": "국립민속박물관, 파주에 어르신들 삶과 기억 조명 전시·체험공간 조성",
-"source": "매일일보",
-"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FaTBnSmFhSUJ5ODk2X2k2ZktfNDAwOHA1aUFxREQ0X3Vsay1mTHNMUjRuOGNrdnQwOHJ4SjVmUlkyX3d1RGNQQk83VS1VaDFGTGMza3NKSUkwMGxBbzQzTUoxTUM?oc=5",
-"pub": "2026-12-30T09:55:37+09:00",
-"region": "파주",
-"period": "",
-"score": 2.36,
-"id": "n6c1021bf12",
 "new": false
 },
 {
@@ -1179,7 +1162,7 @@
 "pub": "2026-12-30T08:49:43+09:00",
 "region": "서울",
 "period": "",
-"score": 4.31,
+"score": 4.05,
 "id": "n103ae96f47",
 "new": false
 },
@@ -1191,7 +1174,7 @@
 "pub": "2026-12-30T07:21:50+09:00",
 "region": "",
 "period": "",
-"score": 4.25,
+"score": 3.99,
 "id": "n6ee6661508",
 "new": false
 },
@@ -1203,7 +1186,7 @@
 "pub": "2026-12-30T06:11:00+09:00",
 "region": "경기",
 "period": "",
-"score": 7.2,
+"score": 6.94,
 "id": "n837259cc39",
 "new": false
 },
@@ -1215,7 +1198,7 @@
 "pub": "2026-12-30T05:00:00+09:00",
 "region": "충북",
 "period": "",
-"score": 7.15,
+"score": 6.89,
 "id": "n104c173dff",
 "new": false
 },
@@ -1227,7 +1210,7 @@
 "pub": "2026-12-30T00:04:29+09:00",
 "region": "",
 "period": "",
-"score": 6.95,
+"score": 6.69,
 "id": "n5ef894811e",
 "new": false
 },
@@ -1239,9 +1222,9 @@
 "pub": "2026-12-29T19:02:50+09:00",
 "region": "인천",
 "period": "1/4~1/31",
-"score": 7.74,
+"score": 7.48,
 "id": "nbbd9bed6b8",
-"new": true
+"new": false
 },
 {
 "cat": "show",
@@ -1251,7 +1234,7 @@
 "pub": "2026-12-29T17:27:32+09:00",
 "region": "",
 "period": "",
-"score": 1.67,
+"score": 1.41,
 "id": "na343871d91",
 "new": false
 },
@@ -1263,7 +1246,7 @@
 "pub": "2026-12-29T17:20:50+09:00",
 "region": "서울",
 "period": "",
-"score": 5.67,
+"score": 5.41,
 "id": "n3ee4331102",
 "new": false
 },
@@ -1275,7 +1258,7 @@
 "pub": "2026-12-29T17:01:00+09:00",
 "region": "서울",
 "period": "",
-"score": 10.66,
+"score": 10.39,
 "id": "n295b65dcad",
 "new": false
 },
@@ -1287,9 +1270,9 @@
 "pub": "2026-12-29T17:00:00+09:00",
 "region": "서울",
 "period": "",
-"score": 1.65,
+"score": 1.39,
 "id": "n4925cc79aa",
-"new": true
+"new": false
 },
 {
 "cat": "place",
@@ -1299,7 +1282,7 @@
 "pub": "2026-12-29T15:24:40+09:00",
 "region": "속초",
 "period": "",
-"score": 6.59,
+"score": 6.32,
 "id": "n07081ff573",
 "new": false
 },
@@ -1311,7 +1294,7 @@
 "pub": "2026-12-29T14:09:12+09:00",
 "region": "속초",
 "period": "",
-"score": 3.54,
+"score": 3.27,
 "id": "nb7a933bd59",
 "new": false
 },
@@ -1323,21 +1306,21 @@
 "pub": "2026-12-29T14:04:00+09:00",
 "region": "",
 "period": "",
-"score": 1.53,
+"score": 1.27,
 "id": "n91e3ec153a",
 "new": false
 },
 {
-"cat": "festival",
-"title": "속초 청초호유원지 '어린이 안전체험관' 내년 1월 개관",
-"source": "연합뉴스",
-"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yYi1lN0tQVkRNck9CQzBqcE90R0RXUnY2aE5tb0lURzVhdUktdVRiMDhqa2xaR1pYUU5yZWY5SXZBN1lYUmNISzNXWkJOQ01lbXBxWEVkejBJWlHSAWBBVV95cUxObTZaR0RBclJVeVhiQ1VWTGxWU3AtS045bzhrT2RveHdsVk83SDhSbFNpYkpwbHZDUHZqZkxmQmM3dDZGRXNDSDZRSngwM21BUjkySmhGa1doRzRETzZSZFI?oc=5",
-"pub": "2026-12-29T13:52:31+09:00",
-"region": "속초",
+"cat": "show",
+"title": "부산 어린이 독자 만난 웃소·흔한남매",
+"source": "newsphere.kr",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DaWs1Y3hBOVdYazdhWGFOM3VkOXRub2tQUnhqY250dlZ4LTlNaXR3MzVfNlRxM1BqcmZsY3pCMGFaSUFyMmR5WEF4X2VsbUI3NVlkZXo5bnQzdWpqU0FwNHFHZVgyc0Y5?oc=5",
+"pub": "2026-12-29T13:48:58+09:00",
+"region": "부산",
 "period": "",
-"score": 3.52,
-"id": "na4fb5c042e",
-"new": false
+"score": 1.26,
+"id": "n5c13831ade",
+"new": true
 },
 {
 "cat": "festival",
@@ -1347,7 +1330,7 @@
 "pub": "2026-12-29T12:14:00+09:00",
 "region": "오산",
 "period": "",
-"score": 6.46,
+"score": 6.19,
 "id": "n5ce4a47699",
 "new": false
 },
@@ -1359,7 +1342,7 @@
 "pub": "2026-12-29T11:57:17+09:00",
 "region": "",
 "period": "",
-"score": 1.44,
+"score": 1.18,
 "id": "ndf76fcc34b",
 "new": false
 },
@@ -1371,9 +1354,21 @@
 "pub": "2026-12-29T10:53:00+09:00",
 "region": "",
 "period": "",
-"score": -0.6,
+"score": -0.86,
 "id": "n79012e68a3",
 "new": false
+},
+{
+"cat": "kidscafe",
+"title": "겨울 집콕은 그만! 한강 전망 품은 서울형 키즈카페 어디?",
+"source": "서울특별시",
+"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZRW85dGhwUVBxd3NlbUpTcFBvUTA2TzQ5ZU5jOUZVUURPcmd6VUxFaDRxU3RSTXJ3OTh3Y0hJQTloMjBBOWIxRk9oelZkMHY3eEVTc0NpRlI?oc=5",
+"pub": "2026-12-29T10:49:00+09:00",
+"region": "서울",
+"period": "",
+"score": 1.13,
+"id": "nd99ad5cd0b",
+"new": true
 },
 {
 "cat": "place",
@@ -1383,7 +1378,7 @@
 "pub": "2026-12-29T09:51:00+09:00",
 "region": "",
 "period": "",
-"score": 6.36,
+"score": 6.09,
 "id": "nb35081ab9e",
 "new": false
 },
@@ -1395,20 +1390,8 @@
 "pub": "2026-12-29T09:44:42+09:00",
 "region": "",
 "period": "",
-"score": 6.35,
+"score": 6.09,
 "id": "n1a148e20fb",
-"new": false
-},
-{
-"cat": "place",
-"title": "에버랜드, 눈썰매장 '스노우 버스터' 개장 … 겨울방학 가족 나들이객 잡는다",
-"source": "뉴데일리 경제",
-"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54VEVzaHpfb2JSMzh4NnFMWmI0ekxDZkJFa3NxZ2FfdjJQUFI5X3dRZlczNUZyZHFhMjNMSmhBMWIwR2xxS2dieS0yRlVpVlZJMjAzT1pIeExiQXBYOG9CeVdDai1sQTZuSGxuUnJYMGt2TkNqSVBTa1dfONIBgAFBVV95cUxQYXljeWE2WVM5Y05VYlNlY0dGdE12bVNKNG5RWWJ6LV8zb0l5aHJkM2puLWx5THBoVUpKc09RRWJmQ0ZER0VQUWYzZXlFMHRYZVFLTDlKemREUlVES1hFLXFNc1hGTnFiTDNGQ0o3dXcxM1RYVlpsZ0lXbjJpRmZaUQ?oc=5",
-"pub": "2026-12-29T08:47:53+09:00",
-"region": "",
-"period": "",
-"score": 6.31,
-"id": "n7c8e97c15d",
 "new": false
 },
 {
@@ -1419,9 +1402,9 @@
 "pub": "2026-12-29T02:55:55+09:00",
 "region": "",
 "period": "",
-"score": 4.07,
+"score": 3.8,
 "id": "n56202f433a",
-"new": true
+"new": false
 },
 {
 "cat": "festival",
@@ -1431,7 +1414,7 @@
 "pub": "2026-12-28T21:06:04+09:00",
 "region": "광주",
 "period": "",
-"score": 3.83,
+"score": 3.56,
 "id": "neb26842101",
 "new": false
 },
@@ -1443,9 +1426,21 @@
 "pub": "2026-12-28T18:02:15+09:00",
 "region": "서울",
 "period": "",
-"score": 3.7,
+"score": 3.43,
 "id": "n09a912451f",
 "new": false
+},
+{
+"cat": "show",
+"title": "‘나의 상상, 이야기 톡톡’…중구 어린이 그림책 작품 선보여",
+"source": "오아시스뉴스",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4weTlVUDVGWHFDenMtdkN2UUV1Z3ZUVWpCTVR3VC10eGprYWI0SUQtUXVYbmRwVGdCZU9XYmZNQnJsYVFBb09fUlRETnJCU3phUkdoSmtZRFBVWjUyWWNQNXJGTTktajFrWENwdHVXRULSAXRBVV95cUxNVjRQN1dfSlJZSWdvekl3Wl92VVNOMHlrOVlTZnJoclU5dldnRGd6aHhzMUc2dzFnT2MyX1dEUWNyMVVtbDZhbVUyYW1lanViTFNuMUlRY0lpMHdGc0E1LW9DLW52RGFtUmVrN1RMLWIyaWpUcA?oc=5",
+"pub": "2026-12-28T16:16:39+09:00",
+"region": "",
+"period": "",
+"score": 1.36,
+"id": "n0d000202ae",
+"new": true
 },
 {
 "cat": "kidscafe",
@@ -1455,20 +1450,8 @@
 "pub": "2026-12-28T15:40:00+09:00",
 "region": "",
 "period": "",
-"score": -1.4,
+"score": -1.66,
 "id": "n8226406a9c",
-"new": false
-},
-{
-"cat": "place",
-"title": "청양 백제문화체험박물관, 겨울방학 어린이 역사 공방 운영",
-"source": "충청신문",
-"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FU3hSRjk5R3o2RmhQRlAzdXpZYUtYU1FZM1U4SnU0UUFDdDhGdWtVM3ZEZER3bHhjSEU3ZDJucjlHQnQzSmxLSU9mOWd0eGNieTBlTE1hdjRCQXRvV0lPTGd3Mmx0OTFhVlHSAW5BVV95cUxPZkNTTHlSeHQteUNhWUtlVHpWeUVYaFFvWUpJaVpQSENua2Y1eS1xN2diZ050YlRqZW9SNXNzc0tyQ2pXWXRJdEI4eWZHYUpSRDFSaGxOTEtucVh5bVZFNy1hcC1HdGtrTlNBM3hBdw?oc=5",
-"pub": "2026-12-28T15:14:51+09:00",
-"region": "",
-"period": "",
-"score": 5.58,
-"id": "n947445ebfa",
 "new": false
 },
 {
@@ -1479,9 +1462,9 @@
 "pub": "2026-12-28T15:02:22+09:00",
 "region": "여수",
 "period": "",
-"score": 3.57,
+"score": 3.31,
 "id": "n662f54b09f",
-"new": true
+"new": false
 },
 {
 "cat": "place",
@@ -1491,7 +1474,7 @@
 "pub": "2026-12-28T13:43:00+09:00",
 "region": "평택",
 "period": "~2/9",
-"score": 6.52,
+"score": 6.25,
 "id": "n39fc8ab873",
 "new": false
 },
@@ -1503,7 +1486,7 @@
 "pub": "2026-12-28T08:42:53+09:00",
 "region": "경기",
 "period": "",
-"score": 3.31,
+"score": 3.05,
 "id": "n32a20724a4",
 "new": false
 },
@@ -1515,7 +1498,7 @@
 "pub": "2026-12-28T07:16:00+09:00",
 "region": "경기",
 "period": "",
-"score": 9.25,
+"score": 8.99,
 "id": "nf26a16cf09",
 "new": false
 },
@@ -1527,9 +1510,9 @@
 "pub": "2026-12-27T12:02:00+09:00",
 "region": "서울",
 "period": "~30일",
-"score": 2.45,
+"score": 2.18,
 "id": "n039878cbdf",
-"new": true
+"new": false
 },
 {
 "cat": "kidscafe",
@@ -1539,7 +1522,7 @@
 "pub": "2026-12-27T11:10:00+09:00",
 "region": "시흥",
 "period": "",
-"score": 3.41,
+"score": 3.15,
 "id": "n5a61b1f4f2",
 "new": false
 },
@@ -1551,19 +1534,19 @@
 "pub": "2026-12-26T22:16:33+09:00",
 "region": "구리",
 "period": "",
-"score": 0.87,
+"score": 0.61,
 "id": "n722dc6ca3e",
 "new": false
 },
 {
 "cat": "kidscafe",
 "title": "대구에 비수도권 첫 '단풍잎 놀이터'…넥슨재단, 9억 들여 조성",
-"source": "뉴스1",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwUjNmb2FMcnNGal9JQUN2OGxSVGtnbHNuU0JMQlFUWTNtMkFBcUxOSWI1NFZiamVFRUFUUzdSblhDd1JMTmRTaHpjYW1wSGxFdndCcXhMbWoyMWpoQjZZ?oc=5",
-"pub": "2026-12-26T13:10:01+09:00",
+"source": "파이낸셜뉴스",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Xc1h6UVBDSUVnZUhKUzVibHFkQTJGRE9LYV9UVWRrT3E2MnU0Tzd2ZEpiZWVQbnJ0V3FSZjNfOFVwUTBYM3FCSDBqWVRMbzhGZk5KRXpQX1dsUQ?oc=5",
+"pub": "2026-12-26T13:10:34+09:00",
 "region": "대구",
 "period": "",
-"score": -1.5,
+"score": -1.77,
 "id": "n65edcbd306",
 "new": false
 },
@@ -1575,7 +1558,7 @@
 "pub": "2026-12-25T19:45:49+09:00",
 "region": "",
 "period": "",
-"score": -1.23,
+"score": -1.49,
 "id": "n7f945d83d9",
 "new": false
 },
@@ -1587,7 +1570,7 @@
 "pub": "2026-12-25T18:05:36+09:00",
 "region": "",
 "period": "",
-"score": -4.3,
+"score": -4.56,
 "id": "n5189d1cab7",
 "new": false
 }
