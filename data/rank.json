@@ -1,234 +1,262 @@
 {
- "updated": "2026-12-31T16:52:00+09:00",
- "prev_updated": "2026-12-31T11:51:00+09:00",
+ "updated": "2027-01-01T01:17:00+09:00",
+ "prev_updated": "2026-12-31T16:52:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "캐디",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "골프장 갈때마다 ‘5만원권 3장’… 캐디피 손본다",
-     "url": "https://www.munhwa.com/article/11642533",
-     "source": "문화일보"
-    },
-    {
-     "title": "캐디피 카드결제 가능하다는데…골프장에 현금 안 가져가도 될까",
-     "url": "https://www.greened.kr/news/articleView.html?idxno=359237",
-     "source": "녹색경제신문"
-    },
-    {
-     "title": "“아차, 캐디피!” 첫 티샷 앞두고 ATM으로 뛰는 골퍼들…이젠 카드 가능?",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8752908",
-     "source": "KBS 뉴스"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 2,
-   "keyword": "차승원",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
+   "keyword": "네이버",
+   "traffic": "10000+",
+   "label": "약 1만 회 이상",
    "cat": "IT·테크",
    "emo": "💻",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "아워홈, 돼지 앞다리살 활용한 ‘차승원의 진짜 제육볶음’ 선보여",
-     "url": "https://www.lawissue.co.kr/view.php?ud=202612310859525516204ead0791_12",
-     "source": "로이슈"
+     "title": "네이버 '버드' 소상공인 AI 비서로 변신…매장 관리 돕는다",
+     "url": "https://www.yna.co.kr/view/AKR20261231050700017",
+     "source": "연합뉴스"
     },
     {
-     "title": "차승원표 제육볶음, 집에서도 맛본다…아워홈, 냉동 간편식 출시",
-     "url": "https://www.inews24.com/view/9994035",
-     "source": "아이뉴스24"
+     "title": "네이버 AI ‘버드’, 소상공인 매장 관리까지…쿠폰·매출 분석 지원",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/31/ZDAY5JVDRBFS7CI27SBWAKMHTE/",
+     "source": "Chosunbiz"
     },
     {
-     "title": "[오늘의신상]\"돼지 앞다릿살에 국산 배 조화\"…'차승원의 진짜 제육볶음'",
-     "url": "https://view.asiae.co.kr/article/2026123108224934364",
-     "source": "아시아경제"
+     "title": "네이버 버드, 대화만으로 매장관리…이음큐브는 KTX 예매 지원",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452066",
+     "source": "연합인포맥스"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 2,
+   "keyword": "유튜브",
+   "traffic": "5000+",
+   "label": "약 5,000회 이상",
+   "cat": "연예·방송",
+   "emo": "🎬",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "에일리·최시훈, 웨딩화보 내렸다…유튜브 이어 SNS도 ‘깔끔’",
+     "url": "https://www.sportsseoul.com/news/read/1659767",
+     "source": "스포츠서울"
+    },
+    {
+     "title": "에일리·최시훈 파경에 현직 변호사 \"에일리 씨 경솔한 결혼 했다\" 주장",
+     "url": "https://www.fnnews.com/news/202612301525518780",
+     "source": "파이낸셜뉴스"
+    },
+    {
+     "title": "에일리·최시훈, 이혼 1주일만에 '럽스타' 삭제..부부 유튜브 채널도 '세탁'[핫피플]",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/GE3TMYLGGRSTEZBVMVSGEMZZGM/",
+     "source": "Chosunbiz"
     }
    ],
    "safe": true
   },
   {
    "rank": 3,
-   "keyword": "장군 인사",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
+   "keyword": "황정음",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "합참 작전본부장에 첫 해군 곽광섭‥첫 여성 사단장 탄생",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/10004425_36911.html",
-     "source": "MBC 뉴스"
+     "title": "황정음, ‘리프팅 시술’ 부작용 여전…“옛날엔 웃으면 엄청 예뻤는데 아직 어색해”",
+     "url": "https://www.sedaily.com/article/20133108",
+     "source": "서울경제"
     },
     {
-     "title": "해병1사단 작전통제, 53년만에 육군서 해병대로",
-     "url": "https://www.khan.co.kr/article/202612311602001",
-     "source": "경향신문"
+     "title": "황정음, '예쁜 후배들' 속출에 위기감 \"내가 제일 예쁜줄..연기로 승부해야\"",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/HFSGEMZZGQ3WIY3GHA4TANJVMQ/",
+     "source": "Chosunbiz"
     },
     {
-     "title": "해군 첫 합참 작전본부장 배출·여성 사단장 발탁…군 장성 127명 진급",
-     "url": "https://news.jtbc.co.kr/article/NB12335679",
-     "source": "JTBC"
+     "title": "황정음, 두 아들 키우다 빠진 살…그 두 아들과 네 끼 먹고 다시 찌웠다",
+     "url": "https://www.mk.co.kr/news/entertain/12246625",
+     "source": "매일경제"
     }
    ],
    "safe": true
   },
   {
    "rank": 4,
-   "keyword": "공공기관",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "한은·예보 등 노조 광화문 집결…\"이전 철회\" 촉구",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261231120150Yna",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "[현장에서] 눈 내리는 세밑, 거리로 나온 중앙은행",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452120",
-     "source": "연합인포맥스"
-    },
-    {
-     "title": "\"졸속적 지방이전 재검토\"...한유원·한벤투 등 공공기관, 집회·파업 예고 강력 반발",
-     "url": "https://www.etoday.co.kr/news/view/2667372",
-     "source": "이투데이"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 5,
-   "keyword": "컴퓨터",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
-   "cat": "IT·테크",
-   "emo": "💻",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "미국 NSA \"암호체계 전환 시급\" 또 경고",
-     "url": "https://www.yna.co.kr/view/AKR20261231056700009",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "美 국가안보국 \"암호체계 양자내성암호로 전환 시급\" 또 경고",
-     "url": "https://imnews.imbc.com/news/2026/world/article/10004421_36925.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "美, AI 위협에 기존 암호 교체 시한 최대 8년 단축",
-     "url": "https://www.etnews.com/20261231000096",
-     "source": "전자신문"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 6,
-   "keyword": "토트넘 홋스퍼 fc",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "'토트넘 팬들 설레게 한 손흥민 복귀설' \"이곳은 언제나 나의 집\" 토트넘 울린 손흥민, 은퇴 후엔 '좋은 아빠' 꿈꾼다",
-     "url": "https://www.chosun.com/sports/world-football/2026/12/31/GNTGCNTGGQ4GIZTEMQ2GCNBTGI/",
-     "source": "조선일보"
-    },
-    {
-     "title": "손흥민, 토트넘 전격 컴백? \"SON, 어떤 역할이라도 맡고 싶어 해\"…\"은퇴 후 축구 일 안 하겠다\" 발언 번복하나",
-     "url": "https://www.xportsnews.com/article/2233843",
-     "source": "엑스포츠뉴스"
-    },
-    {
-     "title": "손흥민, 은퇴 후 토트넘 복귀설…과거 발언 다시 주목",
-     "url": "https://www.ftimes.kr/news/articleView.html?idxno=41989",
-     "source": "파이트타임즈"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 7,
-   "keyword": "스타일난다",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "'6000억 신화' 스타일난다 김소희, 현금으로만 1500억대 부동산 사 모았다",
-     "url": "https://www.newsis.com/view/NISX20261229_0003927956",
-     "source": "뉴시스"
-    },
-    {
-     "title": "대출 없이 부동산 재산만 1500억…'쇼핑몰 신화' 주인공 근황 [집코노미-핫!부동산]",
-     "url": "https://www.hankyung.com/article/202612313377H",
-     "source": "한국경제"
-    },
-    {
-     "title": "대출 없이 '올 현금'으로 싹쓸이…'스타일 난다' 김소희, 성수동 빌딩도 470억에 샀다",
-     "url": "https://www.fnnews.com/news/202612310845378514",
-     "source": "파이낸셜뉴스"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 8,
-   "keyword": "일몰법",
-   "traffic": "100+",
-   "label": "약 100회 이상",
+   "keyword": "타종",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "여야 마지막까지 벼랑끝 대치…일몰법 처리 무산 기로",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261231111009AlP",
-     "source": "연합뉴스TV"
+     "title": "인천1호선 검단 방면, 새해 첫날 연장··· 예술회관역 막차 0시 52분",
+     "url": "https://www.incheontoday.com/news/articleView.html?idxno=328538",
+     "source": "인천투데이"
     },
     {
-     "title": "여야, 필리버스터 종결 협상 불발…민생법안 8건 일몰 위기",
-     "url": "https://www.etoday.co.kr/news/view/2667491",
-     "source": "이투데이"
+     "title": "춘천시, 31일 제야의 종 타종…붉은 양과 함께 새해맞이",
+     "url": "https://www.yna.co.kr/view/AKR20261230044500062",
+     "source": "연합뉴스"
     },
     {
-     "title": "한병도 “기괴한 입법 화풀이 멈추라” 국힘에 필버 중단 호소",
-     "url": "https://www.donga.com/news/Politics/article/all/20261231/135296891/2",
+     "title": "안동의 마지막 밤, 33번의 종소리로 새해를 잇다",
+     "url": "https://view.asiae.co.kr/article/2026123118224866004",
+     "source": "아시아경제"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 5,
+   "keyword": "디스패치",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "연예·방송",
+   "emo": "🎬",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "뷔·장원영, 새해 앞두고 불거진 열애설…SNS서 추측 확산",
+     "url": "https://www.mk.co.kr/news/entertain/12246832",
+     "source": "매일경제"
+    },
+    {
+     "title": "2027년 1월 1일 디스패치 첫 열애설 주인공은? 역대 커플·보도 시간 보니",
+     "url": "https://www.ajunews.com/view/20261229151851100",
+     "source": "아주경제"
+    },
+    {
+     "title": "디스패치 2027년 신년 열애 보도, 공식 예고 없어",
+     "url": "https://www.jejutwn.com/news/article.html?no=466252",
+     "source": "제주교통복지신문"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 6,
+   "keyword": "신년인사",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "국힘, 신년인사회 생략…장동혁 사퇴 요구 원로-중진 피하기?",
+     "url": "https://www.donga.com/news/Politics/article/all/20261231/135298638/1",
      "source": "동아일보"
+    },
+    {
+     "title": "국민의힘, 새해 현충원 참배…관례였던 신년회는 ‘생략’",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8753589",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "[신년사] 장동혁 \"무너진 법치 세우고 헌법·민주주의 수호할것\"",
+     "url": "https://www.yna.co.kr/view/AKR20261231132200001",
+     "source": "연합뉴스"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 7,
+   "keyword": "설날",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "2027년 뗏 명절: 베트남 설날의 전통과 축하 장소",
+     "url": "https://www.sortiraparis.com/ko/sosig/gujeong/articles/287894-2027nyeon-ttes-chugje-beteunam-seolnal-ui-jeontong-gwa-jeulgil-gos",
+     "source": "Sortir à Paris"
+    },
+    {
+     "title": "사자춤 북소리로 여는 새해…시애틀 아시아미술관, 1월 30일 무료 설 잔치",
+     "url": "http://www.seattlekdaily.com/news/articleView.html?idxno=24305",
+     "source": "시애틀코리안데일리"
+    },
+    {
+     "title": "한적한 해안 지역에서 옛 테트(베트남 음력 설)의 맛을 다시 느껴보세요.",
+     "url": "https://www.vietnam.vn/ko/tim-lai-huong-vi-tet-xua-giua-mien-bien-biet-lap",
+     "source": "Vietnam.vn"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 8,
+   "keyword": "올해",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "전남광주통합특별시 서구, ‘2026 올해의 MVP’에 이다영 주무관 선정",
+     "url": "https://www.kitvnews.co.kr/news/article.html?no=1712717",
+     "source": "한국미디어뉴스"
+    },
+    {
+     "title": "전남광주 서구, 국비 54억원 확보한 적극행정…이다영 주무관 올해의 MVP",
+     "url": "https://www.m-i.kr/news/articleView.html?idxno=2037447",
+     "source": "매일일보"
+    },
+    {
+     "title": "광주 서구, ‘2026 올해의 MVP 공무원’에 이다영 주무관 선정",
+     "url": "http://www.ibnews.or.kr/137892",
+     "source": "일등방송"
     }
    ],
    "safe": true
   },
   {
    "rank": 9,
-   "keyword": "스파이더맨: 브랜드 뉴 데이",
+   "keyword": "1월 1일",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "[오늘의 운세] 1월 1일 띠별-별자리 운세",
+     "url": "https://www.namdonews.com/news/articleView.html?idxno=933500",
+     "source": "남도일보"
+    },
+    {
+     "title": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일) 띠별 운세",
+     "url": "https://www.kyeonggi.com/article/20261224580109",
+     "source": "경기일보"
+    },
+    {
+     "title": "[부산일보 오늘의 운세]2027년 1월 2일(음 11월 25일)",
+     "url": "https://www.busan.com/view/busan/view.php?code=2026123113313135957",
+     "source": "부산일보"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 10,
+   "keyword": "이도현",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "연예·방송",
@@ -237,47 +265,19 @@
    "delta": 0,
    "news": [
     {
-     "title": "[2026 EDITION – MOVIES] 7월 , 8월",
-     "url": "https://cine21.com/news/view/?mag_id=111573",
-     "source": "씨네21"
+     "title": "이병헌·이동욱·고윤정·이도현 초호화 라인업 완성…영화 '남벌' 크랭크인",
+     "url": "https://www.ytn.co.kr/_sn/0117_202612291048505961",
+     "source": "YTN"
     },
     {
-     "title": "'스파이더맨: 브랜드 뉴 데이' 확장판 넷플릭스 스트리밍 중 | Hypebeast.KR",
-     "url": "https://hypebeast.kr/2026/12/sony-marvel-tom-holland-spider-man-brand-new-day-extended-cut-now-streaming-netflix",
-     "source": "Hypebeast.KR"
+     "title": "'기생충' 조여정 아들 이렇게 컸어?..정현준, '남벌' 고윤정 남동생 된다 [공식]",
+     "url": "https://www.chosun.com/entertainments/movie/2026/12/31/MY4WMMDCMNRGIMZRMVSTAZJQMQ/",
+     "source": "조선일보"
     },
     {
-     "title": "'스파이더맨: 브랜드 뉴 데이' 158쪽 각본 공개… 열일곱 진 그레이와 뒤바뀐 고백",
-     "url": "https://www.cineplay.co.kr/ko-kr/articles/31586",
-     "source": "씨네플레이"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 10,
-   "keyword": "대한민국 해병대",
-   "traffic": "100+",
-   "label": "약 100회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "[쇼츠] 해병대 고속전투주정 '청새치' 선도함 인도",
-     "url": "https://www.yna.co.kr/view/AKR20261230162700704",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "방사청, 최신예 3600t급 호위함 ‘전남함’ 해군 인도…장거리대잠어뢰 등 최신무기 탑재",
-     "url": "https://www.munhwa.com/article/11642243",
-     "source": "문화일보"
-    },
-    {
-     "title": "해병대, 창설 이후 첫 함정 갖는다…고속전투주정 ‘청새치’ 인도",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=02666646645683768&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "고우진, 영화 ‘남벌’ 합류… 조승연과 형제 호흡",
+     "url": "https://sports.donga.com/ent/article/all/20261229/135287503/1",
+     "source": "스포츠동아"
     }
    ],
    "safe": true
