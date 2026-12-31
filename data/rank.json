@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T01:17:00+09:00",
- "prev_updated": "2026-12-31T16:52:00+09:00",
+ "updated": "2027-01-01T01:30:00+09:00",
+ "prev_updated": "2027-01-01T01:17:00+09:00",
  "items": [
   {
    "rank": 1,
@@ -9,7 +9,7 @@
    "label": "약 1만 회 이상",
    "cat": "IT·테크",
    "emo": "💻",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -37,7 +37,7 @@
    "label": "약 5,000회 이상",
    "cat": "연예·방송",
    "emo": "🎬",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -65,7 +65,7 @@
    "label": "약 2,000회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -88,30 +88,14 @@
   },
   {
    "rank": 4,
-   "keyword": "타종",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
+   "keyword": "이상미",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
-   "news": [
-    {
-     "title": "인천1호선 검단 방면, 새해 첫날 연장··· 예술회관역 막차 0시 52분",
-     "url": "https://www.incheontoday.com/news/articleView.html?idxno=328538",
-     "source": "인천투데이"
-    },
-    {
-     "title": "춘천시, 31일 제야의 종 타종…붉은 양과 함께 새해맞이",
-     "url": "https://www.yna.co.kr/view/AKR20261230044500062",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "안동의 마지막 밤, 33번의 종소리로 새해를 잇다",
-     "url": "https://view.asiae.co.kr/article/2026123118224866004",
-     "source": "아시아경제"
-    }
-   ],
+   "news": [],
    "safe": true
   },
   {
@@ -121,7 +105,7 @@
    "label": "약 500회 이상",
    "cat": "연예·방송",
    "emo": "🎬",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -144,31 +128,31 @@
   },
   {
    "rank": 6,
-   "keyword": "신년인사",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
+   "keyword": "이찬원",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "기타",
+   "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "국힘, 신년인사회 생략…장동혁 사퇴 요구 원로-중진 피하기?",
-     "url": "https://www.donga.com/news/Politics/article/all/20261231/135298638/1",
-     "source": "동아일보"
+     "title": "미스터트롯4 마스터 예심 眞 권태하...\"어머니한테 효도하고 파\"",
+     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/31/BRFKYP5WA5AVFDDN7UTPP7OLQU/",
+     "source": "조선일보"
     },
     {
-     "title": "국민의힘, 새해 현충원 참배…관례였던 신년회는 ‘생략’",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8753589",
-     "source": "KBS 뉴스"
+     "title": "‘미스터트롯4’ 최초 삼인전 도입…장윤정 “큰일 났다”",
+     "url": "https://www.etoday.co.kr/news/view/2667350",
+     "source": "이투데이"
     },
     {
-     "title": "[신년사] 장동혁 \"무너진 법치 세우고 헌법·민주주의 수호할것\"",
-     "url": "https://www.yna.co.kr/view/AKR20261231132200001",
-     "source": "연합뉴스"
+     "title": "‘네 번째 도전’ 임찬, 예심 善 등극 “본선 활약 기대” (미스터트롯4)",
+     "url": "https://enews.imbc.com/News/RetrieveNewsInfo/530193",
+     "source": "iMBC 연예"
     }
    ],
-   "safe": false
+   "safe": true
   },
   {
    "rank": 7,
@@ -177,7 +161,7 @@
    "label": "약 200회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
+   "move": "same",
    "delta": 0,
    "news": [
     {
@@ -200,41 +184,13 @@
   },
   {
    "rank": 8,
-   "keyword": "올해",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "전남광주통합특별시 서구, ‘2026 올해의 MVP’에 이다영 주무관 선정",
-     "url": "https://www.kitvnews.co.kr/news/article.html?no=1712717",
-     "source": "한국미디어뉴스"
-    },
-    {
-     "title": "전남광주 서구, 국비 54억원 확보한 적극행정…이다영 주무관 올해의 MVP",
-     "url": "https://www.m-i.kr/news/articleView.html?idxno=2037447",
-     "source": "매일일보"
-    },
-    {
-     "title": "광주 서구, ‘2026 올해의 MVP 공무원’에 이다영 주무관 선정",
-     "url": "http://www.ibnews.or.kr/137892",
-     "source": "일등방송"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 9,
    "keyword": "1월 1일",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "new",
-   "delta": 0,
+   "move": "up",
+   "delta": 1,
    "news": [
     {
      "title": "[오늘의 운세] 1월 1일 띠별-별자리 운세",
@@ -255,14 +211,14 @@
    "safe": true
   },
   {
-   "rank": 10,
+   "rank": 9,
    "keyword": "이도현",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "연예·방송",
    "emo": "🎬",
-   "move": "new",
-   "delta": 0,
+   "move": "up",
+   "delta": 1,
    "news": [
     {
      "title": "이병헌·이동욱·고윤정·이도현 초호화 라인업 완성…영화 '남벌' 크랭크인",
@@ -278,6 +234,34 @@
      "title": "고우진, 영화 ‘남벌’ 합류… 조승연과 형제 호흡",
      "url": "https://sports.donga.com/ent/article/all/20261229/135287503/1",
      "source": "스포츠동아"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 10,
+   "keyword": "타종",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "IT·테크",
+   "emo": "💻",
+   "move": "down",
+   "delta": -6,
+   "news": [
+    {
+     "title": "횡성군, 32개 부서별 친절시책 추진…AI 활용 확대",
+     "url": "https://stock.mk.co.kr/news/view/1226137",
+     "source": "매일경제 마켓"
+    },
+    {
+     "title": "[신년사] 장신상 횡성군수 \"관광 500만 시대 열겠다\"",
+     "url": "https://www.yna.co.kr/view/AKR20261230126700062",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[신년사] 장신상 횡성군수 \"관광으로 횡성 경제구조 다시 세우겠다\"",
+     "url": "https://www.news1.kr/local/kangwon/6404682",
+     "source": "뉴스1"
     }
    ],
    "safe": true
