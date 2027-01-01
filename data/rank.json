@@ -1,162 +1,152 @@
 {
- "updated": "2027-01-01T07:37:00+09:00",
- "prev_updated": "2027-01-01T01:30:00+09:00",
+ "updated": "2027-01-01T11:55:00+09:00",
+ "prev_updated": "2027-01-01T07:37:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "새해 첫날",
-   "traffic": "20000+",
-   "label": "약 2만 회 이상",
-   "cat": "날씨·생활",
-   "emo": "🌤",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "새해 첫날 매서운 한파…충청·전라·제주에는 많은 눈",
-     "url": "https://www.yna.co.kr/view/AKR20270101008000034",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "[오늘 날씨] 낮에도 전국 영하권 추위…충남·전라 많은 눈",
-     "url": "https://www.mt.co.kr/society/2027/01/01/2026123117330612547",
-     "source": "머니투데이"
-    },
-    {
-     "title": "[뉴스7 헤드라인]",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8753201",
-     "source": "KBS 뉴스"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 2,
-   "keyword": "주가",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
-   "cat": "IT·테크",
-   "emo": "💻",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "\"스페이스X, 앤트로픽 AI 도용했다가 적발\"",
-     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612311101405958",
-     "source": "YTN 사이언스"
-    },
-    {
-     "title": "中만 그런 줄 알았더니… 머스크도 ‘AI 무단 증류’ 논란",
-     "url": "https://www.chosun.com/economy/tech_it/2026/12/31/IZZMGVXQS5AEHKOPJXCLFYVPCE/",
-     "source": "조선일보"
-    },
-    {
-     "title": "스페이스X, 램리서치, 크라우드스트라이크 外",
-     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01823686645684096",
-     "source": "마켓인"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 3,
-   "keyword": "이상미",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
+   "keyword": "대구신문",
+   "traffic": "5000+",
+   "label": "약 5,000회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "up",
-   "delta": 1,
+   "move": "new",
+   "delta": 0,
    "news": [],
    "safe": true
   },
   {
-   "rank": 4,
-   "keyword": "원자력 잠수함",
-   "traffic": "500+",
-   "label": "약 500회 이상",
+   "rank": 2,
+   "keyword": "김상환",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
    "cat": "사회·정치",
    "emo": "📰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "한국이 핵잠 연료 구할 방법도 모른다고?…우크라 매체가 ‘빼먹은 사실’ [밀리터리+]",
-     "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261231601010",
-     "source": "나우뉴스"
+     "title": "‘조희대 탄핵’ 맡은 김상환 헌재소장 “첨예한 사건일수록 깊이 숙고”",
+     "url": "https://www.khan.co.kr/article/202612311200111",
+     "source": "경향신문"
     },
     {
-     "title": "李 “원잠 건조” 발언 이틀만에… 정부, ‘우라늄 덩어리’ 도입 추진",
-     "url": "https://www.chosun.com/politics/diplomacy-defense/2026/12/30/7KS7ZILQQRELXHFPQCRFGL5D5A/",
-     "source": "조선일보"
+     "title": "김상환 헌재소장 \"헌법재판 독립성·공정성 지키겠다\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101085641u2s",
+     "source": "연합뉴스TV"
     },
     {
-     "title": "정부 \"핵잠 연료 도입, 한미 별도협정 필요…美와 신속 협의\"(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261229098451504",
+     "title": "대법원장 대행 \"사법부 비상 상황 하루빨리 해소되길\"",
+     "url": "https://www.yna.co.kr/view/MYH20261231008000038",
      "source": "연합뉴스"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 3,
+   "keyword": "김준수",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
+   "cat": "연예·방송",
+   "emo": "🎬",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "XIA(김준수) 축하무대 | KBS 261231 방송",
+     "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026207531-01-000_MFSC15&program_code=T2026-0659&program_id=PS-2026207531-01-000&section_code=03&broadcast_complete_yn=N&section_id=28911",
+     "source": "대한민국 대표 공영미디어 KBS"
+    },
+    {
+     "title": "'2026 KBS 연기대상' 김준수, 16년 만의 축하무대…송중기 주연작 OST 메들리",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856645",
+     "source": "제민일보"
+    },
+    {
+     "title": "10년 전 결별까지 끌올? 김준수x하니 재회에 '前연인' 꼬리표라니 [핫피플]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2027/01/01/MJRDKNRTHBSDCNZRMQ3GKZBWHA/",
+     "source": "조선일보"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 4,
+   "keyword": "뉴올리언스 대 la 레이커스",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "Lakers vs. Pelicans Preview: Last game of the year",
+     "url": "https://www.silverscreenandroll.com/lakers-game-previews/130879/lakers-vs-pelicans-discussion-injury-report-how-to-watch-tv-stream-start-time-luka-doncic-zion-williamson",
+     "source": "Silver Screen and Roll"
+    },
+    {
+     "title": "NYK starts Brunson, Bridges, Hart, Dadiet, Towns",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-31/nyk-starts-brunson-bridges-hart-dadiet-towns",
+     "source": "NBC Sports"
+    },
+    {
+     "title": "Lakers' Walker Kessler Update Could Open Door for Rookie's First NBA Start",
+     "url": "https://sports.yahoo.com/nba/articles/lakers-walker-kessler-could-open-200229367.html",
+     "source": "Yahoo Sports"
     }
    ],
    "safe": true
   },
   {
    "rank": 5,
-   "keyword": "국가유공자",
+   "keyword": "용인반도체클러스터",
    "traffic": "500+",
    "label": "약 500회 이상",
-   "cat": "기타",
-   "emo": "🔎",
+   "cat": "IT·테크",
+   "emo": "💻",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "속초시, 국가유공자 보훈수당 월 5만 원 인상…새해부터 지급",
-     "url": "https://www.g-enews.com/article/Society/2026/12/20261230090542813020ae620e86_1",
-     "source": "글로벌이코노믹"
-    },
-    {
-     "title": "속초시, 보훈수당 3종 월 5만원 인상…유공자 예우 강화",
-     "url": "https://www.yna.co.kr/view/AKR20261230073700062",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "속초시 보훈수당 3종 월 5만원 인상… 내년 1월부터",
-     "url": "https://www.ajunews.com/view/20261230214551546",
-     "source": "아주경제"
+     "title": "용인 반도체클러스터 시험운전 시작…경기도 합동점검·상시 환경관리체계 가동",
+     "url": "https://www.koreaiin.com/news/1014939",
+     "source": "한국IT산업뉴스"
     }
    ],
    "safe": true
   },
   {
    "rank": 6,
-   "keyword": "이데일리",
+   "keyword": "여자 월드컵",
    "traffic": "200+",
    "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
+   "cat": "스포츠",
+   "emo": "⚾",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "[오늘의 운세/1월 1일]",
-     "url": "https://www.donga.com/news/Culture/article/all/20270101/135300662/2",
-     "source": "동아일보"
-    },
-    {
-     "title": "[오늘의 운세] 2027년 1월 1일 띠별 운세",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01538326648593456&mediaCodeNo=257",
-     "source": "이데일리"
-    },
-    {
-     "title": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일 庚辰)",
-     "url": "https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/",
+     "title": "여자 축구 ‘황금 세대’ 떴다… “브라질 월드컵에서 일 낼게요”",
+     "url": "https://www.chosun.com/sports/football/2027/01/01/XJCIIVPMDJD4TGHKCOQKN36QRA/",
      "source": "조선일보"
+    },
+    {
+     "title": "2027년도 월드컵 나간다…한번도 밟지 못한 올림픽, 12년간 닿지 못한 월드컵 16강 → 韓 여자축구의 위대한 도전",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028044",
+     "source": "SPOTV NEWS"
+    },
+    {
+     "title": "학교에서 성인까지…넓어지는 한국 여자 생활축구의 무대",
+     "url": "https://www.youthassembly.kr/news/1092796",
+     "source": "유스연합"
     }
    ],
    "safe": true
   },
   {
    "rank": 7,
-   "keyword": "장은실",
+   "keyword": "어벤져 스 둠스 데이",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "기타",
@@ -165,26 +155,26 @@
    "delta": 0,
    "news": [
     {
-     "title": "[사진]이현이-홍성기 부부, '시상식 멋지게'",
-     "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/30/GBRTAMTDMI2GEOBSGBSTKZRTME/",
-     "source": "Chosunbiz"
+     "title": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
+     "url": "https://www.yna.co.kr/view/AKR20270101026000005",
+     "source": "연합뉴스"
     },
     {
-     "title": "\"일상 공개 달갑지 않았는데..\" 린, 리얼리티 우수상 쾌거 [2026 SBS 연예대상]",
-     "url": "https://www.koreadaily.com/article/20261230103023932",
-     "source": "미주중앙일보"
+     "title": "‘어벤져스: 둠스데이’ 관객 500만 명 돌파…2026년 개봉작 5번째",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753860",
+     "source": "KBS 뉴스"
     },
     {
-     "title": "'골때녀' 장은실의 근육 퍼포먼스",
-     "url": "https://www.news1.kr/photos/8288876",
-     "source": "뉴스1"
+     "title": "500만 문턱서 힘 빠진 ‘어벤져스’… ‘듄3’ 뒷심 무섭다",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02141846645684096&mediaCodeNo=257",
+     "source": "이데일리"
     }
    ],
    "safe": true
   },
   {
    "rank": 8,
-   "keyword": "멜론",
+   "keyword": "인천국제공항",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "기타",
@@ -193,26 +183,26 @@
    "delta": 0,
    "news": [
     {
-     "title": "음원 차트 돌풍 ‘천강’ 김설현 “아직도 민희에서 벗어나지 못해” 종영 소감",
-     "url": "https://www.mk.co.kr/news/hot-issues/12246671",
+     "title": "인천공항 터미널서 담배 연기 '폴폴'…\"순찰 강화\"",
+     "url": "https://www.yna.co.kr/view/AKR20261231134400065",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "캐리어 걸터앉아 전자담배 ’뻑뻑’…인천공항 흡연 목격담 잇따라",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR202612311722248Q1",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "과태료 최대 10만원인데 버젓이 ‘뻐끔’…인천공항서 무슨 일이",
+     "url": "https://www.mk.co.kr/news/society/12247481",
      "source": "매일경제"
-    },
-    {
-     "title": "'천천히 강렬하게' 설현, '별이 떨어지네' 라이브 공개…화제성 1위 등극",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=856149",
-     "source": "제민일보"
-    },
-    {
-     "title": "김설현 \"아직도 민희에서 벗어나지 못해\"..명장면은 '군부대 공연신'",
-     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/MYYDGYJZGUZWMYJRMJTGGMLBME/",
-     "source": "조선일보"
     }
    ],
    "safe": true
   },
   {
    "rank": 9,
-   "keyword": "넥슨",
+   "keyword": "신춘문예",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "IT·테크",
@@ -221,19 +211,47 @@
    "delta": 0,
    "news": [
     {
-     "title": "넥슨·엔씨 새 판 짜는데…게임업계 전문경영인 체제 향배는?",
-     "url": "https://m.ddaily.co.kr/page/view/2026123108150889218",
-     "source": "디지털데일리"
+     "title": "[2027 경향 신춘문예]시 부문 심사평 “노동·다문화·돌봄 녹여낸 시편…우리 삶에 힘이 되길”",
+     "url": "https://www.khan.co.kr/article/202701010600035",
+     "source": "경향신문"
     },
     {
-     "title": "[2027 it피플] 강대현 ‘던파’ 살리기, 이승면 투자 재편… 시험대 오른 넥슨 투톱",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004270",
-     "source": "IT조선"
+     "title": "[2027 신춘문예]AI시대, 우리는 왜 여전히 글을 쓰는가",
+     "url": "https://www.donga.com/news/Culture/article/all/20270101/135300413/2",
+     "source": "동아일보"
     },
     {
-     "title": "[기자25시] 게임업체 대표 교체의 영향력은?",
-     "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408866",
-     "source": "더게임스"
+     "title": "[2027 신춘문예] 출구 대신 옆: ‘자본주의 리얼리즘’ 시대의 한국 동시대 미술",
+     "url": "https://www.chosun.com/culture-life/culture_general/2027/01/01/JACNOWCD3ZGKZAC2OPJQUYNLNY/",
+     "source": "조선일보"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 10,
+   "keyword": "올림픽선수기자촌아파트",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "스포츠",
+   "emo": "⚾",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "올림픽선수촌 가격 다시 오를까…‘상가 떼고’ 단독 재건축 청신호",
+     "url": "https://www.mk.co.kr/news/realestate/12246908",
+     "source": "매일경제"
+    },
+    {
+     "title": "[단독] 올림픽선수촌 상가 뺀 재건축 길 열렸다…국토부 법령 해석 나와",
+     "url": "https://news.mtn.co.kr/article/2026123009353812630",
+     "source": "MTN 머니투데이방송"
+    },
+    {
+     "title": "올림픽선수촌 상가 분리 가능…단독 재건축 속도",
+     "url": "https://news.jkn.co.kr/post/1218654",
+     "source": "재경일보"
     }
    ],
    "safe": true
