@@ -1,106 +1,106 @@
 {
- "updated": "2027-01-01T12:43:00+09:00",
- "prev_updated": "2027-01-01T11:55:00+09:00",
+ "updated": "2027-01-01T21:34:00+09:00",
+ "prev_updated": "2027-01-01T12:43:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "대구신문",
-   "traffic": "5000+",
-   "label": "약 5,000회 이상",
+   "keyword": "폐수",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
+   "cat": "IT·테크",
+   "emo": "💻",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "용인반도체클러스터 공업용수 공급 개시…하루 최대 '26만5000톤'",
+     "url": "https://www.etnews.com/20270101000055",
+     "source": "전자신문"
+    },
+    {
+     "title": "SK하이닉스 용인 팹에 용수 공급 시작…하루 최대 26만5000톤",
+     "url": "https://www.hankyung.com/article/2027010150437",
+     "source": "한국경제"
+    },
+    {
+     "title": "왜 '용인' 인근서만 무리수와 편법이 끊이지 않을까",
+     "url": "https://www.ohmynews.com/NWS_Web/Series/series_premium_pg.aspx?CNTN_CD=A0003295766",
+     "source": "OhmyNews"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 2,
+   "keyword": "이투데이",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "same",
+   "move": "new",
    "delta": 0,
    "news": [],
    "safe": true
   },
   {
-   "rank": 2,
-   "keyword": "김상환",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "same",
-   "delta": 0,
-   "news": [
-    {
-     "title": "‘조희대 탄핵’ 맡은 김상환 헌재소장 “첨예한 사건일수록 깊이 숙고”",
-     "url": "https://www.khan.co.kr/article/202612311200111",
-     "source": "경향신문"
-    },
-    {
-     "title": "김상환 헌재소장 \"헌법재판 독립성·공정성 지키겠다\"",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101085641u2s",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "대법원장 대행 \"사법부 비상 상황 하루빨리 해소되길\"",
-     "url": "https://www.yna.co.kr/view/MYH20261231008000038",
-     "source": "연합뉴스"
-    }
-   ],
-   "safe": false
-  },
-  {
    "rank": 3,
-   "keyword": "조세",
+   "keyword": "광주광역시",
    "traffic": "1000+",
    "label": "약 1,000회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
+   "cat": "날씨·생활",
+   "emo": "🌤",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "월세 공제 늘고 원천징수 줄고…새해 달라지는 세금",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101062710aBd",
-     "source": "연합뉴스TV"
+     "title": "[전북의 창] 정읍사랑상품권 1,300억 원 발행…할인율 14%로 상향",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8753751",
+     "source": "KBS 뉴스"
     },
     {
-     "title": "[포토]수도권 집 팔고 지방 이사하면 양도소득세 최대 5억원 감면",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=02952006645684096&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "영월군, 지역사랑상품권 내년 충전 인센티브 12→14% 상향",
+     "url": "https://www.yna.co.kr/view/AKR20261231073800062",
+     "source": "연합뉴스"
     },
     {
-     "title": "[함영진의 부동산화수분] 새해 부동산 절세 키워드 ‘거주’…'양도세·종부세' 기준 바뀐다",
-     "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7201163",
-     "source": "주간한국"
+     "title": "예천군, 2027년 예천사랑상품권 할인율 13%로 확대",
+     "url": "https://www.y-cnews.com/news/articleView.html?idxno=29166",
+     "source": "예천연합뉴스"
     }
    ],
    "safe": true
   },
   {
    "rank": 4,
-   "keyword": "여자 월드컵",
+   "keyword": "김정은",
    "traffic": "500+",
    "label": "약 500회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
-   "move": "up",
-   "delta": 2,
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "여자 축구 ‘황금 세대’ 떴다… “브라질 월드컵에서 일 낼게요”",
-     "url": "https://www.chosun.com/sports/football/2027/01/01/XJCIIVPMDJD4TGHKCOQKN36QRA/",
-     "source": "조선일보"
+     "title": "北, 지대공미사일 공장 공개…김정은 \"탄도미사일 요격 성공\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20270101024151504",
+     "source": "연합뉴스"
     },
     {
-     "title": "2027년도 월드컵 나간다…한번도 밟지 못한 올림픽, 12년간 닿지 못한 월드컵 16강 → 韓 여자축구의 위대한 도전",
-     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028044",
-     "source": "SPOTV NEWS"
+     "title": "김정은, 중요 군수 공장 시찰‥\"탄도미사일 요격 성공\" 공개",
+     "url": "https://imnews.imbc.com/news/2027/politics/article/10004642_36911.html",
+     "source": "MBC 뉴스"
     },
     {
-     "title": "학교에서 성인까지…넓어지는 한국 여자 생활축구의 무대",
-     "url": "https://www.youthassembly.kr/news/1092796",
-     "source": "유스연합"
+     "title": "정장 차림의 김정은 총비서",
+     "url": "https://www.news1.kr/photos/8291579",
+     "source": "뉴스1"
     }
    ],
    "safe": true
   },
   {
    "rank": 5,
-   "keyword": "배현진",
+   "keyword": "김인석",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "기타",
@@ -109,26 +109,26 @@
    "delta": 0,
    "news": [
     {
-     "title": "장동혁 \"징계소송, 대법 판단 받을 것…비대위 요구 근거 가져와야\"",
-     "url": "https://www.yna.co.kr/view/AKR20270101032700001",
-     "source": "연합뉴스"
+     "title": "“증상도 없는데 내가 암이라고?”…개콘 출신 김인석도 걸린 ‘한국인 1위 암’ 정체 [헬시타임]",
+     "url": "https://www.sedaily.com/article/20133209",
+     "source": "서울경제"
     },
     {
-     "title": "국힘, 배현진 ‘당원권 정지 무효’ 1심 판결에 항소",
-     "url": "https://www.donga.com/news/Politics/article/all/20261231/135298628/2",
-     "source": "동아일보"
+     "title": "김인석, 29세에 갑상선암 진단…투병 사실 숨긴 이유는",
+     "url": "https://www.fnnews.com/news/202612311134173643",
+     "source": "파이낸셜뉴스"
     },
     {
-     "title": "국힘, 배현진 징계 무효 1심 판결에 항소‥\"사법부 과도한 개입\"",
-     "url": "https://imnews.imbc.com/news/2026/politics/article/10004510_36911.html",
-     "source": "MBC 뉴스"
+     "title": "'안젤라 박과 이혼' 김인석, 29살에 갑상선암 수술까지…\"불만 있나\" 제작진도 몰랐던 투병 ('아침마당')",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/MNTDONDEGNSTOYJYMEZWIMZQMY/",
+     "source": "조선일보"
     }
    ],
-   "safe": false
+   "safe": true
   },
   {
    "rank": 6,
-   "keyword": "발전",
+   "keyword": "송가인",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "기타",
@@ -137,73 +137,133 @@
    "delta": 0,
    "news": [
     {
-     "title": "신인천-개별요금, 부산-직도입…남부발전 LNG 새판 짰다",
-     "url": "https://www.electimes.com/news/articleView.html?idxno=376894",
-     "source": "전기신문"
+     "title": "싸이와 피네이션 식구들, 손글씨로 쓴 새해 다짐",
+     "url": "https://www.etnews.com/20270101000066",
+     "source": "전자신문"
     },
     {
-     "title": "“전력공급 안정화 역할 기대”…남부발전, 대형 가스복합 2기 연료공급 전환",
-     "url": "https://www.mk.co.kr/news/business/12247633",
+     "title": "“행복하고 웃을 일만 가득하길” 임창정·송가인·코요태 등 신년 인사",
+     "url": "https://www.mk.co.kr/news/musics/12247755",
      "source": "매일경제"
     },
     {
-     "title": "부산복합 직도입·개별요금제…남부발전 3600㎿ 연료 조달 전환",
-     "url": "https://www.betanews.net/article/view/beta202701010020",
-     "source": "베타뉴스"
+     "title": "큐브엔터 아티스트들, 2027년 새해 인사…새로운 도약 예고",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798732",
+     "source": "국제뉴스"
     }
    ],
    "safe": true
   },
   {
    "rank": 7,
-   "keyword": "장윤기",
+   "keyword": "음악회",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
-   "news": [],
+   "news": [
+    {
+     "title": "정미년, 1월 인천 문화나들이",
+     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045672",
+     "source": "기호일보"
+    },
+    {
+     "title": "대전시향, 희망과 설렘의 새해 첫 무대 7일 신년음악회…",
+     "url": "http://breaknews.com/1266301",
+     "source": "브레이크뉴스"
+    },
+    {
+     "title": "대전시립교향악단, ‘신년음악회’ 개최",
+     "url": "https://newsmeter.co.kr/article/1011316",
+     "source": "뉴스미터"
+    }
+   ],
    "safe": true
   },
   {
    "rank": 8,
-   "keyword": "해양 오염",
-   "traffic": "100+",
-   "label": "약 100회 이상",
-   "cat": "기타",
-   "emo": "🔎",
+   "keyword": "최주환",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "스포츠",
+   "emo": "⚾",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "“닦아도 닦아도 안떨어져” 바다 덮친 기름에 제주 어민들 한숨",
-     "url": "https://www.donga.com/news/Society/article/all/20261231/135300723/2",
-     "source": "동아일보"
+     "title": "의미심장한 인사말? 38세 베테랑, 팬들에게 고개 숙였다…\"어떤 시간이 기다릴지 모르지만\"",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028006",
+     "source": "SPOTV NEWS"
     },
     {
-     "title": "[르포] \"다 굶겠어요\"…새해 밝았지만 기름 덮친 제주 어촌마을 시름",
-     "url": "https://www.yna.co.kr/view/AKR20270101033600056",
-     "source": "연합뉴스"
+     "title": "[프로야구] 키움 \"최주환, 타팀 이적 의사 있던 것은 사실…재계약에 집중할 것\"",
+     "url": "https://www.newspim.com/news/view/20270101000191",
+     "source": "뉴스핌"
     },
     {
-     "title": "치워도 치워도 밀려든다‥강풍에 방제 '난항'",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004556_37004.html",
-     "source": "MBC 뉴스"
+     "title": "“다가올 2027년에는 또 어떤 시간들이 기다리고 있을지 모르겠지만…” 8월 이후 1군에서 사라진 최주환의 먹먹한 연말 인사",
+     "url": "https://www.koreadaily.com/article/20261230141033749",
+     "source": "미주중앙일보"
     }
    ],
    "safe": true
   },
   {
    "rank": 9,
-   "keyword": "채널a",
-   "traffic": "100+",
-   "label": "약 100회 이상",
-   "cat": "기타",
-   "emo": "🔎",
+   "keyword": "레알 마드리드 cf",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "스포츠",
+   "emo": "⚾",
    "move": "new",
    "delta": 0,
-   "news": [],
+   "news": [
+    {
+     "title": "‘맨유와 공식 합의’ 레알 마드리드, 16세 유망주 JJ 가브리엘 영입",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856726",
+     "source": "제민일보"
+    },
+    {
+     "title": "맨유가 6년간 키운 16세 축구 천재, 레알 마드리드가 품었다",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02056566648593456&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "[오피셜] 레알 마드리드, 맨유의 ‘1700억 유망주’ 품었다 “훌륭한 구단 간 관계를 통해 유소년팀 합류 허용...",
+     "url": "https://sports.khan.co.kr/article/202701010835003",
+     "source": "스포츠경향"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 10,
+   "keyword": "전력",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "경제·재테크",
+   "emo": "💰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "정부, 외국투자가를 위한 '데이터센터 투자 가이드북' 발간",
+     "url": "https://www.yna.co.kr/view/AKR20261230165600003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "전력 부족에 ‘자가 발전’ 나선 빅테크…달라지는 전력주 지형도",
+     "url": "https://www.hankyung.com/article/202612313653i",
+     "source": "한국경제"
+    },
+    {
+     "title": "[AI 고속도로] 데이터센터 전력 신청 12GW…실제 공급까지 얼마나 걸릴까",
+     "url": "https://zdnet.co.kr/view/?no=20261231080744",
+     "source": "지디넷코리아"
+    }
+   ],
    "safe": true
   }
  ]
