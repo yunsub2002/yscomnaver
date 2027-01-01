@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T12:43:00+09:00",
+"updated": "2027-01-01T13:00:00+09:00",
 "has_tour": false,
 "has_naver": false,
 "trends": [
@@ -8,7 +8,7 @@
 "kind": "trend",
 "name": "학교가",
 "count": 1,
-"score": 11.23,
+"score": 11.22,
 "pub": "2026-12-31T18:20:59+09:00",
 "region": "",
 "arts": [
@@ -26,7 +26,7 @@
 "kind": "trend",
 "name": "5000만원",
 "count": 1,
-"score": 8.92,
+"score": 8.91,
 "pub": "2026-12-29T10:53:00+09:00",
 "region": "",
 "arts": [
@@ -64,7 +64,7 @@
 "pub": "2026-12-30T18:06:35+09:00"
 }
 ],
-"new": true
+"new": false
 },
 {
 "id": "te60d844c70c",
@@ -127,14 +127,14 @@
 "pub": "2026-12-29T09:53:23+09:00"
 }
 ],
-"new": true
+"new": false
 },
 {
 "id": "t0a3a9c7c2d",
 "kind": "trend",
 "name": "신나는 크리스마스",
 "count": 1,
-"score": 5.29,
+"score": 5.28,
 "pub": "2026-12-25T19:45:49+09:00",
 "region": "",
 "arts": [
@@ -170,7 +170,7 @@
 "key": "kidscafe",
 "name": "키즈카페",
 "emo": "🧸",
-"count": 15
+"count": 13
 },
 {
 "key": "food",
@@ -277,7 +277,7 @@
 "pub": "2026-12-29T09:53:23+09:00"
 }
 ],
-"new": true
+"new": false
 },
 {
 "id": "e03ffdaed91",
@@ -370,7 +370,7 @@
 "pub": "2026-12-28T11:58:34+09:00"
 }
 ],
-"new": true
+"new": false
 },
 {
 "id": "e22fb8caac4",
@@ -701,9 +701,9 @@
 "pub": "2027-01-01T10:51:55+09:00",
 "region": "",
 "period": "",
-"score": 1.92,
+"score": 1.91,
 "id": "n946e8932e1",
-"new": true
+"new": false
 },
 {
 "cat": "show",
@@ -713,9 +713,9 @@
 "pub": "2027-01-01T09:15:00+09:00",
 "region": "",
 "period": "",
-"score": 1.86,
+"score": 1.84,
 "id": "ne7c4740107",
-"new": true
+"new": false
 },
 {
 "cat": "festival",
@@ -725,9 +725,9 @@
 "pub": "2027-01-01T09:06:09+09:00",
 "region": "서울",
 "period": "",
-"score": 3.85,
+"score": 3.84,
 "id": "n1c2910557f",
-"new": true
+"new": false
 },
 {
 "cat": "festival",
@@ -737,9 +737,9 @@
 "pub": "2027-01-01T08:02:44+09:00",
 "region": "",
 "period": "",
-"score": 6.81,
+"score": 6.79,
 "id": "n14d257a49d",
-"new": true
+"new": false
 },
 {
 "cat": "festival",
@@ -749,7 +749,7 @@
 "pub": "2027-01-01T01:01:06+09:00",
 "region": "안동",
 "period": "4/8~4/9",
-"score": 9.51,
+"score": 9.5,
 "id": "nb76a7a1eac",
 "new": false
 },
@@ -761,7 +761,7 @@
 "pub": "2026-12-31T23:00:00+09:00",
 "region": "",
 "period": "",
-"score": 4.43,
+"score": 4.42,
 "id": "nbadef8c0d8",
 "new": false
 },
@@ -773,7 +773,7 @@
 "pub": "2026-12-31T22:45:20+09:00",
 "region": "",
 "period": "",
-"score": 1.42,
+"score": 1.41,
 "id": "n7b2fb251ae",
 "new": false
 },
@@ -785,7 +785,7 @@
 "pub": "2026-12-31T21:30:14+09:00",
 "region": "서울",
 "period": "",
-"score": 3.37,
+"score": 3.35,
 "id": "n784071f056",
 "new": false
 },
@@ -797,7 +797,7 @@
 "pub": "2026-12-31T21:09:46+09:00",
 "region": "대전",
 "period": "",
-"score": 8.35,
+"score": 8.34,
 "id": "n2d9a9e65e9",
 "new": false
 },
@@ -809,7 +809,7 @@
 "pub": "2026-12-31T21:02:40+09:00",
 "region": "서울",
 "period": "",
-"score": 3.35,
+"score": 3.34,
 "id": "nd5ee0598a1",
 "new": false
 },
@@ -821,7 +821,7 @@
 "pub": "2026-12-31T19:49:42+09:00",
 "region": "",
 "period": "",
-"score": 1.3,
+"score": 1.28,
 "id": "nfba61bf0a1",
 "new": false
 },
@@ -833,7 +833,7 @@
 "pub": "2026-12-31T18:20:59+09:00",
 "region": "",
 "period": "",
-"score": 1.23,
+"score": 1.22,
 "id": "n1795fe2de9",
 "new": false
 },
@@ -845,7 +845,7 @@
 "pub": "2026-12-31T18:07:55+09:00",
 "region": "양산",
 "period": "",
-"score": 8.23,
+"score": 8.21,
 "id": "nc58883b821",
 "new": false
 },
@@ -857,7 +857,7 @@
 "pub": "2026-12-31T18:02:58+09:00",
 "region": "",
 "period": "",
-"score": 4.22,
+"score": 4.21,
 "id": "nb249379a7f",
 "new": false
 },
@@ -869,7 +869,7 @@
 "pub": "2026-12-31T17:05:00+09:00",
 "region": "경남",
 "period": "",
-"score": 3.18,
+"score": 3.17,
 "id": "nb8cd366559",
 "new": false
 },
@@ -881,7 +881,7 @@
 "pub": "2026-12-31T16:14:18+09:00",
 "region": "파주",
 "period": "",
-"score": 3.15,
+"score": 3.13,
 "id": "naca80d8fba",
 "new": false
 },
@@ -893,7 +893,7 @@
 "pub": "2026-12-31T16:13:30+09:00",
 "region": "대전",
 "period": "~24일",
-"score": 11.15,
+"score": 11.13,
 "id": "n01f7c70061",
 "new": false
 },
@@ -905,7 +905,7 @@
 "pub": "2026-12-31T15:48:39+09:00",
 "region": "부산",
 "period": "",
-"score": 3.13,
+"score": 3.12,
 "id": "nc27e698239",
 "new": false
 },
@@ -917,7 +917,7 @@
 "pub": "2026-12-31T13:06:26+09:00",
 "region": "대구",
 "period": "",
-"score": 3.02,
+"score": 3.0,
 "id": "n1addfd8488",
 "new": false
 },
@@ -929,7 +929,7 @@
 "pub": "2026-12-31T11:26:59+09:00",
 "region": "",
 "period": "",
-"score": 3.95,
+"score": 3.94,
 "id": "n840547e65e",
 "new": false
 },
@@ -941,7 +941,7 @@
 "pub": "2026-12-31T11:15:19+09:00",
 "region": "광주",
 "period": "",
-"score": 2.94,
+"score": 2.93,
 "id": "ndd6bd76aae",
 "new": false
 },
@@ -953,7 +953,7 @@
 "pub": "2026-12-31T11:00:00+09:00",
 "region": "",
 "period": "",
-"score": 2.93,
+"score": 2.92,
 "id": "ncbb1bee886",
 "new": false
 },
@@ -965,7 +965,7 @@
 "pub": "2026-12-31T10:07:00+09:00",
 "region": "",
 "period": "",
-"score": 5.89,
+"score": 5.88,
 "id": "na8994b6dc3",
 "new": false
 },
@@ -977,7 +977,7 @@
 "pub": "2026-12-31T09:57:59+09:00",
 "region": "",
 "period": "",
-"score": 3.89,
+"score": 3.87,
 "id": "n51dd7f30b4",
 "new": false
 },
@@ -989,7 +989,7 @@
 "pub": "2026-12-31T09:38:49+09:00",
 "region": "",
 "period": "",
-"score": 3.87,
+"score": 3.86,
 "id": "n044e6a9d8b",
 "new": false
 },
@@ -1001,7 +1001,7 @@
 "pub": "2026-12-31T09:35:00+09:00",
 "region": "수원",
 "period": "",
-"score": 5.87,
+"score": 5.86,
 "id": "nbb5d17bdd1",
 "new": false
 },
@@ -1013,7 +1013,7 @@
 "pub": "2026-12-31T09:00:00+09:00",
 "region": "평택",
 "period": "",
-"score": 5.85,
+"score": 5.83,
 "id": "n1913aaf4cd",
 "new": false
 },
@@ -1025,7 +1025,7 @@
 "pub": "2026-12-31T08:07:57+09:00",
 "region": "서울",
 "period": "",
-"score": 4.81,
+"score": 4.8,
 "id": "nf810e1b7fd",
 "new": false
 },
@@ -1037,7 +1037,7 @@
 "pub": "2026-12-31T07:46:00+09:00",
 "region": "전북",
 "period": "",
-"score": 5.79,
+"score": 5.78,
 "id": "n82d8ae8d00",
 "new": false
 },
@@ -1049,7 +1049,7 @@
 "pub": "2026-12-30T21:45:55+09:00",
 "region": "",
 "period": "",
-"score": 3.38,
+"score": 3.37,
 "id": "ne1c1c6b054",
 "new": false
 },
@@ -1061,7 +1061,7 @@
 "pub": "2026-12-30T19:00:00+09:00",
 "region": "",
 "period": "",
-"score": 2.26,
+"score": 2.25,
 "id": "n32fe77f907",
 "new": false
 },
@@ -1073,7 +1073,7 @@
 "pub": "2026-12-30T18:11:32+09:00",
 "region": "광주",
 "period": "1/1~1/3",
-"score": 8.23,
+"score": 8.22,
 "id": "nab2a14a4e3",
 "new": false
 },
@@ -1085,9 +1085,9 @@
 "pub": "2026-12-30T18:06:35+09:00",
 "region": "광주",
 "period": "",
-"score": 7.22,
+"score": 7.21,
 "id": "n30f471d329",
-"new": true
+"new": false
 },
 {
 "cat": "show",
@@ -1097,7 +1097,7 @@
 "pub": "2026-12-30T15:51:04+09:00",
 "region": "",
 "period": "",
-"score": 2.13,
+"score": 2.12,
 "id": "ne03afe6efc",
 "new": false
 },
@@ -1109,9 +1109,9 @@
 "pub": "2026-12-30T15:48:49+09:00",
 "region": "부산",
 "period": "",
-"score": 4.13,
+"score": 4.12,
 "id": "na8ef543eee",
-"new": true
+"new": false
 },
 {
 "cat": "place",
@@ -1121,7 +1121,7 @@
 "pub": "2026-12-30T15:45:43+09:00",
 "region": "",
 "period": "",
-"score": 5.13,
+"score": 5.12,
 "id": "n86ea38b8ad",
 "new": false
 },
@@ -1133,7 +1133,7 @@
 "pub": "2026-12-30T14:37:59+09:00",
 "region": "충주",
 "period": "",
-"score": 6.08,
+"score": 6.07,
 "id": "n26d4b1f091",
 "new": false
 },
@@ -1145,7 +1145,7 @@
 "pub": "2026-12-30T14:31:40+09:00",
 "region": "부산",
 "period": "",
-"score": 4.08,
+"score": 4.06,
 "id": "na8c53f0702",
 "new": false
 },
@@ -1157,7 +1157,7 @@
 "pub": "2026-12-30T13:52:50+09:00",
 "region": "안양",
 "period": "",
-"score": 7.05,
+"score": 7.04,
 "id": "nbd13185f31",
 "new": false
 },
@@ -1169,7 +1169,7 @@
 "pub": "2026-12-30T11:57:30+09:00",
 "region": "",
 "period": "",
-"score": 8.97,
+"score": 8.96,
 "id": "n7d73ed4ceb",
 "new": false
 },
@@ -1181,7 +1181,7 @@
 "pub": "2026-12-30T11:56:37+09:00",
 "region": "",
 "period": "",
-"score": 6.97,
+"score": 6.96,
 "id": "n33c6c1b52b",
 "new": false
 },
@@ -1193,7 +1193,7 @@
 "pub": "2026-12-30T11:54:31+09:00",
 "region": "서울",
 "period": "",
-"score": 6.97,
+"score": 6.95,
 "id": "n5e00da3d1c",
 "new": false
 },
@@ -1205,9 +1205,9 @@
 "pub": "2026-12-30T11:29:00+09:00",
 "region": "용인",
 "period": "",
-"score": 1.95,
+"score": 1.94,
 "id": "n4d9ac0c3cf",
-"new": true
+"new": false
 },
 {
 "cat": "festival",
@@ -1217,7 +1217,7 @@
 "pub": "2026-12-30T11:28:06+09:00",
 "region": "",
 "period": "",
-"score": 4.95,
+"score": 4.94,
 "id": "n6588e46712",
 "new": false
 },
@@ -1229,7 +1229,7 @@
 "pub": "2026-12-30T11:13:00+09:00",
 "region": "용인",
 "period": "",
-"score": 1.94,
+"score": 1.93,
 "id": "n0cbe4e537a",
 "new": false
 },
@@ -1241,7 +1241,7 @@
 "pub": "2026-12-30T10:36:00+09:00",
 "region": "경기",
 "period": "",
-"score": 1.91,
+"score": 1.9,
 "id": "n98eb08beb1",
 "new": false
 },
@@ -1253,7 +1253,7 @@
 "pub": "2026-12-30T10:15:30+09:00",
 "region": "",
 "period": "",
-"score": 3.9,
+"score": 3.89,
 "id": "n7cd728348c",
 "new": false
 },
@@ -1265,9 +1265,9 @@
 "pub": "2026-12-30T09:38:00+09:00",
 "region": "",
 "period": "",
-"score": 4.87,
+"score": 4.86,
 "id": "ne0fd193809",
-"new": true
+"new": false
 },
 {
 "cat": "kidscafe",
@@ -1277,7 +1277,7 @@
 "pub": "2026-12-30T08:49:43+09:00",
 "region": "서울",
 "period": "",
-"score": 3.84,
+"score": 3.83,
 "id": "n103ae96f47",
 "new": false
 },
@@ -1289,7 +1289,7 @@
 "pub": "2026-12-30T07:21:50+09:00",
 "region": "",
 "period": "",
-"score": 3.78,
+"score": 3.77,
 "id": "n6ee6661508",
 "new": false
 },
@@ -1301,7 +1301,7 @@
 "pub": "2026-12-30T06:11:00+09:00",
 "region": "경기",
 "period": "",
-"score": 6.73,
+"score": 6.72,
 "id": "n837259cc39",
 "new": false
 },
@@ -1313,7 +1313,7 @@
 "pub": "2026-12-29T19:02:50+09:00",
 "region": "인천",
 "period": "1/4~1/31",
-"score": 7.26,
+"score": 7.25,
 "id": "nbbd9bed6b8",
 "new": false
 },
@@ -1325,7 +1325,7 @@
 "pub": "2026-12-29T17:27:32+09:00",
 "region": "",
 "period": "",
-"score": 1.2,
+"score": 1.19,
 "id": "na343871d91",
 "new": false
 },
@@ -1337,7 +1337,7 @@
 "pub": "2026-12-29T17:20:50+09:00",
 "region": "서울",
 "period": "",
-"score": 5.19,
+"score": 5.18,
 "id": "n3ee4331102",
 "new": false
 },
@@ -1349,20 +1349,8 @@
 "pub": "2026-12-29T17:01:00+09:00",
 "region": "서울",
 "period": "",
-"score": 10.18,
+"score": 10.17,
 "id": "n295b65dcad",
-"new": false
-},
-{
-"cat": "kidscafe",
-"title": "서울시 강서구, 개청 49년 만에 통합청사에서 구민 맞는다…도서관‧열린 정원‧공공예식장까지 문 활짝…12월엔 키즈카페도",
-"source": "경인신문",
-"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82MnRxa3RROEE2aWYtX3dabXctd0M3dzNMWmhzeld5eTZ1UjJHeUM4eVZNZ2VEMkltelRENVVWNWRUTE1JWnV6UHdDTERMSVRLVElJM1ExX3JmRExJcTJreXVCMjF2MlU?oc=5",
-"pub": "2026-12-29T17:00:00+09:00",
-"region": "서울",
-"period": "",
-"score": 1.18,
-"id": "n4925cc79aa",
 "new": false
 },
 {
@@ -1373,7 +1361,7 @@
 "pub": "2026-12-29T15:24:40+09:00",
 "region": "속초",
 "period": "",
-"score": 6.11,
+"score": 6.1,
 "id": "n07081ff573",
 "new": false
 },
@@ -1385,7 +1373,7 @@
 "pub": "2026-12-29T14:09:12+09:00",
 "region": "속초",
 "period": "",
-"score": 3.06,
+"score": 3.05,
 "id": "nb7a933bd59",
 "new": false
 },
@@ -1397,7 +1385,7 @@
 "pub": "2026-12-29T14:04:00+09:00",
 "region": "",
 "period": "",
-"score": 1.06,
+"score": 1.04,
 "id": "n91e3ec153a",
 "new": false
 },
@@ -1409,9 +1397,9 @@
 "pub": "2026-12-29T13:03:00+09:00",
 "region": "경기",
 "period": "",
-"score": 8.01,
+"score": 8.0,
 "id": "naf5270da06",
-"new": true
+"new": false
 },
 {
 "cat": "festival",
@@ -1421,21 +1409,9 @@
 "pub": "2026-12-29T12:14:00+09:00",
 "region": "오산",
 "period": "",
-"score": 5.98,
+"score": 5.97,
 "id": "n5ce4a47699",
 "new": false
-},
-{
-"cat": "kidscafe",
-"title": "광명시 사성공원에 별바라기 나무놀이터 개장",
-"source": "한국소통투데이",
-"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GSm40WVU4VkFjcHcwazY2cFFzdDNCSnJKbzdEMXVaeDJ5a3Y3LW5RRmR0dFZKWk14bXlNUW1ITjF1M2lXME9CeUMyM0cxemRkQjh5bHhOUlVRbEE?oc=5",
-"pub": "2026-12-29T11:52:51+09:00",
-"region": "광명",
-"period": "",
-"score": 3.97,
-"id": "n9e61fc354f",
-"new": true
 },
 {
 "cat": "trend",
@@ -1445,7 +1421,7 @@
 "pub": "2026-12-29T10:53:00+09:00",
 "region": "",
 "period": "",
-"score": -1.08,
+"score": -1.09,
 "id": "n79012e68a3",
 "new": false
 },
@@ -1457,7 +1433,7 @@
 "pub": "2026-12-29T10:49:00+09:00",
 "region": "서울",
 "period": "",
-"score": 0.92,
+"score": 0.91,
 "id": "nd99ad5cd0b",
 "new": false
 },
@@ -1469,9 +1445,9 @@
 "pub": "2026-12-29T09:53:23+09:00",
 "region": "서울",
 "period": "",
-"score": 5.88,
+"score": 5.87,
 "id": "nad1798a2fa",
-"new": true
+"new": false
 },
 {
 "cat": "place",
@@ -1481,7 +1457,7 @@
 "pub": "2026-12-29T09:51:00+09:00",
 "region": "",
 "period": "",
-"score": 5.88,
+"score": 5.87,
 "id": "nb35081ab9e",
 "new": false
 },
@@ -1493,7 +1469,7 @@
 "pub": "2026-12-29T09:44:42+09:00",
 "region": "",
 "period": "",
-"score": 5.88,
+"score": 5.86,
 "id": "n1a148e20fb",
 "new": false
 },
@@ -1505,9 +1481,9 @@
 "pub": "2026-12-29T08:47:53+09:00",
 "region": "",
 "period": "",
-"score": 5.84,
+"score": 5.82,
 "id": "n7c8e97c15d",
-"new": true
+"new": false
 },
 {
 "cat": "festival",
@@ -1517,7 +1493,7 @@
 "pub": "2026-12-29T02:55:55+09:00",
 "region": "",
 "period": "",
-"score": 3.59,
+"score": 3.58,
 "id": "n56202f433a",
 "new": false
 },
@@ -1529,7 +1505,7 @@
 "pub": "2026-12-28T21:06:04+09:00",
 "region": "광주",
 "period": "",
-"score": 3.35,
+"score": 3.34,
 "id": "neb26842101",
 "new": false
 },
@@ -1541,7 +1517,7 @@
 "pub": "2026-12-28T15:40:00+09:00",
 "region": "",
 "period": "",
-"score": -1.88,
+"score": -1.89,
 "id": "n8226406a9c",
 "new": false
 },
@@ -1553,7 +1529,7 @@
 "pub": "2026-12-28T15:02:22+09:00",
 "region": "여수",
 "period": "",
-"score": 3.1,
+"score": 3.08,
 "id": "n662f54b09f",
 "new": false
 },
@@ -1565,7 +1541,7 @@
 "pub": "2026-12-28T13:43:00+09:00",
 "region": "평택",
 "period": "~2/9",
-"score": 6.04,
+"score": 6.03,
 "id": "n39fc8ab873",
 "new": false
 },
@@ -1577,9 +1553,9 @@
 "pub": "2026-12-28T11:58:34+09:00",
 "region": "",
 "period": "",
-"score": 2.97,
+"score": 2.96,
 "id": "n85044369d1",
-"new": true
+"new": false
 },
 {
 "cat": "show",
@@ -1589,7 +1565,7 @@
 "pub": "2026-12-28T08:42:53+09:00",
 "region": "경기",
 "period": "",
-"score": 2.83,
+"score": 2.82,
 "id": "n32a20724a4",
 "new": false
 },
@@ -1601,7 +1577,7 @@
 "pub": "2026-12-27T12:02:00+09:00",
 "region": "서울",
 "period": "~30일",
-"score": 1.97,
+"score": 1.96,
 "id": "n039878cbdf",
 "new": false
 },
@@ -1613,7 +1589,7 @@
 "pub": "2026-12-27T11:10:00+09:00",
 "region": "시흥",
 "period": "",
-"score": 2.94,
+"score": 2.92,
 "id": "n5a61b1f4f2",
 "new": false
 },
@@ -1625,7 +1601,7 @@
 "pub": "2026-12-26T22:16:33+09:00",
 "region": "구리",
 "period": "",
-"score": 0.4,
+"score": 0.39,
 "id": "n722dc6ca3e",
 "new": false
 },
@@ -1637,7 +1613,7 @@
 "pub": "2026-12-26T13:10:34+09:00",
 "region": "대구",
 "period": "",
-"score": -1.98,
+"score": -1.99,
 "id": "n65edcbd306",
 "new": false
 },
@@ -1649,7 +1625,7 @@
 "pub": "2026-12-25T19:45:49+09:00",
 "region": "",
 "period": "",
-"score": -1.71,
+"score": -1.72,
 "id": "n7f945d83d9",
 "new": false
 },
@@ -1661,7 +1637,7 @@
 "pub": "2026-12-25T18:05:36+09:00",
 "region": "",
 "period": "",
-"score": -4.78,
+"score": -4.79,
 "id": "n5189d1cab7",
 "new": false
 }
