@@ -1,255 +1,283 @@
 {
- "updated": "2027-01-02T05:48:00+09:00",
- "prev_updated": "2027-01-02T01:47:00+09:00",
+ "updated": "2027-01-02T10:55:00+09:00",
+ "prev_updated": "2027-01-02T05:48:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "서울역",
-   "traffic": "10000+",
-   "label": "약 1만 회 이상",
+   "keyword": "동아일보",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
    "cat": "사회·정치",
    "emo": "📰",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "[속보] 서울역 진입하던 KTX, 선로 무단진입자와 접촉해 정차···1명 병원 이송",
-     "url": "https://www.khan.co.kr/article/202701012316001",
-     "source": "경향신문"
+     "title": "‘돌멩이’ 소환한 이 대통령, 김민석에 ‘항복선언’ 맡길 수 있을까",
+     "url": "https://weekly.khan.co.kr/article/202701011351001",
+     "source": "주간경향"
     },
     {
-     "title": "서울역으로 들어오던 KTX, 선로 무단 진입자와 충돌 사고",
-     "url": "https://www.chosun.com/national/national_general/2027/01/01/XLJTXUTPBFHQ5CHYWPOP2HA6HM/",
+     "title": "`차는 발 뭉개주는 바위가 될 거다`…李 11년 전 쓴 `돌멩이` 글 보니",
+     "url": "https://www.imaeil.com/page/view/2027010112052788874",
+     "source": "매일신문"
+    },
+    {
+     "title": "‘돌멩이가 나서달라’ 李 호소에도 ‘홍위병의 돌팔매’가 안 보인다",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/31/OD6TD3ABEJH7XMQLFFHOIHUCDA/",
      "source": "조선일보"
-    },
-    {
-     "title": "새해 첫날 밤 서울역 철로서 20대 중상...\"무단 진입 뒤 KTX 충돌\"",
-     "url": "https://www.ytn.co.kr/_cs/_ln_0103_202701020450409445_005.html",
-     "source": "YTN"
     }
    ],
-   "safe": true
+   "safe": false
   },
   {
    "rank": 2,
-   "keyword": "리즈 유나이티드 대 에버턴",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "프리미어리그: 크리스 서튼, 데이비드 모예스 지지하지만 리즈 유나이티드 1-0 에버튼 예상",
-     "url": "https://m.dongqiudi.com/ko/article/100114482",
-     "source": "懂球帝"
-    },
-    {
-     "title": "리즈 vs 에버턴 예측: 우승 경쟁의 뜨거운 승부",
-     "url": "https://www.vietnam.vn/ko/nhan-dinh-leeds-vs-everton-diem-nong-cuoc-dua-top-dau",
-     "source": "Vietnam.vn"
-    },
-    {
-     "title": "프리미어 리그 리즈 유나이티드 대 에버튼 경기 예측",
-     "url": "https://ko.laodong.vn/bong-da-quoc-te/nhan-dinh-tran-leeds-united-vs-everton-tai-premier-league-1825772.ldo",
-     "source": "Laodong.vn"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 3,
-   "keyword": "엄지성",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "[스포츠 영상] 물오른 엄지성‥'돌파도 예술, 슈팅도 예술!'",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004320_37004.html",
-     "source": "MBC 뉴스"
-    },
-    {
-     "title": "'박지성이 열고 손흥민이 지배한 영국' BBC는 엄지성 재계약 촉구, 스코틀랜드는 김민수 극찬... 12월 11골-3도움 합작",
-     "url": "https://www.chosun.com/sports/world-football/2027/01/01/GFQWGZLEHFQTANRYGE4WMZLFMU/",
-     "source": "조선일보"
-    },
-    {
-     "title": "스완지 감독 \"월드클래스처럼 뛰는 엄지성, 팀 떠나지 않을 것\"",
-     "url": "https://www.yna.co.kr/view/AKR20261231055100007",
-     "source": "연합뉴스"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 4,
-   "keyword": "알나스르 대 알힐랄",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "[사우디 리그] 호날두, 슈팅으로 워밍업",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798865",
-     "source": "국제뉴스"
-    },
-    {
-     "title": "인자기: 훈련은 빠졌지만 더비는 뛰었다, 스태프 9명 있어 행운",
-     "url": "https://m.dongqiudi.com/ko/article/100115060",
-     "source": "懂球帝"
-    },
-    {
-     "title": "알 나스르, 리야드 더비 지각 도착…징계 위기와 부상 악재",
-     "url": "https://dosyahaber.com/post/ko-d59ccec5-17537384635114",
-     "source": "Dosya Haber"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 5,
-   "keyword": "종합병원",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "[줌in제주] 제주 첫 상급종합병원…새해부터 병원 이용 어떻게 달라지나",
-     "url": "https://www.yna.co.kr/view/AKR20261230142200056",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "공공기관·상급종합병원 놓친 강원 동해안…성장·의료 해법 찾을까",
-     "url": "https://www.news1.kr/local/kangwon/6404393",
-     "source": "뉴스1"
-    },
-    {
-     "title": "우상호 “정은경 복지부 장관에 강릉아산병원 3년간 지원 유지 노력 약속받아”",
-     "url": "https://www.kwnews.co.kr/article/20261229501496",
-     "source": "강원일보"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 6,
-   "keyword": "롯데하이마트",
-   "traffic": "500+",
-   "label": "약 500회 이상",
+   "keyword": "전기 자동차",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
    "cat": "IT·테크",
    "emo": "💻",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "삼성스토어 모바일, ‘삼세페’ 맞춰 트레이더스 20개점 동시 오픈",
-     "url": "https://www.donga.com/news/Culture/article/all/20261231/135297041/1",
-     "source": "동아일보"
+     "title": "[모빌리티 ON] KGM, '렉스턴 PHEV' 팝업스토어 운영 外 : 네이버 블로그",
+     "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224539098087&redirect=Dlog",
+     "source": "Naver Blog"
     },
     {
-     "title": "삼성전자, 1월부터 '2027 세일 페스타'...스마트폰 포함",
-     "url": "https://zdnet.co.kr/view/?no=20261228082143",
-     "source": "지디넷코리아"
+     "title": "\"깡통도 최곤데\" 씨라이언6·엘렉트라E7·렉스턴PHEV…기본트림 비교분석",
+     "url": "https://v.daum.net/v/0Q0HhP9UOy",
+     "source": "Daum"
     },
     {
-     "title": "\"갤럭시Z폴드8 107만원에\"…롯데하이마트, 새해 첫 세일",
-     "url": "https://www.newspim.com/news/view/20261230000145",
-     "source": "뉴스핌"
+     "title": "“렉스턴 구매할 분 조심하세요” KGM 신차에 찬물 끼얹은 차주들…이유가?",
+     "url": "https://thedrive.co.kr/news/newsview.php?ncode=1065596322928830",
+     "source": "더드라이브"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 3,
+   "keyword": "우주소녀",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "발매 7년 지났는데 또 1위…새해 첫날마다 소환되는 이 노래",
+     "url": "https://www.koreadaily.com/article/20261231223546067",
+     "source": "미주중앙일보"
+    },
+    {
+     "title": "새해마다 역주행 '이루리'…우주소녀 \"바라는 일 모두 이루시길\"",
+     "url": "https://www.yna.co.kr/view/AKR20270101035400005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "‘이루리’ 또 새해 첫 곡 1위…우주소녀, 7년째 1월 1일 차트 접수",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=856812",
+     "source": "제민일보"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 4,
+   "keyword": "드레스",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "연말 시상식에서 가장 빛났던 드레스의 주인공은 누구?",
+     "url": "https://www.wkorea.com/2027/01/01/%EC%97%B0%EB%A7%90-%EC%8B%9C%EC%83%81%EC%8B%9D%EC%97%90%EC%84%9C-%EA%B0%80%EC%9E%A5-%EB%B9%9B%EB%82%AC%EB%8D%98-%EB%93%9C%EB%A0%88%EC%8A%A4%EC%9D%98-%EC%A3%BC%EC%9D%B8%EA%B3%B5%EC%9D%80-%EB%88%84/",
+     "source": "W Korea"
+    },
+    {
+     "title": "'10살 연하♥' 공효진, 등 훤히 드러낸 과감한 드레스…고혹적인 아우라",
+     "url": "https://biz.chosun.com/entertainment/tv/2027/01/01/HE4WKZBVMNTDQYTCHE2TCZRQMQ/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "공효진 뒷태 공개 “올해 마무리”…MBC 최우수상 들고 인사",
+     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000101896",
+     "source": "전남일보|진일보"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 5,
+   "keyword": "농협은행",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "경제·재테크",
+   "emo": "💰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "[단독] “동료 599명이 한날한시 짐쌌습니다”…농협은행 희망퇴직 35% 늘어",
+     "url": "https://stock.mk.co.kr/news/view/1226311",
+     "source": "매일경제 마켓"
+    },
+    {
+     "title": "39세도 희망퇴직…은행권 이제 30대까지 짐 싼다",
+     "url": "https://biz.sbs.co.kr/article/20000355919",
+     "source": "SBS Biz"
+    },
+    {
+     "title": "‘연봉 1억’ 신의 직장에서 무슨 일이…NH농협은행 599명 “퇴사할게요”",
+     "url": "https://www.sedaily.com/article/20133315",
+     "source": "서울경제"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 6,
+   "keyword": "의료",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "새해 꼭 알아야 할 보건의료 제도…달라지는 혜택과 규제",
+     "url": "https://www.dailypharm.com/user/news/346295",
+     "source": "데일리팜"
+    },
+    {
+     "title": "2027년 달라지는 보건의료 정책…‘필수의료 강화와 의료비 부담 완화’",
+     "url": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99850",
+     "source": "e-의료정보"
+    },
+    {
+     "title": "“9000원→2만7000원”…매일 물리치료 받다간 진료비 폭탄",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02210726645684096&mediaCodeNo=257",
+     "source": "이데일리"
     }
    ],
    "safe": true
   },
   {
    "rank": 7,
-   "keyword": "브리스틀 시티 대 웨스트 햄",
-   "traffic": "500+",
-   "label": "약 500회 이상",
+   "keyword": "위대한",
+   "traffic": "200+",
+   "label": "약 200회 이상",
    "cat": "기타",
    "emo": "🔎",
-   "move": "down",
-   "delta": -3,
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "Talking Points | Parker on building momentum, Magassa’s fine form and stopping Bristol City",
-     "url": "https://www.whufc.com/en/news/talking-points-or-parker-on-building-momentum-magassas-fine-form-and-stopping-bristol-city",
-     "source": "West Ham United"
+     "title": "예지원 “면역력이 떨어지는 시작점은 '골수'” (이토록 위대한 몸)",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612250170",
+     "source": "bnt뉴스"
     },
     {
-     "title": "Why Scott Parker is not worried about a poor West Ham performance",
-     "url": "https://www.hammers.news/match-report/west-ham-fans-have-no-reason-to-fear-scott-parker-sees-the-big-picture/",
-     "source": "Hammers News"
+     "title": "예지원 “골수야말로 우리 건강을 철통같이 지켜주는 존재” (이토록 위대한 몸)",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612250165",
+     "source": "bnt뉴스"
     },
     {
-     "title": "Parker hails new belief as West Ham dressing room finds its voice",
-     "url": "https://www.thewesthamway.com/2027/01/01/parker-hails-new-belief-as-west-ham-dressing-room-finds-its-voice/",
-     "source": "The West Ham Way"
+     "title": "예지원 “가장 고생하고 고마운 존재는 '심장'” (이토록 위대한 몸)",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612240249",
+     "source": "bnt뉴스"
     }
    ],
    "safe": true
   },
   {
    "rank": 8,
-   "keyword": "배준호",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "스포츠",
-   "emo": "⚾",
-   "move": "down",
-   "delta": -3,
+   "keyword": "한국대학신문",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "IT·테크",
+   "emo": "💻",
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "초대박! 韓 축구 이끌 '미래' 배준호, 스토크 떠나 마침내 유럽 빅 클럽 입성하나…\"리옹이 영입 경쟁 선두\"",
-     "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8E%E1%85%A9%E1%84%83%E1%85%A2%E1%84%87%E1%85%A1%E1%86%A8-%E9%9F%93-%E1%84%8E%E1%85%AE%E1%86%A8%E1%84%80%E1%85%AE-%E1%84%8B%E1%85%B5%E1%84%81%E1%85%B3%E1%86%AF-%E1%84%86%E1%85%B5%E1%84%85%E1%85%A2-%E1%84%87%E1%85%A2%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%92%E1%85%A9-%E1%84%89%E1%85%B3%E1%84%90%E1%85%A9%E1%84%8F%E1%85%B3-%E1%84%84%E1%85%A5%E1%84%82%E1%85%A1-%E1%84%86%E1%85%A1%E1%84%8E%E1%85%B5%E1%86%B7%E1%84%82%E1%85%A2-%E1%84%8B%E1%85%B2%E1%84%85%E1%85%A5%E1%86%B8-%E1%84%87%E1%85%B5%E1%86%A8-%E1%84%8F%E1%85%B3%E1%86%AF%E1%84%85%E1%85%A5%E1%86%B8-%E1%84%8B%E1%85%B5%E1%86%B8%E1%84%89%E1%85%A5%E1%86%BC%E1%84%92%E1%85%A1%E1%84%82%E1%85%A1--%E1%84%85%E1%85%B5%E1%84%8B%E1%85%A9%E1%86%BC%E1%84%8B%E1%85%B5-%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%8B%E1%85%B5%E1%86%B8-%E1%84%80%E1%85%A7%E1%86%BC%E1%84%8C%E1%85%A2%E1%86%BC-%E1%84%89%E1%85%A5%E1%86%AB%E1%84%83%E1%85%AE/bltd0a5c9405f3ecc96",
-     "source": "Goal.com"
+     "title": "김용현 아주대 교수, 한국불어불문학회 회장 취임",
+     "url": "https://news.unn.net/news/articleView.html?idxno=603762",
+     "source": "한국대학신문"
     },
     {
-     "title": "\"배준호 이미 리옹행 동의\" 韓 축구, 2027년 1호 빅리거 뜬다! '프랑스 최고 명문'이 부른다...\"영입 작업 속도 낼 계획\"",
-     "url": "https://www.chosun.com/sports/world-football/2026/12/31/GYYDSOJQMFSTONTCGAZDQODDMM/",
-     "source": "조선일보"
+     "title": "아주대 김용현 교수, 한국불어불문학회 제62대 회장 취임…임기 1년",
+     "url": "https://www.etnews.com/20270102000015",
+     "source": "전자신문"
     },
     {
-     "title": "\"배준호, 최정상급 선수 될 것\" 英 감독 극찬 터졌다! 15경기 만에 침묵 깬 韓 기대주에 \"정말 오랫동안 이야기해 왔다\"",
-     "url": "https://www.koreadaily.com/article/20261229221141286",
-     "source": "미주중앙일보"
+     "title": "해안연구소, 2028학년도 수능 선택과목 폐지… 개편 체제 반영한 진단용 모의고사 출시",
+     "url": "https://edu.donga.com/news/articleView.html?idxno=114684",
+     "source": "E동아"
     }
    ],
    "safe": true
   },
   {
    "rank": 9,
-   "keyword": "네옴 sc 대 알아흘리 사우디",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "down",
-   "delta": -2,
+   "keyword": "오천읍",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
    "news": [
     {
-     "title": "Galtier Says NEOM Deserved to Beat Al-Ahli Late On",
-     "url": "https://jadwallive.com/en/news/24071",
-     "source": "jadwallive.com"
+     "title": "불법 현수막 철거에 한 달?…포항 오천읍 특정 인사 특혜 의혹",
+     "url": "https://www.dkilbo.com/news/articleView.html?idxno=566590",
+     "source": "대경일보"
     },
     {
-     "title": "Al-Ahli SFC hit by double blow: Mendy injured, Toney suspended for NEOM SC clash",
-     "url": "https://m.dongqiudi.com/en/article/100114019",
-     "source": "懂球帝"
+     "title": "예천 양계장서 불, 닭 4만마리 폐사…재산피해 15.5억",
+     "url": "https://www.donga.com/news/Society/article/all/20261231/135296623/1",
+     "source": "동아일보"
     },
     {
-     "title": "NEOM, Al-Ahli Draw 2-2 in Saudi Pro League",
-     "url": "https://www.spa.gov.sa/en/N2769968",
-     "source": "وكالة الأنباء السعودية"
+     "title": "경북서 화재 잇따라…1명 부상, 15억 5500만 원 재산피해",
+     "url": "https://www.inews24.com/view/9993931",
+     "source": "아이뉴스24"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 10,
+   "keyword": "비발디 파크",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "\"이런 경험은 처음\"…외국서도 소문 자자한 한국 겨울 명소",
+     "url": "https://www.hankyung.com/article/202612298560i",
+     "source": "한국경제"
+    },
+    {
+     "title": "아쉬움과 설렘 교차하는 밤…호텔가 송구영신 ①안다즈 서울 강남",
+     "url": "https://www.newsis.com/view/NISX20261231_0003930970",
+     "source": "뉴시스"
+    },
+    {
+     "title": "비발디파크, 오늘 밤 10시 30분 카운트다운쇼…이수지 진행",
+     "url": "https://www.diarypoint.com/news/articleView.html?idxno=9077",
+     "source": "https://www.diarypoint.com/"
     }
    ],
    "safe": true
