@@ -1,237 +1,258 @@
 {
- "updated": "2027-01-02T17:59:00+09:00",
- "prev_updated": "2027-01-02T11:46:00+09:00",
+ "updated": "2027-01-03T00:27:00+09:00",
+ "prev_updated": "2027-01-02T17:59:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "주식",
-   "traffic": "5000+",
-   "label": "약 5,000회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "1억 넣었으면 6억 됐다? ‘삼전닉스’ 출렁일 때 500% 넘게 뛴 ‘숨은 주도주’",
-     "url": "https://www.kyeonggi.com/article/20270102580069",
-     "source": "경기일보"
-    },
-    {
-     "title": "1억이 5억 됐다…가장 많이 뛴 주식, 반도체 아닌 이것[김근희의 증시랩업]",
-     "url": "https://www.mt.co.kr/stock/2027/01/02/2026123115492646063",
-     "source": "머니투데이"
-    },
-    {
-     "title": "“삼전닉스 반토막 날 때 7배 뛰었다”…AI가 바꾼 증시 주인공",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=04309926645684096&mediaCodeNo=257",
-     "source": "이데일리"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 2,
-   "keyword": "나 혼자 산다",
-   "traffic": "5000+",
-   "label": "약 5,000회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "이엘, 인왕산 3층 하우스 공개…“코드 쿤스트와 똑같다”",
-     "url": "https://www.donga.com/news/Entertainment/article/all/20270102/135304728/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "이엘, 고등학교 검정고시로 졸업 \"남들이 가지 않는 길을 가봐도 괜찮더라\" (나혼산)",
-     "url": "https://biz.chosun.com/entertainment/tv/2027/01/02/MY2TIYRTGAYTQNTFMYZGMNDBG4/",
-     "source": "Chosunbiz"
-    },
-    {
-     "title": "이엘, 박하선 후임 DJ 두 달…사원증에 월급까지 받고 신났다",
-     "url": "https://www.sportsseoul.com/news/read/1660140",
-     "source": "스포츠서울"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 3,
-   "keyword": "대구신문",
+   "keyword": "아스널 대 입스위치",
    "traffic": "2000+",
    "label": "약 2,000회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [],
-   "safe": true
-  },
-  {
-   "rank": 4,
-   "keyword": "포항시",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
-   "cat": "날씨·생활",
-   "emo": "🌤",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "새해 첫날 제주에 강풍·폭설…항공편 결항·어선 화재도(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20270101038451056",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "포항시, 강풍·한파 속 호미곶 해맞이 안전관리 총력···1만8천여 명 방문",
-     "url": "https://www.dtnews24.com/news/articleView.html?idxno=819192",
-     "source": "디트NEWS24"
-    },
-    {
-     "title": "대설특보 속 첫 해돋이‥이 시각 성산일출봉",
-     "url": "https://imnews.imbc.com/replay/2027/nwtoday/article/10004617_37012.html",
-     "source": "MBC 뉴스"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 5,
-   "keyword": "10월 1일",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "2027년 국군의 날 임시공휴일 지정 여부 아직 미정",
-     "url": "https://www.jejutwn.com/news/article.html?no=466379",
-     "source": "제주교통복지신문"
-    },
-    {
-     "title": "2027년 10월 1일 국군의 날, 임시공휴일 지정될까?",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798949",
-     "source": "국제뉴스"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 6,
-   "keyword": "구미경찰서",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "상주경찰서 중앙지구대, '2026 베스트 지역경찰관서' 선정",
-     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1440294",
-     "source": "데일리한국"
-    },
-    {
-     "title": "고령경찰서 대가야지구대, 경북경찰청 베스트 지역관서 선정",
-     "url": "https://www.kbsm.net/news/view.php?idx=548226",
-     "source": "경북신문"
-    },
-    {
-     "title": "제천서 청전지구대, 충북 ‘으뜸 지역경찰관서’ 1위... 개인도 1위",
-     "url": "https://www.chungnamilbo.co.kr/news/articleView.html?idxno=929322",
-     "source": "충남일보"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 7,
-   "keyword": "입양",
-   "traffic": "200+",
-   "label": "약 200회 이상",
-   "cat": "기타",
-   "emo": "🔎",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "보호소 입양견 만남 공간은 통행 많은 곳 피해야",
-     "url": "https://www.vegannews.co.kr/news/article.html?no=435728",
-     "source": "비건뉴스"
-    },
-    {
-     "title": "고양이 두 마리 입양 전 보호소에서 볼 친밀 행동",
-     "url": "https://www.vegannews.co.kr/news/article.html?no=432335",
-     "source": "비건뉴스"
-    },
-    {
-     "title": "“누구와 자주 비빌까?” 다묘 가정 고양이 관계 기록법",
-     "url": "https://www.vegannews.co.kr/news/article.html?no=432438",
-     "source": "비건뉴스"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 8,
-   "keyword": "충남 아산 fc",
-   "traffic": "100+",
-   "label": "약 100회 이상",
    "cat": "스포츠",
    "emo": "⚾",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "변성환 감독 손 잡고 출항 준비하는 충남아산…코칭·지원스태프 구성 완료 “자부심 느낄 수 있는 팀 만들겠다”",
-     "url": "https://www.sportsworldi.com/newsView/20270101507109",
-     "source": "스포츠월드"
+     "title": "[팬 반응] 아스널 대 입스위치 타운: 빅토르 요케레스 선발, 에베레치 에제·리카르도 칼라피오리 출전",
+     "url": "https://m.dongqiudi.com/ko/article/100116050/comments",
+     "source": "懂球帝"
     },
     {
-     "title": "[오피셜] 충남아산에 ‘천군만마가 돌아왔다...이은범 군 전역-김정현 임대 복귀",
-     "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701977",
-     "source": "인터풋볼"
+     "title": "프리미어 리그 아스날 대 입스위치 축구 예측",
+     "url": "https://ko.laodong.vn/the-thao/nhan-dinh-bong-da-arsenal-vs-ipswich-tai-ngoai-hang-anh-1826470.ldo",
+     "source": "Laodong.vn"
     },
     {
-     "title": "충남아산FC, 변성환호 코칭스태프 구성 완료…김도용·이상용 코치 등 합류",
-     "url": "https://m.news.nate.com/view/20270101n11509?mid=s02&list=recent&cpcd=",
-     "source": "네이트"
+     "title": "카이 하베르츠, 입스위치 타운 상대로 또 득점할까? 유일한 맞대결에서 결승골 기록",
+     "url": "https://www.allfootballapp.com/ko/articles/6400366",
+     "source": "AllFootball"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 2,
+   "keyword": "축구",
+   "traffic": "2000+",
+   "label": "약 2,000회 이상",
+   "cat": "스포츠",
+   "emo": "⚾",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "새해에도 뜨거운 엄지성, 리그 8호 골＋5경기 연속 공격포인트",
+     "url": "https://www.yna.co.kr/view/AKR20270102014700007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "엄지성, 시즌 8호골로 5경기 연속 공격포인트‥새해에도 '물오른 득점포'",
+     "url": "https://imnews.imbc.com/news/2027/sports/article/10004789_36946.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "스완지 엄지성, 정미년 ‘새해 첫 골’로 5연속 공격포인트",
+     "url": "https://www.donga.com/news/Sports/article/all/20270102/135305159/1",
+     "source": "동아일보"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 3,
+   "keyword": "브렌트퍼드 대 크리스털 팰리스",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "Brentford vs Crystal Palace LIVE! Premier League score updates, news, prediction and line-ups",
+     "url": "https://www.skysports.com/football/live-blog/13610892/brentford-vs-crystal-palace-live-premier-league-score-updates-news-prediction-and-line-ups",
+     "source": "Sky Sports"
+    },
+    {
+     "title": "Preview: Brentford vs Crystal Palace - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-crystal-palace-prediction-team-news-lineups_612172.html",
+     "source": "Sports Mole"
+    },
+    {
+     "title": "ESPN™️/HERE’S!!* WAY TO WATCH BYU vs Georgia Football ＬＩＶＥ ＳＴｒｅａｍｓ…",
+     "url": "https://steady.page/en/56c1100d-bc95-4f21-8170-b3e2e46a2540/posts/ead4588f-8a80-4986-9650-85be00b8b5c7",
+     "source": "Steady"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 4,
+   "keyword": "지성오",
+   "traffic": "500+",
+   "label": "약 500회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "그것이 알고싶다 1518회 다시보기 : 살인범의 고백과 감춰진 시나리오 - 대전 지성오 강도살인 사건",
+     "url": "https://programs.sbs.co.kr/culture/unansweredquestions/vod/55075/22000641881",
+     "source": "programs.sbs.co.kr"
+    },
+    {
+     "title": "'그알', 대전 강도살인 피의자 범행 전 행적 추적",
+     "url": "https://www.jejutwn.com/news/article.html?no=466410",
+     "source": "제주교통복지신문"
+    },
+    {
+     "title": "복서 유튜버 두 얼굴…'그것이 알고 싶다' 대전 여성 납치 살해 사건 전말",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3799038",
+     "source": "국제뉴스"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 5,
+   "keyword": "아야세 하루카 결혼",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "연예·방송",
+   "emo": "🎬",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "日 톱배우 아야세 하루카, 11세 연하 아이돌 제시와 결혼 [공식]",
+     "url": "https://sports.donga.com/ent/article/all/20270102/135305211/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "'4살차' 박보영♥공명 같은 날, 日에선 11살차 부부 탄생..톱배우·아이돌 결혼 [Oh! 재팬]",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/02/MEZTIYJVMZSTGMBTHEZTIYTEME/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "아야세 하루카, 결혼 발표…\"새 신랑은, '스톤즈' 제시\"",
+     "url": "https://www.dispatch.co.kr/2352937",
+     "source": "디스패치"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 6,
+   "keyword": "대한민국 축구 국가대표팀",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "스포츠",
+   "emo": "⚾",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "손흥민·오현규 지도한 '친한파' 감독 왔다! 경쟁 밀려→'180도 대반전' 나오나…\"권혁규 잠재력 높게 평가\" 새해 최고의 소식",
+     "url": "https://www.xportsnews.com/article/2234443",
+     "source": "엑스포츠뉴스"
+    },
+    {
+     "title": "이 정도면 진짜 한국을 좋아하는 게 맞다...손흥민 등 한국 국대 선수들 지도하며 ‘친한파’ 명성 얻은 핑크, 주전 밀린 권혁규에 기회 준다!",
+     "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103149",
+     "source": "포포투"
+    },
+    {
+     "title": "권혁규 천만다행! '손흥민 스승' 밑에서 부활 기회 잡았다…\"키 큰 선수 필요해\" 주전 경쟁 원점 시작",
+     "url": "https://www.sportschosun.com/football/2027-01-01/202701010100004770000204",
+     "source": "스포츠조선"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 7,
+   "keyword": "노홍철",
+   "traffic": "200+",
+   "label": "약 200회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "자라 손절·강호동 매각한 가로수길…노홍철 152억 베팅, 반등 신호탄 될까",
+     "url": "https://www.newsis.com/view/NISX20270101_0003932429",
+     "source": "뉴시스"
+    },
+    {
+     "title": "브랜드는 왜 점점 더 작은 모임을 만드는가",
+     "url": "https://brunch.co.kr/@directorbom/78",
+     "source": "브런치"
+    },
+    {
+     "title": "MC몽이 14억 손해본 가로수길 빌딩 산 노홍철..'매달 이자 5000만원' 극복전략?",
+     "url": "https://realty.chosun.com/site/data/html_dir/2026/12/24/2026122401732.html",
+     "source": "땅집고"
+    }
+   ],
+   "safe": true
+  },
+  {
+   "rank": 8,
+   "keyword": "전참시",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "날씨·생활",
+   "emo": "🌤",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "'전참시' 리센느, 한 끼 110만 원 플렉스…가오슝 울린 '야호'",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856967",
+     "source": "제민일보"
+    },
+    {
+     "title": "'선글라스 무대' 리센느 원이, 다래끼 5개 났는데도 겸손했다 \"선배님들이 괜찮다고 해\"('전참시')",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/02/GMYGENTBMVRTGMRXME3TSNRXGU/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "‘전참시’ 박주현, 눈 뜨자마자 남동생들 풀가동…‘서열 1위’ K-장녀 일상",
+     "url": "https://m.imbc.com/enews/view/530213",
+     "source": "MBC"
     }
    ],
    "safe": true
   },
   {
    "rank": 9,
-   "keyword": "천마산",
+   "keyword": "브라이턴 & 호브 앨비언 fc",
    "traffic": "100+",
    "label": "약 100회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
+   "cat": "기타",
+   "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "친구들과 새해 해돋이 보러간 고교생, 하산길에 50m 추락…발 헛디딘 듯",
-     "url": "https://www.donga.com/news/Society/article/all/20270102/135305080/1",
-     "source": "동아일보"
+     "title": "Premier League live updates: Brighton beat Man United, Arsenal, Liverpool up next",
+     "url": "https://www.espn.com/soccer/story/_/id/50931841/premier-league-live-updates-manchester-united-arsenal",
+     "source": "ESPN"
     },
     {
-     "title": "남양주 천마산서 해맞이 후 하산하던 10대 추락해 숨져",
-     "url": "https://www.yna.co.kr/view/AKR20270102009200060",
-     "source": "연합뉴스"
+     "title": "Arsenal v Ipswich Town, Liverpool v Coventry City, and more: Premier League – live",
+     "url": "https://www.theguardian.com/football/live/2027/jan/02/arsenal-ipswich-town-liverpool-coventry-city-premier-league-live?page=with:block-6b39125b8f080826ee1d8ba9",
+     "source": "The Guardian"
     },
     {
-     "title": "남양주 천마산서 10대 고교생 사망...해맞이 하산 중 사고",
-     "url": "https://www.kyeonggi.com/article/20270102580005",
-     "source": "경기일보"
+     "title": "Declan Rice: England midfielder is Arsenal's 'thermostat', says boss Mikel Arteta",
+     "url": "https://www.bbc.com/sport/football/articles/cm200xdy25yzo",
+     "source": "BBC"
     }
    ],
-   "safe": false
+   "safe": true
   }
  ]
 }
