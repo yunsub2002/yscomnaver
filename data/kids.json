@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T10:55:00+09:00",
+"updated": "2027-01-02T12:41:00+09:00",
 "has_tour": false,
 "has_naver": false,
 "trends": [
@@ -55,7 +55,7 @@
 "pub": "2026-12-26T14:21:31+09:00"
 }
 ],
-"new": true
+"new": false
 },
 {
 "id": "te38f926db2f",
@@ -77,27 +77,6 @@
 }
 ],
 "new": false
-},
-{
-"id": "te52c6efb26d",
-"kind": "fest",
-"name": "눈썰매 타고 복도 잡고",
-"count": 1,
-"pub": "2026-12-29T09:53:23+09:00",
-"score": 5.5,
-"region": "서울",
-"period": "기사에서 확인",
-"tip": "방수 장갑과 여벌 양말·옷은 필수예요. 젖으면 금방 추워져요.",
-"map": "https://map.naver.com/p/search/%EB%88%88%EC%8D%B0%EB%A7%A4%20%ED%83%80%EA%B3%A0%20%EB%B3%B5%EB%8F%84%20%EC%9E%A1%EA%B3%A0",
-"arts": [
-{
-"title": "서울랜드, \"눈썰매 타고 복도 잡고\"…가족 신년축제 개최",
-"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80X2s0X19ILThqaUZ5Sk5oejB6ckdqVWVjNEhEYlVDRTlKZFNDdHZaT1NlQnRyM0F3R3lXQXZfMlp4OVVkaC1tLWZ4VGF3VFhsYWVQcE42dlJ0VlA4RTVKQ1hEbHlha2JrdFE?oc=5",
-"source": "지피코리아",
-"pub": "2026-12-29T09:53:23+09:00"
-}
-],
-"new": true
 }
 ],
 "range": {
@@ -122,7 +101,7 @@
 "key": "kidscafe",
 "name": "키즈카페",
 "emo": "🧸",
-"count": 12
+"count": 13
 },
 {
 "key": "food",
@@ -172,35 +151,6 @@
 }
 ],
 "new": false
-},
-{
-"id": "e52c6efb26d",
-"title": "눈썰매 타고 복도 잡고",
-"period": "기사에서 확인",
-"addr": "서울",
-"region": "서울",
-"city": "",
-"img": "",
-"tel": "",
-"kid": 3,
-"count": 1,
-"status": "기사 1건",
-"tip": "방수 장갑과 여벌 양말·옷은 필수예요. 젖으면 금방 추워져요.",
-"map": "https://map.naver.com/p/search/%EB%88%88%EC%8D%B0%EB%A7%A4%20%ED%83%80%EA%B3%A0%20%EB%B3%B5%EB%8F%84%20%EC%9E%A1%EA%B3%A0",
-"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80X2s0X19ILThqaUZ5Sk5oejB6ckdqVWVjNEhEYlVDRTlKZFNDdHZaT1NlQnRyM0F3R3lXQXZfMlp4OVVkaC1tLWZ4VGF3VFhsYWVQcE42dlJ0VlA4RTVKQ1hEbHlha2JrdFE?oc=5",
-"source": "지피코리아",
-"src_title": "서울랜드, \"눈썰매 타고 복도 잡고\"…가족 신년축제 개최",
-"pub": "2026-12-29T09:53:23+09:00",
-"from": "news",
-"arts": [
-{
-"title": "서울랜드, \"눈썰매 타고 복도 잡고\"…가족 신년축제 개최",
-"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80X2s0X19ILThqaUZ5Sk5oejB6ckdqVWVjNEhEYlVDRTlKZFNDdHZaT1NlQnRyM0F3R3lXQXZfMlp4OVVkaC1tLWZ4VGF3VFhsYWVQcE42dlJ0VlA4RTVKQ1hEbHlha2JrdFE?oc=5",
-"source": "지피코리아",
-"pub": "2026-12-29T09:53:23+09:00"
-}
-],
-"new": true
 },
 {
 "id": "e03ffdaed91",
@@ -265,6 +215,35 @@
 }
 ],
 "new": false
+},
+{
+"id": "e0e981372ec",
+"title": "겨울아 반갑다, 올해도 눈썰매 타러 가자",
+"period": "기사에서 확인",
+"addr": "",
+"region": "",
+"city": "",
+"img": "",
+"tel": "",
+"kid": 2,
+"count": 1,
+"status": "기사 1건",
+"tip": "방수 장갑과 여벌 양말·옷은 필수예요. 젖으면 금방 추워져요.",
+"map": "https://map.naver.com/p/search/%EA%B2%A8%EC%9A%B8%EC%95%84%20%EB%B0%98%EA%B0%91%EB%8B%A4%2C%20%EC%98%AC%ED%95%B4%EB%8F%84%20%EB%88%88%EC%8D%B0%EB%A7%A4%20%ED%83%80%EB%9F%AC%20%EA%B0%80%EC%9E%90",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92VlBNdi1VTEluRG5QdDVtdzYyYV9hZFdqdGp6NmM3UjhQY0l4LURkM0hNdTBydkJVV1QxcFlSNDR1X25WZktjdkc2ZlE4N0FRVnNWMF8xRXNGLUVQYlNnWkl3?oc=5",
+"source": "충북일보",
+"src_title": "\"겨울아 반갑다, 올해도 눈썰매 타러 가자\"… 보은군 무료 겨울 놀이터 1월 5일 개장",
+"pub": "2026-12-28T11:58:34+09:00",
+"from": "news",
+"arts": [
+{
+"title": "\"겨울아 반갑다, 올해도 눈썰매 타러 가자\"… 보은군 무료 겨울 놀이터 1월 5일 개장",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92VlBNdi1VTEluRG5QdDVtdzYyYV9hZFdqdGp6NmM3UjhQY0l4LURkM0hNdTBydkJVV1QxcFlSNDR1X25WZktjdkc2ZlE4N0FRVnNWMF8xRXNGLUVQYlNnWkl3?oc=5",
+"source": "충북일보",
+"pub": "2026-12-28T11:58:34+09:00"
+}
+],
+"new": true
 },
 {
 "id": "e22fb8caac4",
@@ -476,35 +455,6 @@
 "new": false
 },
 {
-"id": "e27e878f556",
-"title": "·머드축제",
-"period": "기사에서 확인",
-"addr": "",
-"region": "",
-"city": "",
-"img": "",
-"tel": "",
-"kid": 1,
-"count": 1,
-"status": "기사 1건",
-"tip": "행사장 주차가 붐빌 수 있어요. 대중교통이나 오전 일찍 방문을 추천해요.",
-"map": "https://map.naver.com/p/search/%C2%B7%EB%A8%B8%EB%93%9C%EC%B6%95%EC%A0%9C",
-"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xSjhyTUQybzM4VEtYVXFiX3NfQWVZNUNWMDZkd00yZGc5V1l5c0l6djFlaVJpR1d5cWxSTzJtU0FGNnVFcWlKU1BHSUdTaTJRb0NEZVQ1OWo2OFc1OFozQmFkNERkczTSAWtBVV95cUxPVjF3bEFNVDVfVWZjdDBudUVERV9UdWExVzFTVVVIcDZsYWs2dVoxM3FReHlVV056bGhIWXNyN1NiQVpvMkpSdzFyRVFDTkZJU0VxM1FqWE5SZ2tMUEpNX1Zkc1paeDByTlBsbw?oc=5",
-"source": "CEO저널",
-"src_title": "엄승용 보령시장, 1호 결재는 '어린이 안전관리 조례'…'웰니스 스포츠도시'·머드축제 30주년 산업화로 인구 감소 정면 돌파",
-"pub": "2026-12-29T16:30:00+09:00",
-"from": "news",
-"arts": [
-{
-"title": "엄승용 보령시장, 1호 결재는 '어린이 안전관리 조례'…'웰니스 스포츠도시'·머드축제 30주년 산업화로 인구 감소 정면 돌파",
-"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xSjhyTUQybzM4VEtYVXFiX3NfQWVZNUNWMDZkd00yZGc5V1l5c0l6djFlaVJpR1d5cWxSTzJtU0FGNnVFcWlKU1BHSUdTaTJRb0NEZVQ1OWo2OFc1OFozQmFkNERkczTSAWtBVV95cUxPVjF3bEFNVDVfVWZjdDBudUVERV9UdWExVzFTVVVIcDZsYWs2dVoxM3FReHlVV056bGhIWXNyN1NiQVpvMkpSdzFyRVFDTkZJU0VxM1FqWE5SZ2tMUEpNX1Zkc1paeDByTlBsbw?oc=5",
-"source": "CEO저널",
-"pub": "2026-12-29T16:30:00+09:00"
-}
-],
-"new": false
-},
-{
 "id": "e28447aeee4",
 "title": "도심 속 겨울 놀이터",
 "period": "기사에서 확인",
@@ -594,6 +544,18 @@
 ],
 "news": [
 {
+"cat": "place",
+"title": "[날씨] 이틀째 '강력 한파'...강추위 속 한강 눈썰매장 개장",
+"source": "YTN",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yVC1oUTVKVWtfdWVRZVRfcjBwdGZYbHFhVWRMdVU2UzhtTHJ2a2hkUl9fOVUtZ1RWSnRBX3g4VGtGQ3NpMi15UTlMOGtCSjlVTHJhS2xPaTZTWWltTUdaNWx6cXhMeDlCVG5CNVhUNA?oc=5",
+"pub": "2027-01-02T11:17:00+09:00",
+"region": "",
+"period": "",
+"score": 4.94,
+"id": "n375ca4d243",
+"new": true
+},
+{
 "cat": "festival",
 "title": "유아·청소년 독도 탐구…동북아역사재단, 겨울방학 교육",
 "source": "뉴시스",
@@ -601,9 +563,9 @@
 "pub": "2027-01-02T09:30:00+09:00",
 "region": "",
 "period": "",
-"score": 3.94,
+"score": 3.87,
 "id": "nef5ab67f31",
-"new": true
+"new": false
 },
 {
 "cat": "festival",
@@ -613,9 +575,21 @@
 "pub": "2027-01-02T00:46:00+09:00",
 "region": "",
 "period": "",
-"score": 4.58,
+"score": 4.5,
 "id": "na30958529b",
 "new": false
+},
+{
+"cat": "festival",
+"title": "파리에서 가족과 아이들이 함께 즐길 만한 2027년 1월의 활동은 무엇일까요? 가족 나들이 아이디어를 전부 모았습니다.",
+"source": "Sortir à Paris",
+"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSlhvd2ZkVU5fZVVEclVGWmVwa0JNejBxOWpNQ182MWFVZVpfSU55MEY3T054R3F4VG9GOV81aVlwOF9pV0pKYUFzeTg1cnlZZ1ktd1p5eU1tdTdjSmp6Tnl6SUEwSkVWYjJDTlphOWw1RE5BVXJVZGdKYkYybkgxeUhZeWQwVGlTak9feE9BdlpsaV96N3RadVJrN0phWWlMcl9ibFJiM2NvRVlKYXRZZUEzWUFvc0RCR1JwWWtQY2pkWURhVDdOT0JoRUtCUDdXMWk0Q1VaVzc3dHhs?oc=5",
+"pub": "2027-01-01T21:33:11+09:00",
+"region": "",
+"period": "",
+"score": 5.37,
+"id": "n950f7e89a6",
+"new": true
 },
 {
 "cat": "festival",
@@ -625,7 +599,7 @@
 "pub": "2027-01-01T21:12:21+09:00",
 "region": "",
 "period": "",
-"score": 4.43,
+"score": 4.36,
 "id": "n235492f119",
 "new": false
 },
@@ -637,9 +611,9 @@
 "pub": "2027-01-01T18:03:52+09:00",
 "region": "서울",
 "period": "",
-"score": 5.3,
+"score": 5.22,
 "id": "n874a7cf1ab",
-"new": true
+"new": false
 },
 {
 "cat": "show",
@@ -649,7 +623,7 @@
 "pub": "2027-01-01T18:00:00+09:00",
 "region": "",
 "period": "",
-"score": 5.3,
+"score": 5.22,
 "id": "n06e58e8748",
 "new": false
 },
@@ -661,7 +635,7 @@
 "pub": "2027-01-01T14:57:57+09:00",
 "region": "",
 "period": "",
-"score": 3.17,
+"score": 3.1,
 "id": "na5af9e3322",
 "new": false
 },
@@ -673,7 +647,7 @@
 "pub": "2027-01-01T13:40:18+09:00",
 "region": "",
 "period": "",
-"score": 6.11,
+"score": 6.04,
 "id": "n713f90a239",
 "new": false
 },
@@ -685,7 +659,7 @@
 "pub": "2027-01-01T13:00:00+09:00",
 "region": "수원",
 "period": "",
-"score": 5.09,
+"score": 5.01,
 "id": "nf97f7f582c",
 "new": false
 },
@@ -697,7 +671,7 @@
 "pub": "2027-01-01T11:26:27+09:00",
 "region": "부천",
 "period": "",
-"score": 5.02,
+"score": 4.95,
 "id": "nff670575d0",
 "new": false
 },
@@ -709,7 +683,7 @@
 "pub": "2027-01-01T10:51:55+09:00",
 "region": "",
 "period": "",
-"score": 1.0,
+"score": 0.92,
 "id": "n946e8932e1",
 "new": false
 },
@@ -721,7 +695,7 @@
 "pub": "2027-01-01T09:15:00+09:00",
 "region": "",
 "period": "",
-"score": 0.93,
+"score": 0.86,
 "id": "ne7c4740107",
 "new": false
 },
@@ -733,7 +707,7 @@
 "pub": "2027-01-01T09:06:09+09:00",
 "region": "서울",
 "period": "",
-"score": 2.92,
+"score": 2.85,
 "id": "n1c2910557f",
 "new": false
 },
@@ -745,7 +719,7 @@
 "pub": "2027-01-01T08:02:44+09:00",
 "region": "",
 "period": "",
-"score": 5.88,
+"score": 5.81,
 "id": "n14d257a49d",
 "new": false
 },
@@ -757,9 +731,9 @@
 "pub": "2027-01-01T07:00:00+09:00",
 "region": "",
 "period": "",
-"score": 0.84,
+"score": 0.76,
 "id": "n36527e01b8",
-"new": true
+"new": false
 },
 {
 "cat": "festival",
@@ -769,7 +743,7 @@
 "pub": "2027-01-01T01:01:06+09:00",
 "region": "안동",
 "period": "4/8~4/9",
-"score": 8.59,
+"score": 8.51,
 "id": "nb76a7a1eac",
 "new": false
 },
@@ -781,9 +755,9 @@
 "pub": "2027-01-01T00:10:37+09:00",
 "region": "",
 "period": "",
-"score": 0.55,
+"score": 0.48,
 "id": "n0d738dad94",
-"new": true
+"new": false
 },
 {
 "cat": "show",
@@ -793,7 +767,7 @@
 "pub": "2026-12-31T23:00:00+09:00",
 "region": "",
 "period": "",
-"score": 3.5,
+"score": 3.43,
 "id": "nbadef8c0d8",
 "new": false
 },
@@ -805,7 +779,7 @@
 "pub": "2026-12-31T21:09:46+09:00",
 "region": "대전",
 "period": "",
-"score": 7.43,
+"score": 7.35,
 "id": "n2d9a9e65e9",
 "new": false
 },
@@ -817,7 +791,7 @@
 "pub": "2026-12-31T21:02:40+09:00",
 "region": "서울",
 "period": "",
-"score": 2.42,
+"score": 2.35,
 "id": "nd5ee0598a1",
 "new": false
 },
@@ -829,7 +803,7 @@
 "pub": "2026-12-31T18:07:55+09:00",
 "region": "양산",
 "period": "",
-"score": 7.3,
+"score": 7.23,
 "id": "nc58883b821",
 "new": false
 },
@@ -841,7 +815,7 @@
 "pub": "2026-12-31T18:02:58+09:00",
 "region": "",
 "period": "",
-"score": 3.3,
+"score": 3.22,
 "id": "nb249379a7f",
 "new": false
 },
@@ -853,7 +827,7 @@
 "pub": "2026-12-31T16:14:18+09:00",
 "region": "파주",
 "period": "",
-"score": 2.22,
+"score": 2.15,
 "id": "naca80d8fba",
 "new": false
 },
@@ -865,7 +839,7 @@
 "pub": "2026-12-31T16:13:30+09:00",
 "region": "대전",
 "period": "~24일",
-"score": 10.22,
+"score": 10.15,
 "id": "n01f7c70061",
 "new": false
 },
@@ -877,7 +851,7 @@
 "pub": "2026-12-31T15:48:39+09:00",
 "region": "부산",
 "period": "",
-"score": 2.2,
+"score": 2.13,
 "id": "nc27e698239",
 "new": false
 },
@@ -889,7 +863,7 @@
 "pub": "2026-12-31T13:06:26+09:00",
 "region": "대구",
 "period": "",
-"score": 2.09,
+"score": 2.02,
 "id": "n1addfd8488",
 "new": false
 },
@@ -901,7 +875,7 @@
 "pub": "2026-12-31T11:46:00+09:00",
 "region": "세종",
 "period": "",
-"score": 11.04,
+"score": 10.96,
 "id": "nf4c26155fb",
 "new": false
 },
@@ -913,7 +887,7 @@
 "pub": "2026-12-31T11:26:59+09:00",
 "region": "",
 "period": "",
-"score": 3.02,
+"score": 2.95,
 "id": "n840547e65e",
 "new": false
 },
@@ -925,7 +899,7 @@
 "pub": "2026-12-31T11:15:19+09:00",
 "region": "광주",
 "period": "",
-"score": 2.01,
+"score": 1.94,
 "id": "ndd6bd76aae",
 "new": false
 },
@@ -937,7 +911,7 @@
 "pub": "2026-12-31T10:07:00+09:00",
 "region": "",
 "period": "",
-"score": 4.97,
+"score": 4.89,
 "id": "na8994b6dc3",
 "new": false
 },
@@ -949,7 +923,7 @@
 "pub": "2026-12-31T09:57:59+09:00",
 "region": "",
 "period": "",
-"score": 2.96,
+"score": 2.89,
 "id": "n51dd7f30b4",
 "new": false
 },
@@ -961,9 +935,9 @@
 "pub": "2026-12-31T09:52:41+09:00",
 "region": "",
 "period": "",
-"score": 5.96,
+"score": 5.88,
 "id": "n0257ea2fd1",
-"new": true
+"new": false
 },
 {
 "cat": "festival",
@@ -973,7 +947,7 @@
 "pub": "2026-12-31T09:35:00+09:00",
 "region": "수원",
 "period": "",
-"score": 4.94,
+"score": 4.87,
 "id": "nbb5d17bdd1",
 "new": false
 },
@@ -985,7 +959,7 @@
 "pub": "2026-12-31T09:00:00+09:00",
 "region": "평택",
 "period": "",
-"score": 4.92,
+"score": 4.85,
 "id": "n1913aaf4cd",
 "new": false
 },
@@ -997,7 +971,7 @@
 "pub": "2026-12-31T07:46:00+09:00",
 "region": "전북",
 "period": "",
-"score": 4.87,
+"score": 4.8,
 "id": "n82d8ae8d00",
 "new": false
 },
@@ -1009,7 +983,7 @@
 "pub": "2026-12-30T21:45:55+09:00",
 "region": "",
 "period": "",
-"score": 2.45,
+"score": 2.38,
 "id": "ne1c1c6b054",
 "new": false
 },
@@ -1021,7 +995,7 @@
 "pub": "2026-12-30T19:00:00+09:00",
 "region": "",
 "period": "",
-"score": 1.34,
+"score": 1.26,
 "id": "n32fe77f907",
 "new": false
 },
@@ -1033,7 +1007,7 @@
 "pub": "2026-12-30T18:11:32+09:00",
 "region": "광주",
 "period": "1/1~1/3",
-"score": 7.3,
+"score": 7.23,
 "id": "nab2a14a4e3",
 "new": false
 },
@@ -1045,7 +1019,7 @@
 "pub": "2026-12-30T18:06:35+09:00",
 "region": "광주",
 "period": "",
-"score": 6.3,
+"score": 6.23,
 "id": "n30f471d329",
 "new": false
 },
@@ -1057,7 +1031,7 @@
 "pub": "2026-12-30T17:18:17+09:00",
 "region": "창원",
 "period": "",
-"score": 3.27,
+"score": 3.19,
 "id": "n47fdc13a05",
 "new": false
 },
@@ -1069,7 +1043,7 @@
 "pub": "2026-12-30T15:51:04+09:00",
 "region": "",
 "period": "",
-"score": 1.21,
+"score": 1.13,
 "id": "ne03afe6efc",
 "new": false
 },
@@ -1081,9 +1055,9 @@
 "pub": "2026-12-30T15:45:43+09:00",
 "region": "",
 "period": "",
-"score": 4.2,
+"score": 4.13,
 "id": "n86ea38b8ad",
-"new": true
+"new": false
 },
 {
 "cat": "place",
@@ -1093,7 +1067,7 @@
 "pub": "2026-12-30T14:37:59+09:00",
 "region": "충주",
 "period": "",
-"score": 5.15,
+"score": 5.08,
 "id": "n26d4b1f091",
 "new": false
 },
@@ -1105,9 +1079,9 @@
 "pub": "2026-12-30T14:31:40+09:00",
 "region": "부산",
 "period": "",
-"score": 3.15,
+"score": 3.08,
 "id": "na8c53f0702",
-"new": true
+"new": false
 },
 {
 "cat": "place",
@@ -1117,7 +1091,7 @@
 "pub": "2026-12-30T13:52:50+09:00",
 "region": "안양",
 "period": "",
-"score": 6.12,
+"score": 6.05,
 "id": "nbd13185f31",
 "new": false
 },
@@ -1129,7 +1103,7 @@
 "pub": "2026-12-30T11:57:30+09:00",
 "region": "",
 "period": "",
-"score": 8.04,
+"score": 7.97,
 "id": "n7d73ed4ceb",
 "new": false
 },
@@ -1141,7 +1115,7 @@
 "pub": "2026-12-30T11:56:37+09:00",
 "region": "",
 "period": "",
-"score": 6.04,
+"score": 5.97,
 "id": "n33c6c1b52b",
 "new": false
 },
@@ -1153,7 +1127,7 @@
 "pub": "2026-12-30T11:28:06+09:00",
 "region": "",
 "period": "",
-"score": 4.02,
+"score": 3.95,
 "id": "n6588e46712",
 "new": false
 },
@@ -1165,7 +1139,7 @@
 "pub": "2026-12-30T11:13:00+09:00",
 "region": "용인",
 "period": "",
-"score": 1.01,
+"score": 0.94,
 "id": "n0cbe4e537a",
 "new": false
 },
@@ -1177,7 +1151,7 @@
 "pub": "2026-12-30T10:15:30+09:00",
 "region": "",
 "period": "",
-"score": 2.97,
+"score": 2.9,
 "id": "n7cd728348c",
 "new": false
 },
@@ -1189,7 +1163,7 @@
 "pub": "2026-12-30T09:38:00+09:00",
 "region": "",
 "period": "",
-"score": 3.95,
+"score": 3.87,
 "id": "ne0fd193809",
 "new": false
 },
@@ -1201,7 +1175,7 @@
 "pub": "2026-12-30T08:49:43+09:00",
 "region": "서울",
 "period": "",
-"score": 2.91,
+"score": 2.84,
 "id": "n103ae96f47",
 "new": false
 },
@@ -1213,7 +1187,7 @@
 "pub": "2026-12-30T07:21:50+09:00",
 "region": "",
 "period": "",
-"score": 2.85,
+"score": 2.78,
 "id": "n6ee6661508",
 "new": false
 },
@@ -1225,7 +1199,7 @@
 "pub": "2026-12-30T06:11:00+09:00",
 "region": "경기",
 "period": "",
-"score": 5.8,
+"score": 5.73,
 "id": "n837259cc39",
 "new": false
 },
@@ -1237,7 +1211,7 @@
 "pub": "2026-12-29T19:02:50+09:00",
 "region": "인천",
 "period": "1/4~1/31",
-"score": 6.34,
+"score": 6.27,
 "id": "nbbd9bed6b8",
 "new": false
 },
@@ -1249,7 +1223,7 @@
 "pub": "2026-12-29T17:20:50+09:00",
 "region": "서울",
 "period": "",
-"score": 4.27,
+"score": 4.19,
 "id": "n3ee4331102",
 "new": false
 },
@@ -1261,7 +1235,7 @@
 "pub": "2026-12-29T17:01:00+09:00",
 "region": "서울",
 "period": "",
-"score": 9.25,
+"score": 9.18,
 "id": "n295b65dcad",
 "new": false
 },
@@ -1273,7 +1247,7 @@
 "pub": "2026-12-29T17:00:00+09:00",
 "region": "서울",
 "period": "",
-"score": 0.25,
+"score": 0.18,
 "id": "n4925cc79aa",
 "new": false
 },
@@ -1285,7 +1259,7 @@
 "pub": "2026-12-29T15:24:40+09:00",
 "region": "속초",
 "period": "",
-"score": 5.19,
+"score": 5.11,
 "id": "n07081ff573",
 "new": false
 },
@@ -1297,7 +1271,7 @@
 "pub": "2026-12-29T14:09:12+09:00",
 "region": "속초",
 "period": "",
-"score": 2.13,
+"score": 2.06,
 "id": "nb7a933bd59",
 "new": false
 },
@@ -1309,20 +1283,8 @@
 "pub": "2026-12-29T14:04:00+09:00",
 "region": "",
 "period": "",
-"score": 0.13,
+"score": 0.06,
 "id": "n91e3ec153a",
-"new": false
-},
-{
-"cat": "place",
-"title": "\"독서와 화폐 체험으로 경제교육 확대\" 경기도서관·한국은행 경기본부, 겨울방학 어린이 경제교실 운영",
-"source": "한국강사신문",
-"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01QWVvUWVxb3VtblhCUWxmbTVUamJvZ1l3TnlteXNnYzJxaVhlakk1WmtrMW5NSGczdWItbC1iVWZzZnZKdTVCOUk5c2FOdFJGV1AwVXFhRHFNSGRLbmNidlVPcTU4QW9KdC1teHNwZm4?oc=5",
-"pub": "2026-12-29T13:03:00+09:00",
-"region": "경기",
-"period": "",
-"score": 7.09,
-"id": "naf5270da06",
 "new": false
 },
 {
@@ -1333,7 +1295,7 @@
 "pub": "2026-12-29T12:14:00+09:00",
 "region": "오산",
 "period": "",
-"score": 5.05,
+"score": 4.98,
 "id": "n5ce4a47699",
 "new": false
 },
@@ -1345,21 +1307,9 @@
 "pub": "2026-12-29T10:49:00+09:00",
 "region": "서울",
 "period": "",
-"score": -0.0,
+"score": -0.08,
 "id": "nd99ad5cd0b",
 "new": false
-},
-{
-"cat": "festival",
-"title": "서울랜드, \"눈썰매 타고 복도 잡고\"…가족 신년축제 개최",
-"source": "지피코리아",
-"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80X2s0X19ILThqaUZ5Sk5oejB6ckdqVWVjNEhEYlVDRTlKZFNDdHZaT1NlQnRyM0F3R3lXQXZfMlp4OVVkaC1tLWZ4VGF3VFhsYWVQcE42dlJ0VlA4RTVKQ1hEbHlha2JrdFE?oc=5",
-"pub": "2026-12-29T09:53:23+09:00",
-"region": "서울",
-"period": "",
-"score": 4.96,
-"id": "nad1798a2fa",
-"new": true
 },
 {
 "cat": "place",
@@ -1369,7 +1319,7 @@
 "pub": "2026-12-29T09:51:00+09:00",
 "region": "",
 "period": "",
-"score": 4.96,
+"score": 4.88,
 "id": "nb35081ab9e",
 "new": false
 },
@@ -1381,7 +1331,7 @@
 "pub": "2026-12-29T09:44:42+09:00",
 "region": "",
 "period": "",
-"score": 4.95,
+"score": 4.88,
 "id": "n1a148e20fb",
 "new": false
 },
@@ -1393,7 +1343,7 @@
 "pub": "2026-12-29T08:47:53+09:00",
 "region": "",
 "period": "",
-"score": 4.91,
+"score": 4.84,
 "id": "n7c8e97c15d",
 "new": false
 },
@@ -1405,7 +1355,7 @@
 "pub": "2026-12-28T15:40:00+09:00",
 "region": "",
 "period": "",
-"score": -2.8,
+"score": -2.88,
 "id": "n8226406a9c",
 "new": false
 },
@@ -1417,21 +1367,33 @@
 "pub": "2026-12-28T13:43:00+09:00",
 "region": "평택",
 "period": "~2/9",
-"score": 5.12,
+"score": 5.04,
 "id": "n39fc8ab873",
 "new": false
 },
 {
-"cat": "festival",
-"title": "서울대어린이병원, 환아·가족과 함께 성탄절 공연 개최",
-"source": "메디포뉴스",
-"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NRDB1blo4UFI4UG1TSnpQeWhnQWRtWmFuY2NDd3poS1JLbFYyS0dsaFczd2s1OEhTVl9tTG0tQi1SbmNKRmJfWWZoamdMZ0JjZ1pMT2x5alp1b1ZRZnJzelFvUFo?oc=5",
-"pub": "2026-12-28T13:07:10+09:00",
-"region": "서울",
+"cat": "kidscafe",
+"title": "\"겨울아 반갑다, 올해도 눈썰매 타러 가자\"… 보은군 무료 겨울 놀이터 1월 5일 개장",
+"source": "충북일보",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92VlBNdi1VTEluRG5QdDVtdzYyYV9hZFdqdGp6NmM3UjhQY0l4LURkM0hNdTBydkJVV1QxcFlSNDR1X25WZktjdkc2ZlE4N0FRVnNWMF8xRXNGLUVQYlNnWkl3?oc=5",
+"pub": "2026-12-28T11:58:34+09:00",
+"region": "",
 "period": "",
-"score": 4.09,
-"id": "ndb45ebe1e5",
-"new": false
+"score": 1.97,
+"id": "n85044369d1",
+"new": true
+},
+{
+"cat": "festival",
+"title": "경기도서관·한국은행 경기본부, 겨울방학 어린이 경제교육 운영",
+"source": "핸드메이커",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMc1VRcU9PNk9SUUpNaWJpSkp4NWdtaTF3ZGp4ZVI2b04xYTRJSnl2dldJc2tpcmJoMFlSaGMzQURheFprZDRSNno3SFpPRVppN0xOUDJ2V1BVYUl4Y1dzUU1Hb213Mm_SAWtBVV95cUxNUzlhTDdGWkpOVzFPd2QyUjJHQmhVeDlLQUxnTmk3S0hvLVhZSmR6OEVKQldvMHZJSFdhMGF0ZHlwa2FaOFY2VHM0NVJTZkVMOUdWWEdXcF9hS1F1SE45cnZ5WlFueEl2b2szTQ?oc=5",
+"pub": "2026-12-28T09:21:48+09:00",
+"region": "경기",
+"period": "",
+"score": 3.86,
+"id": "n6c9daade93",
+"new": true
 },
 {
 "cat": "show",
@@ -1441,7 +1403,7 @@
 "pub": "2026-12-27T12:02:00+09:00",
 "region": "서울",
 "period": "~30일",
-"score": 1.05,
+"score": 0.97,
 "id": "n039878cbdf",
 "new": false
 },
@@ -1453,7 +1415,7 @@
 "pub": "2026-12-27T11:10:00+09:00",
 "region": "시흥",
 "period": "",
-"score": 2.01,
+"score": 1.94,
 "id": "n5a61b1f4f2",
 "new": false
 },
@@ -1465,7 +1427,7 @@
 "pub": "2026-12-26T22:16:33+09:00",
 "region": "구리",
 "period": "",
-"score": -0.53,
+"score": -0.6,
 "id": "n722dc6ca3e",
 "new": false
 },
@@ -1477,7 +1439,7 @@
 "pub": "2026-12-26T13:10:01+09:00",
 "region": "대구",
 "period": "",
-"score": -2.91,
+"score": -2.98,
 "id": "n65edcbd306",
 "new": false
 }
