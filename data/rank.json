@@ -1,150 +1,122 @@
 {
- "updated": "2027-01-02T10:55:00+09:00",
- "prev_updated": "2027-01-02T05:48:00+09:00",
+ "updated": "2027-01-02T11:46:00+09:00",
+ "prev_updated": "2027-01-02T10:55:00+09:00",
  "items": [
   {
    "rank": 1,
-   "keyword": "동아일보",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
+   "keyword": "공명",
+   "traffic": "5000+",
+   "label": "약 5,000회 이상",
+   "cat": "연예·방송",
+   "emo": "🎬",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "‘돌멩이’ 소환한 이 대통령, 김민석에 ‘항복선언’ 맡길 수 있을까",
-     "url": "https://weekly.khan.co.kr/article/202701011351001",
-     "source": "주간경향"
-    },
-    {
-     "title": "`차는 발 뭉개주는 바위가 될 거다`…李 11년 전 쓴 `돌멩이` 글 보니",
-     "url": "https://www.imaeil.com/page/view/2027010112052788874",
-     "source": "매일신문"
-    },
-    {
-     "title": "‘돌멩이가 나서달라’ 李 호소에도 ‘홍위병의 돌팔매’가 안 보인다",
-     "url": "https://www.chosun.com/politics/politics_general/2026/12/31/OD6TD3ABEJH7XMQLFFHOIHUCDA/",
+     "title": "박보영♥공명 열애설..2027년 첫 커플 \"크리스마스 이브도 함께\"",
+     "url": "https://www.chosun.com/entertainments/broadcast/2027/01/02/MVSGGOLCGEYGCOJVMIZTEZLFGM/",
      "source": "조선일보"
+    },
+    {
+     "title": "[단독] \"진짜, 멍뭉커플이 탄생했다\"…박보영♥공명, 연상연하 데이트",
+     "url": "https://www.dispatch.co.kr/2352929",
+     "source": "디스패치"
+    },
+    {
+     "title": "\"저 다 컸네요?\" 박보영, 공명과 열애설..첫 열애설 '19살차' 김희원 재조명 [Oh!쎈 이슈]",
+     "url": "https://www.koreadaily.com/article/20270101174928643",
+     "source": "미주중앙일보"
     }
    ],
-   "safe": false
+   "safe": true
   },
   {
    "rank": 2,
-   "keyword": "전기 자동차",
-   "traffic": "2000+",
-   "label": "약 2,000회 이상",
-   "cat": "IT·테크",
-   "emo": "💻",
+   "keyword": "강원도민일보",
+   "traffic": "1000+",
+   "label": "약 1,000회 이상",
+   "cat": "날씨·생활",
+   "emo": "🌤",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "[모빌리티 ON] KGM, '렉스턴 PHEV' 팝업스토어 운영 外 : 네이버 블로그",
-     "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224539098087&redirect=Dlog",
-     "source": "Naver Blog"
+     "title": "영하 14도에도 36만명 몰려…2027년 ‘정미년’ 첫날 풍경",
+     "url": "https://news.jtbc.co.kr/article/NB12335886",
+     "source": "JTBC"
     },
     {
-     "title": "\"깡통도 최곤데\" 씨라이언6·엘렉트라E7·렉스턴PHEV…기본트림 비교분석",
-     "url": "https://v.daum.net/v/0Q0HhP9UOy",
-     "source": "Daum"
+     "title": "새해 첫날 스키장·관광지·명산·쇼핑몰에 나들이객 '밀물'",
+     "url": "https://www.yna.co.kr/view/AKR20270101046900055",
+     "source": "연합뉴스"
     },
     {
-     "title": "“렉스턴 구매할 분 조심하세요” KGM 신차에 찬물 끼얹은 차주들…이유가?",
-     "url": "https://thedrive.co.kr/news/newsview.php?ncode=1065596322928830",
-     "source": "더드라이브"
+     "title": "한파 뚫고 맞은 첫 해맞이…“건강과 행복”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8754153",
+     "source": "KBS 뉴스"
     }
    ],
    "safe": true
   },
   {
    "rank": 3,
-   "keyword": "우주소녀",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
+   "keyword": "밀워키 대 필라데피아",
+   "traffic": "500+",
+   "label": "약 500회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "발매 7년 지났는데 또 1위…새해 첫날마다 소환되는 이 노래",
-     "url": "https://www.koreadaily.com/article/20261231223546067",
-     "source": "미주중앙일보"
+     "title": "76ers at Bucks: New Year's Day Game Preview and Injury Report",
+     "url": "https://sixers.com/news/sixers-at-bucks-game-preview-injury-report-and-how-to-watch-01-01-27",
+     "source": "NBA.com"
     },
     {
-     "title": "새해마다 역주행 '이루리'…우주소녀 \"바라는 일 모두 이루시길\"",
-     "url": "https://www.yna.co.kr/view/AKR20270101035400005",
-     "source": "연합뉴스"
+     "title": "Sixers look to complete successful road trip in Milwaukee",
+     "url": "https://www.libertyballers.com/76ers-game-previews/104876/philadelphia-76ers-sixers-look-finish-off-successful-road-trip-milwaukee-bucks-nba",
+     "source": "Liberty Ballers"
     },
     {
-     "title": "‘이루리’ 또 새해 첫 곡 1위…우주소녀, 7년째 1월 1일 차트 접수",
-     "url": "http://www.jemin.com/news/articleView.html?idxno=856812",
-     "source": "제민일보"
+     "title": "Edgeceombe out for Sixers-Bucks following Booker's flagrant foul",
+     "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/vj-edgecombe-injury-update-devin-booker-flagrant-foul-sixers-vs-bucks/777981/",
+     "source": "NBC Sports Philadelphia"
     }
    ],
    "safe": true
   },
   {
    "rank": 4,
-   "keyword": "드레스",
-   "traffic": "1000+",
-   "label": "약 1,000회 이상",
+   "keyword": "추경호",
+   "traffic": "200+",
+   "label": "약 200회 이상",
    "cat": "기타",
    "emo": "🔎",
    "move": "new",
    "delta": 0,
    "news": [
     {
-     "title": "연말 시상식에서 가장 빛났던 드레스의 주인공은 누구?",
-     "url": "https://www.wkorea.com/2027/01/01/%EC%97%B0%EB%A7%90-%EC%8B%9C%EC%83%81%EC%8B%9D%EC%97%90%EC%84%9C-%EA%B0%80%EC%9E%A5-%EB%B9%9B%EB%82%AC%EB%8D%98-%EB%93%9C%EB%A0%88%EC%8A%A4%EC%9D%98-%EC%A3%BC%EC%9D%B8%EA%B3%B5%EC%9D%80-%EB%88%84/",
-     "source": "W Korea"
+     "title": "[동정] 추경호 대구광역시장",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798920",
+     "source": "국제뉴스"
     },
     {
-     "title": "'10살 연하♥' 공효진, 등 훤히 드러낸 과감한 드레스…고혹적인 아우라",
-     "url": "https://biz.chosun.com/entertainment/tv/2027/01/01/HE4WKZBVMNTDQYTCHE2TCZRQMQ/",
-     "source": "Chosunbiz"
+     "title": "[신년사] 추경호 \"민생경제 살려 살림살이 나아지게 할 것\"",
+     "url": "https://www.news1.kr/local/daegu-gyeongbuk/6402800",
+     "source": "뉴스1"
     },
     {
-     "title": "공효진 뒷태 공개 “올해 마무리”…MBC 최우수상 들고 인사",
-     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000101896",
-     "source": "전남일보|진일보"
+     "title": "[2026 송년사] 추경호 대구시장 “시민이 행복하고 청년이 꿈꾸는 대구 만들겠다”",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3462172",
+     "source": "천지일보"
     }
    ],
    "safe": true
   },
   {
    "rank": 5,
-   "keyword": "농협은행",
-   "traffic": "500+",
-   "label": "약 500회 이상",
-   "cat": "경제·재테크",
-   "emo": "💰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "[단독] “동료 599명이 한날한시 짐쌌습니다”…농협은행 희망퇴직 35% 늘어",
-     "url": "https://stock.mk.co.kr/news/view/1226311",
-     "source": "매일경제 마켓"
-    },
-    {
-     "title": "39세도 희망퇴직…은행권 이제 30대까지 짐 싼다",
-     "url": "https://biz.sbs.co.kr/article/20000355919",
-     "source": "SBS Biz"
-    },
-    {
-     "title": "‘연봉 1억’ 신의 직장에서 무슨 일이…NH농협은행 599명 “퇴사할게요”",
-     "url": "https://www.sedaily.com/article/20133315",
-     "source": "서울경제"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 6,
-   "keyword": "의료",
+   "keyword": "송미령",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "사회·정치",
@@ -153,26 +125,26 @@
    "delta": 0,
    "news": [
     {
-     "title": "새해 꼭 알아야 할 보건의료 제도…달라지는 혜택과 규제",
-     "url": "https://www.dailypharm.com/user/news/346295",
-     "source": "데일리팜"
+     "title": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해로\"",
+     "url": "https://www.yna.co.kr/view/AKR20261231082300030",
+     "source": "연합뉴스"
     },
     {
-     "title": "2027년 달라지는 보건의료 정책…‘필수의료 강화와 의료비 부담 완화’",
-     "url": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99850",
-     "source": "e-의료정보"
+     "title": "[2027 신년사] 농식품부 장관 “농지 조사 후속 조치, 영농 활동 지장 없도록”",
+     "url": "https://biz.chosun.com/policy/policy_sub/2027/01/01/EHNYC5HU7VFOTF64BIQDOMC2Z4/",
+     "source": "Chosunbiz"
     },
     {
-     "title": "“9000원→2만7000원”…매일 물리치료 받다간 진료비 폭탄",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=02210726645684096&mediaCodeNo=257",
-     "source": "이데일리"
+     "title": "[신년사] 19세기 농정철학 꺼내 든 송미령 장관…“농업환경 변해도 본질 그대로”",
+     "url": "https://www.metroseoul.co.kr/article/20270101500078",
+     "source": "메트로신문"
     }
    ],
-   "safe": true
+   "safe": false
   },
   {
-   "rank": 7,
-   "keyword": "위대한",
+   "rank": 6,
+   "keyword": "문동주",
    "traffic": "200+",
    "label": "약 200회 이상",
    "cat": "기타",
@@ -181,82 +153,54 @@
    "delta": 0,
    "news": [
     {
-     "title": "예지원 “면역력이 떨어지는 시작점은 '골수'” (이토록 위대한 몸)",
-     "url": "https://www.bntnews.co.kr/article/view/bnt202612250170",
-     "source": "bnt뉴스"
+     "title": "[핌 포커스] 문동주·엄상백에 김민우까지…한화가 기다리는 '천군만마' 선발진",
+     "url": "https://www.newspim.com/news/view/20270102000002",
+     "source": "뉴스핌"
     },
     {
-     "title": "예지원 “골수야말로 우리 건강을 철통같이 지켜주는 존재” (이토록 위대한 몸)",
-     "url": "https://www.bntnews.co.kr/article/view/bnt202612250165",
-     "source": "bnt뉴스"
+     "title": "부상으로 2026년 아쉬움 남긴 한화 엄상백·문동주, 2027년 부활 도전",
+     "url": "https://sports.donga.com/sports/article/all/20261230/135290984/1",
+     "source": "스포츠동아"
     },
     {
-     "title": "예지원 “가장 고생하고 고마운 존재는 '심장'” (이토록 위대한 몸)",
-     "url": "https://www.bntnews.co.kr/article/view/bnt202612240249",
-     "source": "bnt뉴스"
+     "title": "한화 팬 왜 2027년 기다렸나, '2003년생 양띠 스타' 문동주 드디어 돌아온다…악명 높은 수술 이겨내길",
+     "url": "https://m.news.nate.com/view/20270101n06039",
+     "source": "네이트"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 7,
+   "keyword": "휘발유",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "기타",
+   "emo": "🔎",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "[美 이란공격 재개] 산업부 \"원유 수급·가격 모니터링…비상시 모든 수단\"",
+     "url": "https://www.yna.co.kr/view/AKR20270102031800003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "‘최고가격제’ 해제 하루 만에 ‘대규모 공습’…“기름값 어쩌나” [지금뉴스]",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8754430",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "휘발유 최고가격 해제 첫날, 서울 주유소 31곳 1700원대로 내려",
+     "url": "https://www.donga.com/news/Society/article/all/20270101/135304486/2",
+     "source": "동아일보"
     }
    ],
    "safe": true
   },
   {
    "rank": 8,
-   "keyword": "한국대학신문",
-   "traffic": "100+",
-   "label": "약 100회 이상",
-   "cat": "IT·테크",
-   "emo": "💻",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "김용현 아주대 교수, 한국불어불문학회 회장 취임",
-     "url": "https://news.unn.net/news/articleView.html?idxno=603762",
-     "source": "한국대학신문"
-    },
-    {
-     "title": "아주대 김용현 교수, 한국불어불문학회 제62대 회장 취임…임기 1년",
-     "url": "https://www.etnews.com/20270102000015",
-     "source": "전자신문"
-    },
-    {
-     "title": "해안연구소, 2028학년도 수능 선택과목 폐지… 개편 체제 반영한 진단용 모의고사 출시",
-     "url": "https://edu.donga.com/news/articleView.html?idxno=114684",
-     "source": "E동아"
-    }
-   ],
-   "safe": true
-  },
-  {
-   "rank": 9,
-   "keyword": "오천읍",
-   "traffic": "100+",
-   "label": "약 100회 이상",
-   "cat": "사회·정치",
-   "emo": "📰",
-   "move": "new",
-   "delta": 0,
-   "news": [
-    {
-     "title": "불법 현수막 철거에 한 달?…포항 오천읍 특정 인사 특혜 의혹",
-     "url": "https://www.dkilbo.com/news/articleView.html?idxno=566590",
-     "source": "대경일보"
-    },
-    {
-     "title": "예천 양계장서 불, 닭 4만마리 폐사…재산피해 15.5억",
-     "url": "https://www.donga.com/news/Society/article/all/20261231/135296623/1",
-     "source": "동아일보"
-    },
-    {
-     "title": "경북서 화재 잇따라…1명 부상, 15억 5500만 원 재산피해",
-     "url": "https://www.inews24.com/view/9993931",
-     "source": "아이뉴스24"
-    }
-   ],
-   "safe": false
-  },
-  {
-   "rank": 10,
-   "keyword": "비발디 파크",
+   "keyword": "익산시",
    "traffic": "100+",
    "label": "약 100회 이상",
    "cat": "기타",
@@ -265,19 +209,47 @@
    "delta": 0,
    "news": [
     {
-     "title": "\"이런 경험은 처음\"…외국서도 소문 자자한 한국 겨울 명소",
-     "url": "https://www.hankyung.com/article/202612298560i",
-     "source": "한국경제"
+     "title": "익산서 둔기에 맞은 여성 2명 사상…유력 용의자 사망",
+     "url": "https://www.yna.co.kr/view/AKR20270101008900055",
+     "source": "연합뉴스"
     },
     {
-     "title": "아쉬움과 설렘 교차하는 밤…호텔가 송구영신 ①안다즈 서울 강남",
-     "url": "https://www.newsis.com/view/NISX20261231_0003930970",
-     "source": "뉴시스"
+     "title": "새해 앞두고 외국인 여성 2명 피습…유력 용의자, 숨진 채 발견",
+     "url": "https://www.kyeonggi.com/article/20270101580003",
+     "source": "경기일보"
     },
     {
-     "title": "비발디파크, 오늘 밤 10시 30분 카운트다운쇼…이수지 진행",
-     "url": "https://www.diarypoint.com/news/articleView.html?idxno=9077",
-     "source": "https://www.diarypoint.com/"
+     "title": "전북 익산서 불법체류자가 둔기 휘둘러…여성 2명 사상",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919083",
+     "source": "SBS 뉴스"
+    }
+   ],
+   "safe": false
+  },
+  {
+   "rank": 9,
+   "keyword": "군수산업",
+   "traffic": "100+",
+   "label": "약 100회 이상",
+   "cat": "사회·정치",
+   "emo": "📰",
+   "move": "new",
+   "delta": 0,
+   "news": [
+    {
+     "title": "한국 vs 일본, ‘20조’ 방산 시장서 격돌?…나토가 日에 조달 협상 제안한 이유 [밀리터리+]",
+     "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261228601020",
+     "source": "나우뉴스"
+    },
+    {
+     "title": "[일본 방산 대전환] 일본 정부, 600명 방산기구·금융 투입…미쓰비시중공업·오스탈 앞세워 한국 20조 원과 다른 길",
+     "url": "https://www.g-enews.com/article/Politics/2026/12/202612241752067392fbbec65dfb_1",
+     "source": "글로벌이코노믹"
+    },
+    {
+     "title": "잠자던 군함 건조 시설 되살리는 日… K-해양 방산 수출 영토 넘보나",
+     "url": "https://biz.chosun.com/industry/company/2026/12/30/AVRP4UIQG5DLDNUDK4PIAQ47Q4/",
+     "source": "Chosunbiz"
     }
    ],
    "safe": true
